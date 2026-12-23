@@ -1,0 +1,18 @@
+body { overflow: auto; }
+.page { max-width: 860px; margin: 0 auto; padding: 16px; }
+.page h1 { font-size: 26px; margin: 8px 0 12px; }
+.page h2 { font-size: 19px; margin: 28px 0 8px; border-top: 1px solid var(--trait); padding-top: 18px; }
+.chapeau { font-size: 16px; }
+.sommaire { font-size: 14px; line-height: 1.8; }
+.page a { color: var(--accent); }
+.page li { margin-bottom: 6px; }
+.page table { font-size: 13.5px; }
+.page td, .page th { overflow-wrap: break-word; }
+.note { font-size: 13px; color: var(--encre-muette); }
+@media (max-width: 600px) {
+  .page table, .page thead, .page tbody, .page tr, .page td, .page th { display: block; }
+  .page thead { display: none; }
+  .page tr { border-bottom: 1px solid var(--trait); padding: 6px 0; }
+  .page td { border: 0; padding: 2px 0; }
+  .page td:first-child { font-weight: 600; }
+}

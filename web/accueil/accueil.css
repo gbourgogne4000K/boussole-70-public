@@ -1,0 +1,39 @@
+/* Page d'accueil : les trois outils et la manière de lire un chiffre. */
+body { overflow: auto; background: var(--page); color: var(--encre); margin: 0; }
+.page { max-width: 960px; margin: 0 auto; padding: 16px; }
+.tete h1 { font-size: 28px; margin: 12px 0 6px; }
+.chapeau { font-size: 16px; line-height: 1.5; margin: 0 0 10px; }
+.avertissement { background: var(--alerte-fond); color: var(--alerte-encre); border-radius: 8px; padding: 10px 12px; font-size: 14px; line-height: 1.45; }
+.page h2 { font-size: 19px; margin: 28px 0 8px; border-top: 1px solid var(--trait); padding-top: 18px; }
+.page li { margin-bottom: 8px; line-height: 1.45; }
+.page a { color: var(--accent); }
+
+.outils { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+/* La carte est le premier module : pleine largeur, en tête. */
+.outil:first-child { grid-column: 1 / -1; padding: 20px; border-color: var(--accent); }
+.outil:first-child strong { font-size: 24px; }
+.outil:first-child > span:not(.besoin):not(.nature) { font-size: 15px; }
+.outil { display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--bordure); border-radius: 10px;
+  background: var(--surface); color: var(--encre) !important; text-decoration: none; line-height: 1.4; font-size: 14px; }
+.outil:hover, .outil:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.outil strong { font-size: 18px; color: var(--accent); }
+.besoin { font-size: 12px; color: var(--encre-muette); text-transform: uppercase; letter-spacing: 0.03em; }
+.outil .nature { margin-top: auto; align-self: flex-start; }
+
+.nature { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+.nature-officiel { background: var(--surface-2); color: var(--encre); }
+.nature-modele { background: var(--alerte-fond); color: var(--alerte-encre); }
+.nature-simule { background: var(--simule-fond); color: var(--simule-encre); }
+
+.natures { width: 100%; border-collapse: collapse; font-size: 14px; }
+.natures th, .natures td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--trait); vertical-align: top; }
+.natures td:first-child { width: 110px; }
+
+.pied { display: flex; flex-direction: column; gap: 6px; margin: 32px 0 24px; padding-top: 16px; border-top: 1px solid var(--trait); font-size: 14px; }
+.pied span { color: var(--encre-muette); }
+
+@media (max-width: 760px) {
+  .outils { grid-template-columns: 1fr; }
+  .tete h1 { font-size: 24px; }
+}
+.lien-demarche { margin: 16px 0 0; font-size: 16px; font-weight: 600; }

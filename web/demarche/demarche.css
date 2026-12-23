@@ -1,0 +1,21 @@
+/* Page « Notre démarche » : texte long, tableaux citation / source. */
+body { overflow: auto; background: var(--page); color: var(--encre); margin: 0; }
+.page { max-width: 900px; margin: 0 auto; padding: 16px 16px 48px; line-height: 1.5; }
+.page h1 { font-size: 27px; margin: 14px 0 10px; }
+.page h2 { font-size: 20px; margin: 30px 0 10px; padding-top: 18px; border-top: 1px solid var(--trait); }
+.page h3 { font-size: 16px; margin: 20px 0 8px; }
+.page hr { display: none; }
+.page li { margin-bottom: 6px; }
+.page a { color: var(--accent); }
+.page table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 14px; }
+.page th, .page td { text-align: left; vertical-align: top; padding: 7px 8px; border-bottom: 1px solid var(--trait); overflow-wrap: break-word; }
+.page th { color: var(--encre-2); font-weight: 600; }
+.page em { color: var(--encre-2); }
+.page code { font-size: 13px; }
+@media (max-width: 600px) {
+  .page table, .page thead, .page tbody, .page tr, .page td, .page th { display: block; }
+  .page thead { display: none; }
+  .page tr { border-bottom: 1px solid var(--trait); padding: 6px 0; }
+  .page td { border: 0; padding: 2px 0; }
+  .page td:first-child { font-weight: 600; }
+}

@@ -1,0 +1,2773 @@
+annee,departement_num,departement,indicateur,valeur,fichier_source
+2019,21,Côte-d'Or,Catégorie A,B,interventions2019.csv
+2019,21,Côte-d'Or,Feux d'habitations-bureaux,598,interventions2019.csv
+2019,21,Côte-d'Or,dont feux de cheminées,308,interventions2019.csv
+2019,21,Côte-d'Or,Feux d'ERP avec local à sommeil,8,interventions2019.csv
+2019,21,Côte-d'Or,Feux d'ERP sans local à sommeil,51,interventions2019.csv
+2019,21,Côte-d'Or,Feux de locaux industriels,51,interventions2019.csv
+2019,21,Côte-d'Or,Feux de locaux artisanaux,2,interventions2019.csv
+2019,21,Côte-d'Or,Feux de locaux agricoles,26,interventions2019.csv
+2019,21,Côte-d'Or,Feux sur voie publique,277,interventions2019.csv
+2019,21,Côte-d'Or,Feux de véhicules,444,interventions2019.csv
+2019,21,Côte-d'Or,Feux de végétations,605,interventions2019.csv
+2019,21,Côte-d'Or,Autres feux,485,interventions2019.csv
+2019,21,Côte-d'Or,Incendies,2547,interventions2019.csv
+2019,21,Côte-d'Or,Accidents sur lieux de travail,530,interventions2019.csv
+2019,21,Côte-d'Or,Accidents à domicile,2221,interventions2019.csv
+2019,21,Côte-d'Or,Accidents de sport,503,interventions2019.csv
+2019,21,Côte-d'Or,Accidents sur voie publique,1986,interventions2019.csv
+2019,21,Côte-d'Or,Secours en montagne,0,interventions2019.csv
+2019,21,Côte-d'Or,Malaises sur lieux de travail,526,interventions2019.csv
+2019,21,Côte-d'Or,Malaises à domicile : urgence vitale,4959,interventions2019.csv
+2019,21,Côte-d'Or,Malaises à domicile : carence,5353,interventions2019.csv
+2019,21,Côte-d'Or,Malaises en sport,67,interventions2019.csv
+2019,21,Côte-d'Or,Malaises sur voie publique,3175,interventions2019.csv
+2019,21,Côte-d'Or,Autolyses,456,interventions2019.csv
+2019,21,Côte-d'Or,Secours en piscines ou eaux intérieures,14,interventions2019.csv
+2019,21,Côte-d'Or,Secours en mer (FDSM),0,interventions2019.csv
+2019,21,Côte-d'Or,Intoxications,201,interventions2019.csv
+2019,21,Côte-d'Or,dont intoxications au CO,25,interventions2019.csv
+2019,21,Côte-d'Or,Autres SAV,128,interventions2019.csv
+2019,21,Côte-d'Or,Secours à victime,20119,interventions2019.csv
+2019,21,Côte-d'Or,Relevage de personnes,450,interventions2019.csv
+2019,21,Côte-d'Or,Recherche de personnes,96,interventions2019.csv
+2019,21,Côte-d'Or,Aides à personne,546,interventions2019.csv
+2019,21,Côte-d'Or,Secours à personne,20665,interventions2019.csv
+2019,21,Côte-d'Or,Accidents routiers,1981,interventions2019.csv
+2019,21,Côte-d'Or,Accidents ferroviaires,7,interventions2019.csv
+2019,21,Côte-d'Or,Accidents aériens,7,interventions2019.csv
+2019,21,Côte-d'Or,Accidents de navigation,0,interventions2019.csv
+2019,21,Côte-d'Or,Accidents de téléportage,0,interventions2019.csv
+2019,21,Côte-d'Or,Accidents de circulation,1995,interventions2019.csv
+2019,21,Côte-d'Or,Odeurs - fuites de gaz,288,interventions2019.csv
+2019,21,Côte-d'Or,Odeurs (autres que gaz),187,interventions2019.csv
+2019,21,Côte-d'Or,Fait dus à l'électricité,27,interventions2019.csv
+2019,21,Côte-d'Or,Pollutions - contaminations,22,interventions2019.csv
+2019,21,Côte-d'Or,Autres risques technologiques,6,interventions2019.csv
+2019,21,Côte-d'Or,Risques technologiques,530,interventions2019.csv
+2019,21,Côte-d'Or,Fuites d'eau,414,interventions2019.csv
+2019,21,Côte-d'Or,Inondations,245,interventions2019.csv
+2019,21,Côte-d'Or,Ouvertures de portes,0,interventions2019.csv
+2019,21,Côte-d'Or,Recherches d'objets,6,interventions2019.csv
+2019,21,Côte-d'Or,Bruits suspects,0,interventions2019.csv
+2019,21,Côte-d'Or,Protection des biens,665,interventions2019.csv
+2019,21,Côte-d'Or,Fausses alertes,0,interventions2019.csv
+2019,21,Côte-d'Or,dont fausses alertes DAAF,0,interventions2019.csv
+2019,21,Côte-d'Or,Faits d'animaux (hors hyménoptères),151,interventions2019.csv
+2019,21,Côte-d'Or,Hyménoptères,128,interventions2019.csv
+2019,21,Côte-d'Or,Dégagements de voies publiques,17,interventions2019.csv
+2019,21,Côte-d'Or,Nettoyages de voies publiques,0,interventions2019.csv
+2019,21,Côte-d'Or,Éboulements,2,interventions2019.csv
+2019,21,Côte-d'Or,Déposes d'objets,269,interventions2019.csv
+2019,21,Côte-d'Or,Piquets de sécurité - surveillances,7,interventions2019.csv
+2019,21,Côte-d'Or,Engins explosifs,0,interventions2019.csv
+2019,21,Côte-d'Or,Autres opérations diverses,475,interventions2019.csv
+2019,21,Côte-d'Or,Divers,1049,interventions2019.csv
+2019,21,Côte-d'Or,Opérations diverses,1714,interventions2019.csv
+2019,21,Côte-d'Or,Total interventions,27451,interventions2019.csv
+2019,25,Doubs,Catégorie A,B,interventions2019.csv
+2019,25,Doubs,Feux d'habitations-bureaux,839,interventions2019.csv
+2019,25,Doubs,dont feux de cheminées,376,interventions2019.csv
+2019,25,Doubs,Feux d'ERP avec local à sommeil,20,interventions2019.csv
+2019,25,Doubs,Feux d'ERP sans local à sommeil,50,interventions2019.csv
+2019,25,Doubs,Feux de locaux industriels,59,interventions2019.csv
+2019,25,Doubs,Feux de locaux artisanaux,23,interventions2019.csv
+2019,25,Doubs,Feux de locaux agricoles,34,interventions2019.csv
+2019,25,Doubs,Feux sur voie publique,565,interventions2019.csv
+2019,25,Doubs,Feux de véhicules,397,interventions2019.csv
+2019,25,Doubs,Feux de végétations,496,interventions2019.csv
+2019,25,Doubs,Autres feux,207,interventions2019.csv
+2019,25,Doubs,Incendies,2690,interventions2019.csv
+2019,25,Doubs,Accidents sur lieux de travail,919,interventions2019.csv
+2019,25,Doubs,Accidents à domicile,2112,interventions2019.csv
+2019,25,Doubs,Accidents de sport,253,interventions2019.csv
+2019,25,Doubs,Accidents sur voie publique,5876,interventions2019.csv
+2019,25,Doubs,Secours en montagne,30,interventions2019.csv
+2019,25,Doubs,Malaises sur lieux de travail,633,interventions2019.csv
+2019,25,Doubs,Malaises à domicile : urgence vitale,7162,interventions2019.csv
+2019,25,Doubs,Malaises à domicile : carence,3901,interventions2019.csv
+2019,25,Doubs,Malaises en sport,49,interventions2019.csv
+2019,25,Doubs,Malaises sur voie publique,3306,interventions2019.csv
+2019,25,Doubs,Autolyses,1041,interventions2019.csv
+2019,25,Doubs,Secours en piscines ou eaux intérieures,27,interventions2019.csv
+2019,25,Doubs,Secours en mer (FDSM),0,interventions2019.csv
+2019,25,Doubs,Intoxications,57,interventions2019.csv
+2019,25,Doubs,dont intoxications au CO,54,interventions2019.csv
+2019,25,Doubs,Autres SAV,551,interventions2019.csv
+2019,25,Doubs,Secours à victime,25917,interventions2019.csv
+2019,25,Doubs,Relevage de personnes,2000,interventions2019.csv
+2019,25,Doubs,Recherche de personnes,32,interventions2019.csv
+2019,25,Doubs,Aides à personne,2032,interventions2019.csv
+2019,25,Doubs,Secours à personne,27949,interventions2019.csv
+2019,25,Doubs,Accidents routiers,2320,interventions2019.csv
+2019,25,Doubs,Accidents ferroviaires,0,interventions2019.csv
+2019,25,Doubs,Accidents aériens,1,interventions2019.csv
+2019,25,Doubs,Accidents de navigation,2,interventions2019.csv
+2019,25,Doubs,Accidents de téléportage,0,interventions2019.csv
+2019,25,Doubs,Accidents de circulation,2323,interventions2019.csv
+2019,25,Doubs,Odeurs - fuites de gaz,144,interventions2019.csv
+2019,25,Doubs,Odeurs (autres que gaz),223,interventions2019.csv
+2019,25,Doubs,Fait dus à l'électricité,0,interventions2019.csv
+2019,25,Doubs,Pollutions - contaminations,40,interventions2019.csv
+2019,25,Doubs,Autres risques technologiques,25,interventions2019.csv
+2019,25,Doubs,Risques technologiques,432,interventions2019.csv
+2019,25,Doubs,Fuites d'eau,486,interventions2019.csv
+2019,25,Doubs,Inondations,0,interventions2019.csv
+2019,25,Doubs,Ouvertures de portes,590,interventions2019.csv
+2019,25,Doubs,Recherches d'objets,62,interventions2019.csv
+2019,25,Doubs,Bruits suspects,0,interventions2019.csv
+2019,25,Doubs,Protection des biens,1138,interventions2019.csv
+2019,25,Doubs,Fausses alertes,681,interventions2019.csv
+2019,25,Doubs,dont fausses alertes DAAF,192,interventions2019.csv
+2019,25,Doubs,Faits d'animaux (hors hyménoptères),342,interventions2019.csv
+2019,25,Doubs,Hyménoptères,190,interventions2019.csv
+2019,25,Doubs,Dégagements de voies publiques,35,interventions2019.csv
+2019,25,Doubs,Nettoyages de voies publiques,0,interventions2019.csv
+2019,25,Doubs,Éboulements,7,interventions2019.csv
+2019,25,Doubs,Déposes d'objets,77,interventions2019.csv
+2019,25,Doubs,Piquets de sécurité - surveillances,0,interventions2019.csv
+2019,25,Doubs,Engins explosifs,7,interventions2019.csv
+2019,25,Doubs,Autres opérations diverses,89,interventions2019.csv
+2019,25,Doubs,Divers,1428,interventions2019.csv
+2019,25,Doubs,Opérations diverses,2566,interventions2019.csv
+2019,25,Doubs,Total interventions,35960,interventions2019.csv
+2019,39,Jura,Catégorie A,C,interventions2019.csv
+2019,39,Jura,Feux d'habitations-bureaux,440,interventions2019.csv
+2019,39,Jura,dont feux de cheminées,312,interventions2019.csv
+2019,39,Jura,Feux d'ERP avec local à sommeil,7,interventions2019.csv
+2019,39,Jura,Feux d'ERP sans local à sommeil,8,interventions2019.csv
+2019,39,Jura,Feux de locaux industriels,20,interventions2019.csv
+2019,39,Jura,Feux de locaux artisanaux,0,interventions2019.csv
+2019,39,Jura,Feux de locaux agricoles,24,interventions2019.csv
+2019,39,Jura,Feux sur voie publique,163,interventions2019.csv
+2019,39,Jura,Feux de véhicules,157,interventions2019.csv
+2019,39,Jura,Feux de végétations,320,interventions2019.csv
+2019,39,Jura,Autres feux,302,interventions2019.csv
+2019,39,Jura,Incendies,1441,interventions2019.csv
+2019,39,Jura,Accidents sur lieux de travail,448,interventions2019.csv
+2019,39,Jura,Accidents à domicile,3240,interventions2019.csv
+2019,39,Jura,Accidents de sport,470,interventions2019.csv
+2019,39,Jura,Accidents sur voie publique,3249,interventions2019.csv
+2019,39,Jura,Secours en montagne,77,interventions2019.csv
+2019,39,Jura,Malaises sur lieux de travail,352,interventions2019.csv
+2019,39,Jura,Malaises à domicile : urgence vitale,4667,interventions2019.csv
+2019,39,Jura,Malaises à domicile : carence,3133,interventions2019.csv
+2019,39,Jura,Malaises en sport,0,interventions2019.csv
+2019,39,Jura,Malaises sur voie publique,0,interventions2019.csv
+2019,39,Jura,Autolyses,51,interventions2019.csv
+2019,39,Jura,Secours en piscines ou eaux intérieures,17,interventions2019.csv
+2019,39,Jura,Secours en mer (FDSM),0,interventions2019.csv
+2019,39,Jura,Intoxications,16,interventions2019.csv
+2019,39,Jura,dont intoxications au CO,16,interventions2019.csv
+2019,39,Jura,Autres SAV,0,interventions2019.csv
+2019,39,Jura,Secours à victime,15720,interventions2019.csv
+2019,39,Jura,Relevage de personnes,884,interventions2019.csv
+2019,39,Jura,Recherche de personnes,17,interventions2019.csv
+2019,39,Jura,Aides à personne,901,interventions2019.csv
+2019,39,Jura,Secours à personne,16621,interventions2019.csv
+2019,39,Jura,Accidents routiers,1098,interventions2019.csv
+2019,39,Jura,Accidents ferroviaires,0,interventions2019.csv
+2019,39,Jura,Accidents aériens,4,interventions2019.csv
+2019,39,Jura,Accidents de navigation,2,interventions2019.csv
+2019,39,Jura,Accidents de téléportage,0,interventions2019.csv
+2019,39,Jura,Accidents de circulation,1104,interventions2019.csv
+2019,39,Jura,Odeurs - fuites de gaz,49,interventions2019.csv
+2019,39,Jura,Odeurs (autres que gaz),0,interventions2019.csv
+2019,39,Jura,Fait dus à l'électricité,0,interventions2019.csv
+2019,39,Jura,Pollutions - contaminations,20,interventions2019.csv
+2019,39,Jura,Autres risques technologiques,35,interventions2019.csv
+2019,39,Jura,Risques technologiques,104,interventions2019.csv
+2019,39,Jura,Fuites d'eau,210,interventions2019.csv
+2019,39,Jura,Inondations,5,interventions2019.csv
+2019,39,Jura,Ouvertures de portes,1038,interventions2019.csv
+2019,39,Jura,Recherches d'objets,1,interventions2019.csv
+2019,39,Jura,Bruits suspects,0,interventions2019.csv
+2019,39,Jura,Protection des biens,1254,interventions2019.csv
+2019,39,Jura,Fausses alertes,112,interventions2019.csv
+2019,39,Jura,dont fausses alertes DAAF,0,interventions2019.csv
+2019,39,Jura,Faits d'animaux (hors hyménoptères),101,interventions2019.csv
+2019,39,Jura,Hyménoptères,64,interventions2019.csv
+2019,39,Jura,Dégagements de voies publiques,10,interventions2019.csv
+2019,39,Jura,Nettoyages de voies publiques,2,interventions2019.csv
+2019,39,Jura,Éboulements,0,interventions2019.csv
+2019,39,Jura,Déposes d'objets,38,interventions2019.csv
+2019,39,Jura,Piquets de sécurité - surveillances,10,interventions2019.csv
+2019,39,Jura,Engins explosifs,1,interventions2019.csv
+2019,39,Jura,Autres opérations diverses,309,interventions2019.csv
+2019,39,Jura,Divers,647,interventions2019.csv
+2019,39,Jura,Opérations diverses,1901,interventions2019.csv
+2019,39,Jura,Total interventions,21171,interventions2019.csv
+2019,52,Haute-Marne,Catégorie A,C,interventions2019.csv
+2019,52,Haute-Marne,Feux d'habitations-bureaux,510,interventions2019.csv
+2019,52,Haute-Marne,dont feux de cheminées,253,interventions2019.csv
+2019,52,Haute-Marne,Feux d'ERP avec local à sommeil,1,interventions2019.csv
+2019,52,Haute-Marne,Feux d'ERP sans local à sommeil,6,interventions2019.csv
+2019,52,Haute-Marne,Feux de locaux industriels,53,interventions2019.csv
+2019,52,Haute-Marne,Feux de locaux artisanaux,0,interventions2019.csv
+2019,52,Haute-Marne,Feux de locaux agricoles,39,interventions2019.csv
+2019,52,Haute-Marne,Feux sur voie publique,124,interventions2019.csv
+2019,52,Haute-Marne,Feux de véhicules,193,interventions2019.csv
+2019,52,Haute-Marne,Feux de végétations,364,interventions2019.csv
+2019,52,Haute-Marne,Autres feux,52,interventions2019.csv
+2019,52,Haute-Marne,Incendies,1342,interventions2019.csv
+2019,52,Haute-Marne,Accidents sur lieux de travail,74,interventions2019.csv
+2019,52,Haute-Marne,Accidents à domicile,434,interventions2019.csv
+2019,52,Haute-Marne,Accidents de sport,20,interventions2019.csv
+2019,52,Haute-Marne,Accidents sur voie publique,839,interventions2019.csv
+2019,52,Haute-Marne,Secours en montagne,0,interventions2019.csv
+2019,52,Haute-Marne,Malaises sur lieux de travail,70,interventions2019.csv
+2019,52,Haute-Marne,Malaises à domicile : urgence vitale,3696,interventions2019.csv
+2019,52,Haute-Marne,Malaises à domicile : carence,823,interventions2019.csv
+2019,52,Haute-Marne,Malaises en sport,7,interventions2019.csv
+2019,52,Haute-Marne,Malaises sur voie publique,1444,interventions2019.csv
+2019,52,Haute-Marne,Autolyses,313,interventions2019.csv
+2019,52,Haute-Marne,Secours en piscines ou eaux intérieures,7,interventions2019.csv
+2019,52,Haute-Marne,Secours en mer (FDSM),0,interventions2019.csv
+2019,52,Haute-Marne,Intoxications,43,interventions2019.csv
+2019,52,Haute-Marne,dont intoxications au CO,6,interventions2019.csv
+2019,52,Haute-Marne,Autres SAV,19,interventions2019.csv
+2019,52,Haute-Marne,Secours à victime,7789,interventions2019.csv
+2019,52,Haute-Marne,Relevage de personnes,1906,interventions2019.csv
+2019,52,Haute-Marne,Recherche de personnes,9,interventions2019.csv
+2019,52,Haute-Marne,Aides à personne,1915,interventions2019.csv
+2019,52,Haute-Marne,Secours à personne,9704,interventions2019.csv
+2019,52,Haute-Marne,Accidents routiers,780,interventions2019.csv
+2019,52,Haute-Marne,Accidents ferroviaires,1,interventions2019.csv
+2019,52,Haute-Marne,Accidents aériens,0,interventions2019.csv
+2019,52,Haute-Marne,Accidents de navigation,2,interventions2019.csv
+2019,52,Haute-Marne,Accidents de téléportage,0,interventions2019.csv
+2019,52,Haute-Marne,Accidents de circulation,783,interventions2019.csv
+2019,52,Haute-Marne,Odeurs - fuites de gaz,103,interventions2019.csv
+2019,52,Haute-Marne,Odeurs (autres que gaz),62,interventions2019.csv
+2019,52,Haute-Marne,Fait dus à l'électricité,0,interventions2019.csv
+2019,52,Haute-Marne,Pollutions - contaminations,17,interventions2019.csv
+2019,52,Haute-Marne,Autres risques technologiques,30,interventions2019.csv
+2019,52,Haute-Marne,Risques technologiques,212,interventions2019.csv
+2019,52,Haute-Marne,Fuites d'eau,80,interventions2019.csv
+2019,52,Haute-Marne,Inondations,56,interventions2019.csv
+2019,52,Haute-Marne,Ouvertures de portes,24,interventions2019.csv
+2019,52,Haute-Marne,Recherches d'objets,0,interventions2019.csv
+2019,52,Haute-Marne,Bruits suspects,0,interventions2019.csv
+2019,52,Haute-Marne,Protection des biens,160,interventions2019.csv
+2019,52,Haute-Marne,Fausses alertes,0,interventions2019.csv
+2019,52,Haute-Marne,dont fausses alertes DAAF,0,interventions2019.csv
+2019,52,Haute-Marne,Faits d'animaux (hors hyménoptères),182,interventions2019.csv
+2019,52,Haute-Marne,Hyménoptères,267,interventions2019.csv
+2019,52,Haute-Marne,Dégagements de voies publiques,31,interventions2019.csv
+2019,52,Haute-Marne,Nettoyages de voies publiques,1,interventions2019.csv
+2019,52,Haute-Marne,Éboulements,3,interventions2019.csv
+2019,52,Haute-Marne,Déposes d'objets,69,interventions2019.csv
+2019,52,Haute-Marne,Piquets de sécurité - surveillances,22,interventions2019.csv
+2019,52,Haute-Marne,Engins explosifs,0,interventions2019.csv
+2019,52,Haute-Marne,Autres opérations diverses,180,interventions2019.csv
+2019,52,Haute-Marne,Divers,755,interventions2019.csv
+2019,52,Haute-Marne,Opérations diverses,915,interventions2019.csv
+2019,52,Haute-Marne,Total interventions,12956,interventions2019.csv
+2019,70,Haute-Saône,Catégorie A,C,interventions2019.csv
+2019,70,Haute-Saône,Feux d'habitations-bureaux,659,interventions2019.csv
+2019,70,Haute-Saône,dont feux de cheminées,392,interventions2019.csv
+2019,70,Haute-Saône,Feux d'ERP avec local à sommeil,10,interventions2019.csv
+2019,70,Haute-Saône,Feux d'ERP sans local à sommeil,11,interventions2019.csv
+2019,70,Haute-Saône,Feux de locaux industriels,25,interventions2019.csv
+2019,70,Haute-Saône,Feux de locaux artisanaux,0,interventions2019.csv
+2019,70,Haute-Saône,Feux de locaux agricoles,27,interventions2019.csv
+2019,70,Haute-Saône,Feux sur voie publique,85,interventions2019.csv
+2019,70,Haute-Saône,Feux de véhicules,203,interventions2019.csv
+2019,70,Haute-Saône,Feux de végétations,385,interventions2019.csv
+2019,70,Haute-Saône,Autres feux,71,interventions2019.csv
+2019,70,Haute-Saône,Incendies,1476,interventions2019.csv
+2019,70,Haute-Saône,Accidents sur lieux de travail,488,interventions2019.csv
+2019,70,Haute-Saône,Accidents à domicile,1709,interventions2019.csv
+2019,70,Haute-Saône,Accidents de sport,310,interventions2019.csv
+2019,70,Haute-Saône,Accidents sur voie publique,3072,interventions2019.csv
+2019,70,Haute-Saône,Secours en montagne,0,interventions2019.csv
+2019,70,Haute-Saône,Malaises sur lieux de travail,0,interventions2019.csv
+2019,70,Haute-Saône,Malaises à domicile : urgence vitale,3791,interventions2019.csv
+2019,70,Haute-Saône,Malaises à domicile : carence,2462,interventions2019.csv
+2019,70,Haute-Saône,Malaises en sport,0,interventions2019.csv
+2019,70,Haute-Saône,Malaises sur voie publique,560,interventions2019.csv
+2019,70,Haute-Saône,Autolyses,16,interventions2019.csv
+2019,70,Haute-Saône,Secours en piscines ou eaux intérieures,5,interventions2019.csv
+2019,70,Haute-Saône,Secours en mer (FDSM),0,interventions2019.csv
+2019,70,Haute-Saône,Intoxications,9,interventions2019.csv
+2019,70,Haute-Saône,dont intoxications au CO,8,interventions2019.csv
+2019,70,Haute-Saône,Autres SAV,480,interventions2019.csv
+2019,70,Haute-Saône,Secours à victime,12902,interventions2019.csv
+2019,70,Haute-Saône,Relevage de personnes,742,interventions2019.csv
+2019,70,Haute-Saône,Recherche de personnes,1,interventions2019.csv
+2019,70,Haute-Saône,Aides à personne,743,interventions2019.csv
+2019,70,Haute-Saône,Secours à personne,13645,interventions2019.csv
+2019,70,Haute-Saône,Accidents routiers,849,interventions2019.csv
+2019,70,Haute-Saône,Accidents ferroviaires,2,interventions2019.csv
+2019,70,Haute-Saône,Accidents aériens,2,interventions2019.csv
+2019,70,Haute-Saône,Accidents de navigation,0,interventions2019.csv
+2019,70,Haute-Saône,Accidents de téléportage,0,interventions2019.csv
+2019,70,Haute-Saône,Accidents de circulation,853,interventions2019.csv
+2019,70,Haute-Saône,Odeurs - fuites de gaz,132,interventions2019.csv
+2019,70,Haute-Saône,Odeurs (autres que gaz),0,interventions2019.csv
+2019,70,Haute-Saône,Fait dus à l'électricité,0,interventions2019.csv
+2019,70,Haute-Saône,Pollutions - contaminations,35,interventions2019.csv
+2019,70,Haute-Saône,Autres risques technologiques,19,interventions2019.csv
+2019,70,Haute-Saône,Risques technologiques,186,interventions2019.csv
+2019,70,Haute-Saône,Fuites d'eau,264,interventions2019.csv
+2019,70,Haute-Saône,Inondations,135,interventions2019.csv
+2019,70,Haute-Saône,Ouvertures de portes,0,interventions2019.csv
+2019,70,Haute-Saône,Recherches d'objets,0,interventions2019.csv
+2019,70,Haute-Saône,Bruits suspects,0,interventions2019.csv
+2019,70,Haute-Saône,Protection des biens,399,interventions2019.csv
+2019,70,Haute-Saône,Fausses alertes,165,interventions2019.csv
+2019,70,Haute-Saône,dont fausses alertes DAAF,133,interventions2019.csv
+2019,70,Haute-Saône,Faits d'animaux (hors hyménoptères),213,interventions2019.csv
+2019,70,Haute-Saône,Hyménoptères,450,interventions2019.csv
+2019,70,Haute-Saône,Dégagements de voies publiques,23,interventions2019.csv
+2019,70,Haute-Saône,Nettoyages de voies publiques,0,interventions2019.csv
+2019,70,Haute-Saône,Éboulements,2,interventions2019.csv
+2019,70,Haute-Saône,Déposes d'objets,120,interventions2019.csv
+2019,70,Haute-Saône,Piquets de sécurité - surveillances,0,interventions2019.csv
+2019,70,Haute-Saône,Engins explosifs,1,interventions2019.csv
+2019,70,Haute-Saône,Autres opérations diverses,374,interventions2019.csv
+2019,70,Haute-Saône,Divers,1348,interventions2019.csv
+2019,70,Haute-Saône,Opérations diverses,1747,interventions2019.csv
+2019,70,Haute-Saône,Total interventions,17907,interventions2019.csv
+2019,88,Vosges,Catégorie A,C,interventions2019.csv
+2019,88,Vosges,Feux d'habitations-bureaux,957,interventions2019.csv
+2019,88,Vosges,dont feux de cheminées,421,interventions2019.csv
+2019,88,Vosges,Feux d'ERP avec local à sommeil,4,interventions2019.csv
+2019,88,Vosges,Feux d'ERP sans local à sommeil,8,interventions2019.csv
+2019,88,Vosges,Feux de locaux industriels,42,interventions2019.csv
+2019,88,Vosges,Feux de locaux artisanaux,3,interventions2019.csv
+2019,88,Vosges,Feux de locaux agricoles,18,interventions2019.csv
+2019,88,Vosges,Feux sur voie publique,315,interventions2019.csv
+2019,88,Vosges,Feux de véhicules,281,interventions2019.csv
+2019,88,Vosges,Feux de végétations,464,interventions2019.csv
+2019,88,Vosges,Autres feux,82,interventions2019.csv
+2019,88,Vosges,Incendies,2174,interventions2019.csv
+2019,88,Vosges,Accidents sur lieux de travail,473,interventions2019.csv
+2019,88,Vosges,Accidents à domicile,2202,interventions2019.csv
+2019,88,Vosges,Accidents de sport,0,interventions2019.csv
+2019,88,Vosges,Accidents sur voie publique,2562,interventions2019.csv
+2019,88,Vosges,Secours en montagne,82,interventions2019.csv
+2019,88,Vosges,Malaises sur lieux de travail,226,interventions2019.csv
+2019,88,Vosges,Malaises à domicile : urgence vitale,6639,interventions2019.csv
+2019,88,Vosges,Malaises à domicile : carence,1965,interventions2019.csv
+2019,88,Vosges,Malaises en sport,0,interventions2019.csv
+2019,88,Vosges,Malaises sur voie publique,3096,interventions2019.csv
+2019,88,Vosges,Autolyses,786,interventions2019.csv
+2019,88,Vosges,Secours en piscines ou eaux intérieures,9,interventions2019.csv
+2019,88,Vosges,Secours en mer (FDSM),0,interventions2019.csv
+2019,88,Vosges,Intoxications,17,interventions2019.csv
+2019,88,Vosges,dont intoxications au CO,15,interventions2019.csv
+2019,88,Vosges,Autres SAV,58,interventions2019.csv
+2019,88,Vosges,Secours à victime,18115,interventions2019.csv
+2019,88,Vosges,Relevage de personnes,1239,interventions2019.csv
+2019,88,Vosges,Recherche de personnes,33,interventions2019.csv
+2019,88,Vosges,Aides à personne,1272,interventions2019.csv
+2019,88,Vosges,Secours à personne,19387,interventions2019.csv
+2019,88,Vosges,Accidents routiers,1643,interventions2019.csv
+2019,88,Vosges,Accidents ferroviaires,1,interventions2019.csv
+2019,88,Vosges,Accidents aériens,0,interventions2019.csv
+2019,88,Vosges,Accidents de navigation,0,interventions2019.csv
+2019,88,Vosges,Accidents de téléportage,0,interventions2019.csv
+2019,88,Vosges,Accidents de circulation,1644,interventions2019.csv
+2019,88,Vosges,Odeurs - fuites de gaz,126,interventions2019.csv
+2019,88,Vosges,Odeurs (autres que gaz),242,interventions2019.csv
+2019,88,Vosges,Fait dus à l'électricité,69,interventions2019.csv
+2019,88,Vosges,Pollutions - contaminations,49,interventions2019.csv
+2019,88,Vosges,Autres risques technologiques,0,interventions2019.csv
+2019,88,Vosges,Risques technologiques,486,interventions2019.csv
+2019,88,Vosges,Fuites d'eau,306,interventions2019.csv
+2019,88,Vosges,Inondations,182,interventions2019.csv
+2019,88,Vosges,Ouvertures de portes,66,interventions2019.csv
+2019,88,Vosges,Recherches d'objets,0,interventions2019.csv
+2019,88,Vosges,Bruits suspects,0,interventions2019.csv
+2019,88,Vosges,Protection des biens,554,interventions2019.csv
+2019,88,Vosges,Fausses alertes,0,interventions2019.csv
+2019,88,Vosges,dont fausses alertes DAAF,0,interventions2019.csv
+2019,88,Vosges,Faits d'animaux (hors hyménoptères),469,interventions2019.csv
+2019,88,Vosges,Hyménoptères,1281,interventions2019.csv
+2019,88,Vosges,Dégagements de voies publiques,364,interventions2019.csv
+2019,88,Vosges,Nettoyages de voies publiques,0,interventions2019.csv
+2019,88,Vosges,Éboulements,2,interventions2019.csv
+2019,88,Vosges,Déposes d'objets,0,interventions2019.csv
+2019,88,Vosges,Piquets de sécurité - surveillances,16,interventions2019.csv
+2019,88,Vosges,Engins explosifs,0,interventions2019.csv
+2019,88,Vosges,Autres opérations diverses,116,interventions2019.csv
+2019,88,Vosges,Divers,2248,interventions2019.csv
+2019,88,Vosges,Opérations diverses,2802,interventions2019.csv
+2019,88,Vosges,Total interventions,26493,interventions2019.csv
+2019,90,Territoire-de-Belfort,Catégorie A,C,interventions2019.csv
+2019,90,Territoire-de-Belfort,Feux d'habitations-bureaux,273,interventions2019.csv
+2019,90,Territoire-de-Belfort,dont feux de cheminées,77,interventions2019.csv
+2019,90,Territoire-de-Belfort,Feux d'ERP avec local à sommeil,2,interventions2019.csv
+2019,90,Territoire-de-Belfort,Feux d'ERP sans local à sommeil,4,interventions2019.csv
+2019,90,Territoire-de-Belfort,Feux de locaux industriels,4,interventions2019.csv
+2019,90,Territoire-de-Belfort,Feux de locaux artisanaux,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Feux de locaux agricoles,6,interventions2019.csv
+2019,90,Territoire-de-Belfort,Feux sur voie publique,123,interventions2019.csv
+2019,90,Territoire-de-Belfort,Feux de véhicules,112,interventions2019.csv
+2019,90,Territoire-de-Belfort,Feux de végétations,110,interventions2019.csv
+2019,90,Territoire-de-Belfort,Autres feux,59,interventions2019.csv
+2019,90,Territoire-de-Belfort,Incendies,693,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents sur lieux de travail,323,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents à domicile,365,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents de sport,282,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents sur voie publique,957,interventions2019.csv
+2019,90,Territoire-de-Belfort,Secours en montagne,7,interventions2019.csv
+2019,90,Territoire-de-Belfort,Malaises sur lieux de travail,285,interventions2019.csv
+2019,90,Territoire-de-Belfort,Malaises à domicile : urgence vitale,3214,interventions2019.csv
+2019,90,Territoire-de-Belfort,Malaises à domicile : carence,527,interventions2019.csv
+2019,90,Territoire-de-Belfort,Malaises en sport,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Malaises sur voie publique,1265,interventions2019.csv
+2019,90,Territoire-de-Belfort,Autolyses,21,interventions2019.csv
+2019,90,Territoire-de-Belfort,Secours en piscines ou eaux intérieures,6,interventions2019.csv
+2019,90,Territoire-de-Belfort,Secours en mer (FDSM),0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Intoxications,80,interventions2019.csv
+2019,90,Territoire-de-Belfort,dont intoxications au CO,21,interventions2019.csv
+2019,90,Territoire-de-Belfort,Autres SAV,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Secours à victime,7332,interventions2019.csv
+2019,90,Territoire-de-Belfort,Relevage de personnes,805,interventions2019.csv
+2019,90,Territoire-de-Belfort,Recherche de personnes,3,interventions2019.csv
+2019,90,Territoire-de-Belfort,Aides à personne,808,interventions2019.csv
+2019,90,Territoire-de-Belfort,Secours à personne,8140,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents routiers,521,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents ferroviaires,2,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents aériens,1,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents de navigation,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents de téléportage,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Accidents de circulation,524,interventions2019.csv
+2019,90,Territoire-de-Belfort,Odeurs - fuites de gaz,101,interventions2019.csv
+2019,90,Territoire-de-Belfort,Odeurs (autres que gaz),53,interventions2019.csv
+2019,90,Territoire-de-Belfort,Fait dus à l'électricité,31,interventions2019.csv
+2019,90,Territoire-de-Belfort,Pollutions - contaminations,17,interventions2019.csv
+2019,90,Territoire-de-Belfort,Autres risques technologiques,2,interventions2019.csv
+2019,90,Territoire-de-Belfort,Risques technologiques,204,interventions2019.csv
+2019,90,Territoire-de-Belfort,Fuites d'eau,133,interventions2019.csv
+2019,90,Territoire-de-Belfort,Inondations,54,interventions2019.csv
+2019,90,Territoire-de-Belfort,Ouvertures de portes,184,interventions2019.csv
+2019,90,Territoire-de-Belfort,Recherches d'objets,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Bruits suspects,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Protection des biens,371,interventions2019.csv
+2019,90,Territoire-de-Belfort,Fausses alertes,12,interventions2019.csv
+2019,90,Territoire-de-Belfort,dont fausses alertes DAAF,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Faits d'animaux (hors hyménoptères),196,interventions2019.csv
+2019,90,Territoire-de-Belfort,Hyménoptères,66,interventions2019.csv
+2019,90,Territoire-de-Belfort,Dégagements de voies publiques,40,interventions2019.csv
+2019,90,Territoire-de-Belfort,Nettoyages de voies publiques,3,interventions2019.csv
+2019,90,Territoire-de-Belfort,Éboulements,2,interventions2019.csv
+2019,90,Territoire-de-Belfort,Déposes d'objets,61,interventions2019.csv
+2019,90,Territoire-de-Belfort,Piquets de sécurité - surveillances,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Engins explosifs,0,interventions2019.csv
+2019,90,Territoire-de-Belfort,Autres opérations diverses,132,interventions2019.csv
+2019,90,Territoire-de-Belfort,Divers,512,interventions2019.csv
+2019,90,Territoire-de-Belfort,Opérations diverses,883,interventions2019.csv
+2019,90,Territoire-de-Belfort,Total interventions,10444,interventions2019.csv
+2020,21,Côte-d'Or,Catégorie A,B,interventions2020.csv
+2020,21,Côte-d'Or,Feux d'habitations-bureaux,495,interventions2020.csv
+2020,21,Côte-d'Or,dont feux de cheminées,251,interventions2020.csv
+2020,21,Côte-d'Or,Feux d'ERP avec local à sommeil,5,interventions2020.csv
+2020,21,Côte-d'Or,Feux d'ERP sans local à sommeil,43,interventions2020.csv
+2020,21,Côte-d'Or,Feux de locaux industriels,70,interventions2020.csv
+2020,21,Côte-d'Or,Feux de locaux artisanaux,7,interventions2020.csv
+2020,21,Côte-d'Or,Feux de locaux agricoles,19,interventions2020.csv
+2020,21,Côte-d'Or,Feux sur voie publique,247,interventions2020.csv
+2020,21,Côte-d'Or,Feux de véhicules,383,interventions2020.csv
+2020,21,Côte-d'Or,Feux de végétations,581,interventions2020.csv
+2020,21,Côte-d'Or,Autres feux,374,interventions2020.csv
+2020,21,Côte-d'Or,Incendies,2224,interventions2020.csv
+2020,21,Côte-d'Or,Accidents sur lieux de travail,470,interventions2020.csv
+2020,21,Côte-d'Or,Accidents à domicile,2108,interventions2020.csv
+2020,21,Côte-d'Or,Accidents de sport,307,interventions2020.csv
+2020,21,Côte-d'Or,Accidents sur voie publique,1722,interventions2020.csv
+2020,21,Côte-d'Or,Secours en montagne,0,interventions2020.csv
+2020,21,Côte-d'Or,Malaises sur lieux de travail,357,interventions2020.csv
+2020,21,Côte-d'Or,Malaises à domicile : urgence vitale,4517,interventions2020.csv
+2020,21,Côte-d'Or,Malaises à domicile : carence,4268,interventions2020.csv
+2020,21,Côte-d'Or,Malaises en sport,42,interventions2020.csv
+2020,21,Côte-d'Or,Malaises sur voie publique,2483,interventions2020.csv
+2020,21,Côte-d'Or,Autolyses,688,interventions2020.csv
+2020,21,Côte-d'Or,Secours en piscines ou eaux intérieures,16,interventions2020.csv
+2020,21,Côte-d'Or,Secours en mer (FDSM),0,interventions2020.csv
+2020,21,Côte-d'Or,Intoxications,234,interventions2020.csv
+2020,21,Côte-d'Or,dont intoxications au CO,32,interventions2020.csv
+2020,21,Côte-d'Or,Autres SAV,1125,interventions2020.csv
+2020,21,Côte-d'Or,Secours à victime,18337,interventions2020.csv
+2020,21,Côte-d'Or,Relevage de personnes,661,interventions2020.csv
+2020,21,Côte-d'Or,Recherche de personnes,3,interventions2020.csv
+2020,21,Côte-d'Or,Aides à personne,664,interventions2020.csv
+2020,21,Côte-d'Or,Secours à personne,19001,interventions2020.csv
+2020,21,Côte-d'Or,Accidents routiers,1703,interventions2020.csv
+2020,21,Côte-d'Or,Accidents ferroviaires,5,interventions2020.csv
+2020,21,Côte-d'Or,Accidents aériens,7,interventions2020.csv
+2020,21,Côte-d'Or,Accidents de navigation,4,interventions2020.csv
+2020,21,Côte-d'Or,Accidents de téléportage,0,interventions2020.csv
+2020,21,Côte-d'Or,Accidents de circulation,1719,interventions2020.csv
+2020,21,Côte-d'Or,Odeurs - fuites de gaz,195,interventions2020.csv
+2020,21,Côte-d'Or,Odeurs (autres que gaz),167,interventions2020.csv
+2020,21,Côte-d'Or,Fait dus à l'électricité,22,interventions2020.csv
+2020,21,Côte-d'Or,Pollutions - contaminations,17,interventions2020.csv
+2020,21,Côte-d'Or,Autres risques technologiques,1,interventions2020.csv
+2020,21,Côte-d'Or,Risques technologiques,402,interventions2020.csv
+2020,21,Côte-d'Or,Fuites d'eau,421,interventions2020.csv
+2020,21,Côte-d'Or,Inondations,192,interventions2020.csv
+2020,21,Côte-d'Or,Ouvertures de portes,0,interventions2020.csv
+2020,21,Côte-d'Or,Recherches d'objets,8,interventions2020.csv
+2020,21,Côte-d'Or,Bruits suspects,0,interventions2020.csv
+2020,21,Côte-d'Or,Protection des biens,621,interventions2020.csv
+2020,21,Côte-d'Or,Fausses alertes,0,interventions2020.csv
+2020,21,Côte-d'Or,dont fausses alertes DAAF,0,interventions2020.csv
+2020,21,Côte-d'Or,Faits d'animaux (hors hyménoptères),157,interventions2020.csv
+2020,21,Côte-d'Or,Hyménoptères,373,interventions2020.csv
+2020,21,Côte-d'Or,Dégagements de voies publiques,8,interventions2020.csv
+2020,21,Côte-d'Or,Nettoyages de voies publiques,0,interventions2020.csv
+2020,21,Côte-d'Or,Éboulements,3,interventions2020.csv
+2020,21,Côte-d'Or,Déposes d'objets,102,interventions2020.csv
+2020,21,Côte-d'Or,Piquets de sécurité - surveillances,2,interventions2020.csv
+2020,21,Côte-d'Or,Engins explosifs,0,interventions2020.csv
+2020,21,Côte-d'Or,Autres opérations diverses,331,interventions2020.csv
+2020,21,Côte-d'Or,Divers,976,interventions2020.csv
+2020,21,Côte-d'Or,Opérations diverses,1597,interventions2020.csv
+2020,21,Côte-d'Or,Total interventions,24943,interventions2020.csv
+2020,25,Doubs,Catégorie A,B,interventions2020.csv
+2020,25,Doubs,Feux d'habitations-bureaux,776,interventions2020.csv
+2020,25,Doubs,dont feux de cheminées,365,interventions2020.csv
+2020,25,Doubs,Feux d'ERP avec local à sommeil,10,interventions2020.csv
+2020,25,Doubs,Feux d'ERP sans local à sommeil,44,interventions2020.csv
+2020,25,Doubs,Feux de locaux industriels,50,interventions2020.csv
+2020,25,Doubs,Feux de locaux artisanaux,19,interventions2020.csv
+2020,25,Doubs,Feux de locaux agricoles,33,interventions2020.csv
+2020,25,Doubs,Feux sur voie publique,532,interventions2020.csv
+2020,25,Doubs,Feux de véhicules,341,interventions2020.csv
+2020,25,Doubs,Feux de végétations,502,interventions2020.csv
+2020,25,Doubs,Autres feux,209,interventions2020.csv
+2020,25,Doubs,Incendies,2516,interventions2020.csv
+2020,25,Doubs,Accidents sur lieux de travail,687,interventions2020.csv
+2020,25,Doubs,Accidents à domicile,2299,interventions2020.csv
+2020,25,Doubs,Accidents de sport,237,interventions2020.csv
+2020,25,Doubs,Accidents sur voie publique,4522,interventions2020.csv
+2020,25,Doubs,Secours en montagne,37,interventions2020.csv
+2020,25,Doubs,Malaises sur lieux de travail,553,interventions2020.csv
+2020,25,Doubs,Malaises à domicile : urgence vitale,7169,interventions2020.csv
+2020,25,Doubs,Malaises à domicile : carence,4792,interventions2020.csv
+2020,25,Doubs,Malaises en sport,54,interventions2020.csv
+2020,25,Doubs,Malaises sur voie publique,2663,interventions2020.csv
+2020,25,Doubs,Autolyses,1030,interventions2020.csv
+2020,25,Doubs,Secours en piscines ou eaux intérieures,24,interventions2020.csv
+2020,25,Doubs,Secours en mer (FDSM),0,interventions2020.csv
+2020,25,Doubs,Intoxications,58,interventions2020.csv
+2020,25,Doubs,dont intoxications au CO,55,interventions2020.csv
+2020,25,Doubs,Autres SAV,599,interventions2020.csv
+2020,25,Doubs,Secours à victime,24724,interventions2020.csv
+2020,25,Doubs,Relevage de personnes,1985,interventions2020.csv
+2020,25,Doubs,Recherche de personnes,22,interventions2020.csv
+2020,25,Doubs,Aides à personne,2007,interventions2020.csv
+2020,25,Doubs,Secours à personne,26731,interventions2020.csv
+2020,25,Doubs,Accidents routiers,1819,interventions2020.csv
+2020,25,Doubs,Accidents ferroviaires,2,interventions2020.csv
+2020,25,Doubs,Accidents aériens,2,interventions2020.csv
+2020,25,Doubs,Accidents de navigation,4,interventions2020.csv
+2020,25,Doubs,Accidents de téléportage,0,interventions2020.csv
+2020,25,Doubs,Accidents de circulation,1827,interventions2020.csv
+2020,25,Doubs,Odeurs - fuites de gaz,107,interventions2020.csv
+2020,25,Doubs,Odeurs (autres que gaz),248,interventions2020.csv
+2020,25,Doubs,Fait dus à l'électricité,0,interventions2020.csv
+2020,25,Doubs,Pollutions - contaminations,37,interventions2020.csv
+2020,25,Doubs,Autres risques technologiques,30,interventions2020.csv
+2020,25,Doubs,Risques technologiques,422,interventions2020.csv
+2020,25,Doubs,Fuites d'eau,536,interventions2020.csv
+2020,25,Doubs,Inondations,0,interventions2020.csv
+2020,25,Doubs,Ouvertures de portes,440,interventions2020.csv
+2020,25,Doubs,Recherches d'objets,78,interventions2020.csv
+2020,25,Doubs,Bruits suspects,0,interventions2020.csv
+2020,25,Doubs,Protection des biens,1054,interventions2020.csv
+2020,25,Doubs,Fausses alertes,578,interventions2020.csv
+2020,25,Doubs,dont fausses alertes DAAF,175,interventions2020.csv
+2020,25,Doubs,Faits d'animaux (hors hyménoptères),334,interventions2020.csv
+2020,25,Doubs,Hyménoptères,459,interventions2020.csv
+2020,25,Doubs,Dégagements de voies publiques,38,interventions2020.csv
+2020,25,Doubs,Nettoyages de voies publiques,0,interventions2020.csv
+2020,25,Doubs,Éboulements,2,interventions2020.csv
+2020,25,Doubs,Déposes d'objets,181,interventions2020.csv
+2020,25,Doubs,Piquets de sécurité - surveillances,0,interventions2020.csv
+2020,25,Doubs,Engins explosifs,0,interventions2020.csv
+2020,25,Doubs,Autres opérations diverses,89,interventions2020.csv
+2020,25,Doubs,Divers,1681,interventions2020.csv
+2020,25,Doubs,Opérations diverses,2735,interventions2020.csv
+2020,25,Doubs,Total interventions,34231,interventions2020.csv
+2020,39,Jura,Catégorie A,C,interventions2020.csv
+2020,39,Jura,Feux d'habitations-bureaux,427,interventions2020.csv
+2020,39,Jura,dont feux de cheminées,254,interventions2020.csv
+2020,39,Jura,Feux d'ERP avec local à sommeil,5,interventions2020.csv
+2020,39,Jura,Feux d'ERP sans local à sommeil,11,interventions2020.csv
+2020,39,Jura,Feux de locaux industriels,8,interventions2020.csv
+2020,39,Jura,Feux de locaux artisanaux,4,interventions2020.csv
+2020,39,Jura,Feux de locaux agricoles,19,interventions2020.csv
+2020,39,Jura,Feux sur voie publique,43,interventions2020.csv
+2020,39,Jura,Feux de véhicules,133,interventions2020.csv
+2020,39,Jura,Feux de végétations,77,interventions2020.csv
+2020,39,Jura,Autres feux,224,interventions2020.csv
+2020,39,Jura,Incendies,951,interventions2020.csv
+2020,39,Jura,Accidents sur lieux de travail,357,interventions2020.csv
+2020,39,Jura,Accidents à domicile,0,interventions2020.csv
+2020,39,Jura,Accidents de sport,368,interventions2020.csv
+2020,39,Jura,Accidents sur voie publique,1498,interventions2020.csv
+2020,39,Jura,Secours en montagne,4,interventions2020.csv
+2020,39,Jura,Malaises sur lieux de travail,213,interventions2020.csv
+2020,39,Jura,Malaises à domicile : urgence vitale,5620,interventions2020.csv
+2020,39,Jura,Malaises à domicile : carence,3189,interventions2020.csv
+2020,39,Jura,Malaises en sport,0,interventions2020.csv
+2020,39,Jura,Malaises sur voie publique,987,interventions2020.csv
+2020,39,Jura,Autolyses,43,interventions2020.csv
+2020,39,Jura,Secours en piscines ou eaux intérieures,15,interventions2020.csv
+2020,39,Jura,Secours en mer (FDSM),0,interventions2020.csv
+2020,39,Jura,Intoxications,17,interventions2020.csv
+2020,39,Jura,dont intoxications au CO,17,interventions2020.csv
+2020,39,Jura,Autres SAV,65,interventions2020.csv
+2020,39,Jura,Secours à victime,12376,interventions2020.csv
+2020,39,Jura,Relevage de personnes,982,interventions2020.csv
+2020,39,Jura,Recherche de personnes,15,interventions2020.csv
+2020,39,Jura,Aides à personne,997,interventions2020.csv
+2020,39,Jura,Secours à personne,13373,interventions2020.csv
+2020,39,Jura,Accidents routiers,943,interventions2020.csv
+2020,39,Jura,Accidents ferroviaires,2,interventions2020.csv
+2020,39,Jura,Accidents aériens,3,interventions2020.csv
+2020,39,Jura,Accidents de navigation,1,interventions2020.csv
+2020,39,Jura,Accidents de téléportage,0,interventions2020.csv
+2020,39,Jura,Accidents de circulation,949,interventions2020.csv
+2020,39,Jura,Odeurs - fuites de gaz,51,interventions2020.csv
+2020,39,Jura,Odeurs (autres que gaz),138,interventions2020.csv
+2020,39,Jura,Fait dus à l'électricité,87,interventions2020.csv
+2020,39,Jura,Pollutions - contaminations,34,interventions2020.csv
+2020,39,Jura,Autres risques technologiques,60,interventions2020.csv
+2020,39,Jura,Risques technologiques,370,interventions2020.csv
+2020,39,Jura,Fuites d'eau,149,interventions2020.csv
+2020,39,Jura,Inondations,1,interventions2020.csv
+2020,39,Jura,Ouvertures de portes,176,interventions2020.csv
+2020,39,Jura,Recherches d'objets,4,interventions2020.csv
+2020,39,Jura,Bruits suspects,0,interventions2020.csv
+2020,39,Jura,Protection des biens,330,interventions2020.csv
+2020,39,Jura,Fausses alertes,0,interventions2020.csv
+2020,39,Jura,dont fausses alertes DAAF,0,interventions2020.csv
+2020,39,Jura,Faits d'animaux (hors hyménoptères),0,interventions2020.csv
+2020,39,Jura,Hyménoptères,153,interventions2020.csv
+2020,39,Jura,Dégagements de voies publiques,14,interventions2020.csv
+2020,39,Jura,Nettoyages de voies publiques,1,interventions2020.csv
+2020,39,Jura,Éboulements,1,interventions2020.csv
+2020,39,Jura,Déposes d'objets,99,interventions2020.csv
+2020,39,Jura,Piquets de sécurité - surveillances,0,interventions2020.csv
+2020,39,Jura,Engins explosifs,0,interventions2020.csv
+2020,39,Jura,Autres opérations diverses,360,interventions2020.csv
+2020,39,Jura,Divers,628,interventions2020.csv
+2020,39,Jura,Opérations diverses,958,interventions2020.csv
+2020,39,Jura,Total interventions,16601,interventions2020.csv
+2020,52,Haute-Marne,Catégorie A,C,interventions2020.csv
+2020,52,Haute-Marne,Feux d'habitations-bureaux,639,interventions2020.csv
+2020,52,Haute-Marne,dont feux de cheminées,208,interventions2020.csv
+2020,52,Haute-Marne,Feux d'ERP avec local à sommeil,0,interventions2020.csv
+2020,52,Haute-Marne,Feux d'ERP sans local à sommeil,5,interventions2020.csv
+2020,52,Haute-Marne,Feux de locaux industriels,14,interventions2020.csv
+2020,52,Haute-Marne,Feux de locaux artisanaux,3,interventions2020.csv
+2020,52,Haute-Marne,Feux de locaux agricoles,24,interventions2020.csv
+2020,52,Haute-Marne,Feux sur voie publique,58,interventions2020.csv
+2020,52,Haute-Marne,Feux de véhicules,173,interventions2020.csv
+2020,52,Haute-Marne,Feux de végétations,336,interventions2020.csv
+2020,52,Haute-Marne,Autres feux,163,interventions2020.csv
+2020,52,Haute-Marne,Incendies,1415,interventions2020.csv
+2020,52,Haute-Marne,Accidents sur lieux de travail,46,interventions2020.csv
+2020,52,Haute-Marne,Accidents à domicile,1617,interventions2020.csv
+2020,52,Haute-Marne,Accidents de sport,31,interventions2020.csv
+2020,52,Haute-Marne,Accidents sur voie publique,847,interventions2020.csv
+2020,52,Haute-Marne,Secours en montagne,0,interventions2020.csv
+2020,52,Haute-Marne,Malaises sur lieux de travail,53,interventions2020.csv
+2020,52,Haute-Marne,Malaises à domicile : urgence vitale,3234,interventions2020.csv
+2020,52,Haute-Marne,Malaises à domicile : carence,583,interventions2020.csv
+2020,52,Haute-Marne,Malaises en sport,0,interventions2020.csv
+2020,52,Haute-Marne,Malaises sur voie publique,1314,interventions2020.csv
+2020,52,Haute-Marne,Autolyses,506,interventions2020.csv
+2020,52,Haute-Marne,Secours en piscines ou eaux intérieures,10,interventions2020.csv
+2020,52,Haute-Marne,Secours en mer (FDSM),0,interventions2020.csv
+2020,52,Haute-Marne,Intoxications,21,interventions2020.csv
+2020,52,Haute-Marne,dont intoxications au CO,4,interventions2020.csv
+2020,52,Haute-Marne,Autres SAV,75,interventions2020.csv
+2020,52,Haute-Marne,Secours à victime,8337,interventions2020.csv
+2020,52,Haute-Marne,Relevage de personnes,87,interventions2020.csv
+2020,52,Haute-Marne,Recherche de personnes,5,interventions2020.csv
+2020,52,Haute-Marne,Aides à personne,92,interventions2020.csv
+2020,52,Haute-Marne,Secours à personne,8429,interventions2020.csv
+2020,52,Haute-Marne,Accidents routiers,686,interventions2020.csv
+2020,52,Haute-Marne,Accidents ferroviaires,0,interventions2020.csv
+2020,52,Haute-Marne,Accidents aériens,0,interventions2020.csv
+2020,52,Haute-Marne,Accidents de navigation,0,interventions2020.csv
+2020,52,Haute-Marne,Accidents de téléportage,0,interventions2020.csv
+2020,52,Haute-Marne,Accidents de circulation,686,interventions2020.csv
+2020,52,Haute-Marne,Odeurs - fuites de gaz,59,interventions2020.csv
+2020,52,Haute-Marne,Odeurs (autres que gaz),40,interventions2020.csv
+2020,52,Haute-Marne,Fait dus à l'électricité,1,interventions2020.csv
+2020,52,Haute-Marne,Pollutions - contaminations,13,interventions2020.csv
+2020,52,Haute-Marne,Autres risques technologiques,31,interventions2020.csv
+2020,52,Haute-Marne,Risques technologiques,144,interventions2020.csv
+2020,52,Haute-Marne,Fuites d'eau,74,interventions2020.csv
+2020,52,Haute-Marne,Inondations,50,interventions2020.csv
+2020,52,Haute-Marne,Ouvertures de portes,24,interventions2020.csv
+2020,52,Haute-Marne,Recherches d'objets,0,interventions2020.csv
+2020,52,Haute-Marne,Bruits suspects,0,interventions2020.csv
+2020,52,Haute-Marne,Protection des biens,148,interventions2020.csv
+2020,52,Haute-Marne,Fausses alertes,0,interventions2020.csv
+2020,52,Haute-Marne,dont fausses alertes DAAF,0,interventions2020.csv
+2020,52,Haute-Marne,Faits d'animaux (hors hyménoptères),124,interventions2020.csv
+2020,52,Haute-Marne,Hyménoptères,621,interventions2020.csv
+2020,52,Haute-Marne,Dégagements de voies publiques,33,interventions2020.csv
+2020,52,Haute-Marne,Nettoyages de voies publiques,0,interventions2020.csv
+2020,52,Haute-Marne,Éboulements,2,interventions2020.csv
+2020,52,Haute-Marne,Déposes d'objets,84,interventions2020.csv
+2020,52,Haute-Marne,Piquets de sécurité - surveillances,0,interventions2020.csv
+2020,52,Haute-Marne,Engins explosifs,1,interventions2020.csv
+2020,52,Haute-Marne,Autres opérations diverses,160,interventions2020.csv
+2020,52,Haute-Marne,Divers,1025,interventions2020.csv
+2020,52,Haute-Marne,Opérations diverses,1173,interventions2020.csv
+2020,52,Haute-Marne,Total interventions,11847,interventions2020.csv
+2020,70,Haute-Saône,Catégorie A,C,interventions2020.csv
+2020,70,Haute-Saône,Feux d'habitations-bureaux,570,interventions2020.csv
+2020,70,Haute-Saône,dont feux de cheminées,324,interventions2020.csv
+2020,70,Haute-Saône,Feux d'ERP avec local à sommeil,4,interventions2020.csv
+2020,70,Haute-Saône,Feux d'ERP sans local à sommeil,7,interventions2020.csv
+2020,70,Haute-Saône,Feux de locaux industriels,22,interventions2020.csv
+2020,70,Haute-Saône,Feux de locaux artisanaux,0,interventions2020.csv
+2020,70,Haute-Saône,Feux de locaux agricoles,23,interventions2020.csv
+2020,70,Haute-Saône,Feux sur voie publique,96,interventions2020.csv
+2020,70,Haute-Saône,Feux de véhicules,183,interventions2020.csv
+2020,70,Haute-Saône,Feux de végétations,367,interventions2020.csv
+2020,70,Haute-Saône,Autres feux,80,interventions2020.csv
+2020,70,Haute-Saône,Incendies,1352,interventions2020.csv
+2020,70,Haute-Saône,Accidents sur lieux de travail,406,interventions2020.csv
+2020,70,Haute-Saône,Accidents à domicile,1423,interventions2020.csv
+2020,70,Haute-Saône,Accidents de sport,159,interventions2020.csv
+2020,70,Haute-Saône,Accidents sur voie publique,2337,interventions2020.csv
+2020,70,Haute-Saône,Secours en montagne,0,interventions2020.csv
+2020,70,Haute-Saône,Malaises sur lieux de travail,0,interventions2020.csv
+2020,70,Haute-Saône,Malaises à domicile : urgence vitale,3890,interventions2020.csv
+2020,70,Haute-Saône,Malaises à domicile : carence,2924,interventions2020.csv
+2020,70,Haute-Saône,Malaises en sport,0,interventions2020.csv
+2020,70,Haute-Saône,Malaises sur voie publique,481,interventions2020.csv
+2020,70,Haute-Saône,Autolyses,11,interventions2020.csv
+2020,70,Haute-Saône,Secours en piscines ou eaux intérieures,10,interventions2020.csv
+2020,70,Haute-Saône,Secours en mer (FDSM),0,interventions2020.csv
+2020,70,Haute-Saône,Intoxications,10,interventions2020.csv
+2020,70,Haute-Saône,dont intoxications au CO,9,interventions2020.csv
+2020,70,Haute-Saône,Autres SAV,526,interventions2020.csv
+2020,70,Haute-Saône,Secours à victime,12177,interventions2020.csv
+2020,70,Haute-Saône,Relevage de personnes,788,interventions2020.csv
+2020,70,Haute-Saône,Recherche de personnes,2,interventions2020.csv
+2020,70,Haute-Saône,Aides à personne,790,interventions2020.csv
+2020,70,Haute-Saône,Secours à personne,12967,interventions2020.csv
+2020,70,Haute-Saône,Accidents routiers,603,interventions2020.csv
+2020,70,Haute-Saône,Accidents ferroviaires,2,interventions2020.csv
+2020,70,Haute-Saône,Accidents aériens,0,interventions2020.csv
+2020,70,Haute-Saône,Accidents de navigation,1,interventions2020.csv
+2020,70,Haute-Saône,Accidents de téléportage,0,interventions2020.csv
+2020,70,Haute-Saône,Accidents de circulation,606,interventions2020.csv
+2020,70,Haute-Saône,Odeurs - fuites de gaz,131,interventions2020.csv
+2020,70,Haute-Saône,Odeurs (autres que gaz),0,interventions2020.csv
+2020,70,Haute-Saône,Fait dus à l'électricité,0,interventions2020.csv
+2020,70,Haute-Saône,Pollutions - contaminations,45,interventions2020.csv
+2020,70,Haute-Saône,Autres risques technologiques,20,interventions2020.csv
+2020,70,Haute-Saône,Risques technologiques,196,interventions2020.csv
+2020,70,Haute-Saône,Fuites d'eau,229,interventions2020.csv
+2020,70,Haute-Saône,Inondations,62,interventions2020.csv
+2020,70,Haute-Saône,Ouvertures de portes,0,interventions2020.csv
+2020,70,Haute-Saône,Recherches d'objets,0,interventions2020.csv
+2020,70,Haute-Saône,Bruits suspects,0,interventions2020.csv
+2020,70,Haute-Saône,Protection des biens,291,interventions2020.csv
+2020,70,Haute-Saône,Fausses alertes,145,interventions2020.csv
+2020,70,Haute-Saône,dont fausses alertes DAAF,93,interventions2020.csv
+2020,70,Haute-Saône,Faits d'animaux (hors hyménoptères),235,interventions2020.csv
+2020,70,Haute-Saône,Hyménoptères,1052,interventions2020.csv
+2020,70,Haute-Saône,Dégagements de voies publiques,191,interventions2020.csv
+2020,70,Haute-Saône,Nettoyages de voies publiques,0,interventions2020.csv
+2020,70,Haute-Saône,Éboulements,3,interventions2020.csv
+2020,70,Haute-Saône,Déposes d'objets,267,interventions2020.csv
+2020,70,Haute-Saône,Piquets de sécurité - surveillances,0,interventions2020.csv
+2020,70,Haute-Saône,Engins explosifs,0,interventions2020.csv
+2020,70,Haute-Saône,Autres opérations diverses,266,interventions2020.csv
+2020,70,Haute-Saône,Divers,2159,interventions2020.csv
+2020,70,Haute-Saône,Opérations diverses,2450,interventions2020.csv
+2020,70,Haute-Saône,Total interventions,17571,interventions2020.csv
+2020,88,Vosges,Catégorie A,C,interventions2020.csv
+2020,88,Vosges,Feux d'habitations-bureaux,860,interventions2020.csv
+2020,88,Vosges,dont feux de cheminées,364,interventions2020.csv
+2020,88,Vosges,Feux d'ERP avec local à sommeil,5,interventions2020.csv
+2020,88,Vosges,Feux d'ERP sans local à sommeil,11,interventions2020.csv
+2020,88,Vosges,Feux de locaux industriels,37,interventions2020.csv
+2020,88,Vosges,Feux de locaux artisanaux,8,interventions2020.csv
+2020,88,Vosges,Feux de locaux agricoles,16,interventions2020.csv
+2020,88,Vosges,Feux sur voie publique,295,interventions2020.csv
+2020,88,Vosges,Feux de véhicules,243,interventions2020.csv
+2020,88,Vosges,Feux de végétations,465,interventions2020.csv
+2020,88,Vosges,Autres feux,78,interventions2020.csv
+2020,88,Vosges,Incendies,2018,interventions2020.csv
+2020,88,Vosges,Accidents sur lieux de travail,419,interventions2020.csv
+2020,88,Vosges,Accidents à domicile,2120,interventions2020.csv
+2020,88,Vosges,Accidents de sport,0,interventions2020.csv
+2020,88,Vosges,Accidents sur voie publique,2015,interventions2020.csv
+2020,88,Vosges,Secours en montagne,86,interventions2020.csv
+2020,88,Vosges,Malaises sur lieux de travail,153,interventions2020.csv
+2020,88,Vosges,Malaises à domicile : urgence vitale,6682,interventions2020.csv
+2020,88,Vosges,Malaises à domicile : carence,2348,interventions2020.csv
+2020,88,Vosges,Malaises en sport,0,interventions2020.csv
+2020,88,Vosges,Malaises sur voie publique,2195,interventions2020.csv
+2020,88,Vosges,Autolyses,842,interventions2020.csv
+2020,88,Vosges,Secours en piscines ou eaux intérieures,10,interventions2020.csv
+2020,88,Vosges,Secours en mer (FDSM),0,interventions2020.csv
+2020,88,Vosges,Intoxications,12,interventions2020.csv
+2020,88,Vosges,dont intoxications au CO,11,interventions2020.csv
+2020,88,Vosges,Autres SAV,65,interventions2020.csv
+2020,88,Vosges,Secours à victime,16947,interventions2020.csv
+2020,88,Vosges,Relevage de personnes,1347,interventions2020.csv
+2020,88,Vosges,Recherche de personnes,20,interventions2020.csv
+2020,88,Vosges,Aides à personne,1367,interventions2020.csv
+2020,88,Vosges,Secours à personne,18314,interventions2020.csv
+2020,88,Vosges,Accidents routiers,1345,interventions2020.csv
+2020,88,Vosges,Accidents ferroviaires,1,interventions2020.csv
+2020,88,Vosges,Accidents aériens,1,interventions2020.csv
+2020,88,Vosges,Accidents de navigation,0,interventions2020.csv
+2020,88,Vosges,Accidents de téléportage,0,interventions2020.csv
+2020,88,Vosges,Accidents de circulation,1347,interventions2020.csv
+2020,88,Vosges,Odeurs - fuites de gaz,225,interventions2020.csv
+2020,88,Vosges,Odeurs (autres que gaz),92,interventions2020.csv
+2020,88,Vosges,Fait dus à l'électricité,79,interventions2020.csv
+2020,88,Vosges,Pollutions - contaminations,55,interventions2020.csv
+2020,88,Vosges,Autres risques technologiques,0,interventions2020.csv
+2020,88,Vosges,Risques technologiques,451,interventions2020.csv
+2020,88,Vosges,Fuites d'eau,287,interventions2020.csv
+2020,88,Vosges,Inondations,137,interventions2020.csv
+2020,88,Vosges,Ouvertures de portes,59,interventions2020.csv
+2020,88,Vosges,Recherches d'objets,0,interventions2020.csv
+2020,88,Vosges,Bruits suspects,0,interventions2020.csv
+2020,88,Vosges,Protection des biens,483,interventions2020.csv
+2020,88,Vosges,Fausses alertes,0,interventions2020.csv
+2020,88,Vosges,dont fausses alertes DAAF,0,interventions2020.csv
+2020,88,Vosges,Faits d'animaux (hors hyménoptères),413,interventions2020.csv
+2020,88,Vosges,Hyménoptères,4509,interventions2020.csv
+2020,88,Vosges,Dégagements de voies publiques,802,interventions2020.csv
+2020,88,Vosges,Nettoyages de voies publiques,0,interventions2020.csv
+2020,88,Vosges,Éboulements,1,interventions2020.csv
+2020,88,Vosges,Déposes d'objets,163,interventions2020.csv
+2020,88,Vosges,Piquets de sécurité - surveillances,11,interventions2020.csv
+2020,88,Vosges,Engins explosifs,0,interventions2020.csv
+2020,88,Vosges,Autres opérations diverses,214,interventions2020.csv
+2020,88,Vosges,Divers,6113,interventions2020.csv
+2020,88,Vosges,Opérations diverses,6596,interventions2020.csv
+2020,88,Vosges,Total interventions,28726,interventions2020.csv
+2020,90,Territoire-de-Belfort,Catégorie A,C,interventions2020.csv
+2020,90,Territoire-de-Belfort,Feux d'habitations-bureaux,253,interventions2020.csv
+2020,90,Territoire-de-Belfort,dont feux de cheminées,63,interventions2020.csv
+2020,90,Territoire-de-Belfort,Feux d'ERP avec local à sommeil,4,interventions2020.csv
+2020,90,Territoire-de-Belfort,Feux d'ERP sans local à sommeil,15,interventions2020.csv
+2020,90,Territoire-de-Belfort,Feux de locaux industriels,11,interventions2020.csv
+2020,90,Territoire-de-Belfort,Feux de locaux artisanaux,0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Feux de locaux agricoles,8,interventions2020.csv
+2020,90,Territoire-de-Belfort,Feux sur voie publique,130,interventions2020.csv
+2020,90,Territoire-de-Belfort,Feux de véhicules,88,interventions2020.csv
+2020,90,Territoire-de-Belfort,Feux de végétations,103,interventions2020.csv
+2020,90,Territoire-de-Belfort,Autres feux,48,interventions2020.csv
+2020,90,Territoire-de-Belfort,Incendies,660,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents sur lieux de travail,272,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents à domicile,364,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents de sport,148,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents sur voie publique,750,interventions2020.csv
+2020,90,Territoire-de-Belfort,Secours en montagne,6,interventions2020.csv
+2020,90,Territoire-de-Belfort,Malaises sur lieux de travail,212,interventions2020.csv
+2020,90,Territoire-de-Belfort,Malaises à domicile : urgence vitale,2975,interventions2020.csv
+2020,90,Territoire-de-Belfort,Malaises à domicile : carence,619,interventions2020.csv
+2020,90,Territoire-de-Belfort,Malaises en sport,0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Malaises sur voie publique,909,interventions2020.csv
+2020,90,Territoire-de-Belfort,Autolyses,20,interventions2020.csv
+2020,90,Territoire-de-Belfort,Secours en piscines ou eaux intérieures,3,interventions2020.csv
+2020,90,Territoire-de-Belfort,Secours en mer (FDSM),0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Intoxications,92,interventions2020.csv
+2020,90,Territoire-de-Belfort,dont intoxications au CO,21,interventions2020.csv
+2020,90,Territoire-de-Belfort,Autres SAV,0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Secours à victime,6370,interventions2020.csv
+2020,90,Territoire-de-Belfort,Relevage de personnes,874,interventions2020.csv
+2020,90,Territoire-de-Belfort,Recherche de personnes,3,interventions2020.csv
+2020,90,Territoire-de-Belfort,Aides à personne,877,interventions2020.csv
+2020,90,Territoire-de-Belfort,Secours à personne,7247,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents routiers,429,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents ferroviaires,2,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents aériens,1,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents de navigation,1,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents de téléportage,0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Accidents de circulation,433,interventions2020.csv
+2020,90,Territoire-de-Belfort,Odeurs - fuites de gaz,129,interventions2020.csv
+2020,90,Territoire-de-Belfort,Odeurs (autres que gaz),44,interventions2020.csv
+2020,90,Territoire-de-Belfort,Fait dus à l'électricité,46,interventions2020.csv
+2020,90,Territoire-de-Belfort,Pollutions - contaminations,23,interventions2020.csv
+2020,90,Territoire-de-Belfort,Autres risques technologiques,1,interventions2020.csv
+2020,90,Territoire-de-Belfort,Risques technologiques,243,interventions2020.csv
+2020,90,Territoire-de-Belfort,Fuites d'eau,133,interventions2020.csv
+2020,90,Territoire-de-Belfort,Inondations,86,interventions2020.csv
+2020,90,Territoire-de-Belfort,Ouvertures de portes,111,interventions2020.csv
+2020,90,Territoire-de-Belfort,Recherches d'objets,0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Bruits suspects,0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Protection des biens,330,interventions2020.csv
+2020,90,Territoire-de-Belfort,Fausses alertes,7,interventions2020.csv
+2020,90,Territoire-de-Belfort,dont fausses alertes DAAF,0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Faits d'animaux (hors hyménoptères),209,interventions2020.csv
+2020,90,Territoire-de-Belfort,Hyménoptères,240,interventions2020.csv
+2020,90,Territoire-de-Belfort,Dégagements de voies publiques,28,interventions2020.csv
+2020,90,Territoire-de-Belfort,Nettoyages de voies publiques,7,interventions2020.csv
+2020,90,Territoire-de-Belfort,Éboulements,7,interventions2020.csv
+2020,90,Territoire-de-Belfort,Déposes d'objets,103,interventions2020.csv
+2020,90,Territoire-de-Belfort,Piquets de sécurité - surveillances,0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Engins explosifs,0,interventions2020.csv
+2020,90,Territoire-de-Belfort,Autres opérations diverses,87,interventions2020.csv
+2020,90,Territoire-de-Belfort,Divers,688,interventions2020.csv
+2020,90,Territoire-de-Belfort,Opérations diverses,1018,interventions2020.csv
+2020,90,Territoire-de-Belfort,Total interventions,9601,interventions2020.csv
+2021,21,Côte-d'Or,Catégorie A,B,interventions2021.csv
+2021,21,Côte-d'Or,Feux d'habitations-bureaux,604,interventions2021.csv
+2021,21,Côte-d'Or,dont feux de cheminées,328,interventions2021.csv
+2021,21,Côte-d'Or,Feux d'ERP avec local à sommeil,10,interventions2021.csv
+2021,21,Côte-d'Or,Feux d'ERP sans local à sommeil,47,interventions2021.csv
+2021,21,Côte-d'Or,Feux de locaux industriels,35,interventions2021.csv
+2021,21,Côte-d'Or,Feux de locaux artisanaux,7,interventions2021.csv
+2021,21,Côte-d'Or,Feux de locaux agricoles,20,interventions2021.csv
+2021,21,Côte-d'Or,Feux sur voie publique,173,interventions2021.csv
+2021,21,Côte-d'Or,Feux de véhicules,383,interventions2021.csv
+2021,21,Côte-d'Or,Feux de végétations,270,interventions2021.csv
+2021,21,Côte-d'Or,Autres feux,466,interventions2021.csv
+2021,21,Côte-d'Or,Incendies,2015,interventions2021.csv
+2021,21,Côte-d'Or,Accidents sur lieux de travail,506,interventions2021.csv
+2021,21,Côte-d'Or,Accidents à domicile,2255,interventions2021.csv
+2021,21,Côte-d'Or,Accidents de sport,376,interventions2021.csv
+2021,21,Côte-d'Or,Accidents sur voie publique,1893,interventions2021.csv
+2021,21,Côte-d'Or,Secours en montagne,0,interventions2021.csv
+2021,21,Côte-d'Or,Malaises sur lieux de travail,471,interventions2021.csv
+2021,21,Côte-d'Or,Malaises à domicile : urgence vitale,5000,interventions2021.csv
+2021,21,Côte-d'Or,Malaises à domicile : carence,4275,interventions2021.csv
+2021,21,Côte-d'Or,Malaises en sport,62,interventions2021.csv
+2021,21,Côte-d'Or,Malaises sur voie publique,2897,interventions2021.csv
+2021,21,Côte-d'Or,Autolyses,799,interventions2021.csv
+2021,21,Côte-d'Or,Secours en piscines ou eaux intérieures,10,interventions2021.csv
+2021,21,Côte-d'Or,Secours en mer (FDSM),0,interventions2021.csv
+2021,21,Côte-d'Or,Intoxications,277,interventions2021.csv
+2021,21,Côte-d'Or,dont intoxications au CO,46,interventions2021.csv
+2021,21,Côte-d'Or,Autres SAV,1203,interventions2021.csv
+2021,21,Côte-d'Or,Secours à victime,20024,interventions2021.csv
+2021,21,Côte-d'Or,Relevage de personnes,615,interventions2021.csv
+2021,21,Côte-d'Or,Recherche de personnes,5,interventions2021.csv
+2021,21,Côte-d'Or,Aides à personne,620,interventions2021.csv
+2021,21,Côte-d'Or,Secours à personne,20644,interventions2021.csv
+2021,21,Côte-d'Or,Accidents routiers,2134,interventions2021.csv
+2021,21,Côte-d'Or,Accidents ferroviaires,11,interventions2021.csv
+2021,21,Côte-d'Or,Accidents aériens,6,interventions2021.csv
+2021,21,Côte-d'Or,Accidents de navigation,2,interventions2021.csv
+2021,21,Côte-d'Or,Accidents de téléportage,0,interventions2021.csv
+2021,21,Côte-d'Or,Accidents de circulation,2153,interventions2021.csv
+2021,21,Côte-d'Or,Odeurs - fuites de gaz,195,interventions2021.csv
+2021,21,Côte-d'Or,Odeurs (autres que gaz),157,interventions2021.csv
+2021,21,Côte-d'Or,Fait dus à l'électricité,29,interventions2021.csv
+2021,21,Côte-d'Or,Pollutions - contaminations,23,interventions2021.csv
+2021,21,Côte-d'Or,Autres risques technologiques,4,interventions2021.csv
+2021,21,Côte-d'Or,Risques technologiques,408,interventions2021.csv
+2021,21,Côte-d'Or,Fuites d'eau,451,interventions2021.csv
+2021,21,Côte-d'Or,Inondations,244,interventions2021.csv
+2021,21,Côte-d'Or,Ouvertures de portes,0,interventions2021.csv
+2021,21,Côte-d'Or,Recherches d'objets,4,interventions2021.csv
+2021,21,Côte-d'Or,Bruits suspects,0,interventions2021.csv
+2021,21,Côte-d'Or,Protection des biens,699,interventions2021.csv
+2021,21,Côte-d'Or,Fausses alertes,0,interventions2021.csv
+2021,21,Côte-d'Or,dont fausses alertes DAAF,0,interventions2021.csv
+2021,21,Côte-d'Or,Faits d'animaux (hors hyménoptères),186,interventions2021.csv
+2021,21,Côte-d'Or,Hyménoptères,195,interventions2021.csv
+2021,21,Côte-d'Or,Dégagements de voies publiques,9,interventions2021.csv
+2021,21,Côte-d'Or,Nettoyages de voies publiques,0,interventions2021.csv
+2021,21,Côte-d'Or,Éboulements,7,interventions2021.csv
+2021,21,Côte-d'Or,Déposes d'objets,65,interventions2021.csv
+2021,21,Côte-d'Or,Piquets de sécurité - surveillances,19,interventions2021.csv
+2021,21,Côte-d'Or,Engins explosifs,0,interventions2021.csv
+2021,21,Côte-d'Or,Autres opérations diverses,836,interventions2021.csv
+2021,21,Côte-d'Or,Divers,1317,interventions2021.csv
+2021,21,Côte-d'Or,Opérations diverses,2016,interventions2021.csv
+2021,21,Côte-d'Or,Total interventions,27236,interventions2021.csv
+2021,25,Doubs,Catégorie A,B,interventions2021.csv
+2021,25,Doubs,Feux d'habitations-bureaux,831,interventions2021.csv
+2021,25,Doubs,dont feux de cheminées,442,interventions2021.csv
+2021,25,Doubs,Feux d'ERP avec local à sommeil,11,interventions2021.csv
+2021,25,Doubs,Feux d'ERP sans local à sommeil,46,interventions2021.csv
+2021,25,Doubs,Feux de locaux industriels,51,interventions2021.csv
+2021,25,Doubs,Feux de locaux artisanaux,24,interventions2021.csv
+2021,25,Doubs,Feux de locaux agricoles,35,interventions2021.csv
+2021,25,Doubs,Feux sur voie publique,451,interventions2021.csv
+2021,25,Doubs,Feux de véhicules,322,interventions2021.csv
+2021,25,Doubs,Feux de végétations,262,interventions2021.csv
+2021,25,Doubs,Autres feux,253,interventions2021.csv
+2021,25,Doubs,Incendies,2286,interventions2021.csv
+2021,25,Doubs,Accidents sur lieux de travail,828,interventions2021.csv
+2021,25,Doubs,Accidents à domicile,2563,interventions2021.csv
+2021,25,Doubs,Accidents de sport,324,interventions2021.csv
+2021,25,Doubs,Accidents sur voie publique,5060,interventions2021.csv
+2021,25,Doubs,Secours en montagne,41,interventions2021.csv
+2021,25,Doubs,Malaises sur lieux de travail,790,interventions2021.csv
+2021,25,Doubs,Malaises à domicile : urgence vitale,7635,interventions2021.csv
+2021,25,Doubs,Malaises à domicile : carence,6226,interventions2021.csv
+2021,25,Doubs,Malaises en sport,60,interventions2021.csv
+2021,25,Doubs,Malaises sur voie publique,2981,interventions2021.csv
+2021,25,Doubs,Autolyses,1074,interventions2021.csv
+2021,25,Doubs,Secours en piscines ou eaux intérieures,21,interventions2021.csv
+2021,25,Doubs,Secours en mer (FDSM),0,interventions2021.csv
+2021,25,Doubs,Intoxications,52,interventions2021.csv
+2021,25,Doubs,dont intoxications au CO,50,interventions2021.csv
+2021,25,Doubs,Autres SAV,721,interventions2021.csv
+2021,25,Doubs,Secours à victime,28376,interventions2021.csv
+2021,25,Doubs,Relevage de personnes,2100,interventions2021.csv
+2021,25,Doubs,Recherche de personnes,28,interventions2021.csv
+2021,25,Doubs,Aides à personne,2128,interventions2021.csv
+2021,25,Doubs,Secours à personne,30504,interventions2021.csv
+2021,25,Doubs,Accidents routiers,2145,interventions2021.csv
+2021,25,Doubs,Accidents ferroviaires,6,interventions2021.csv
+2021,25,Doubs,Accidents aériens,3,interventions2021.csv
+2021,25,Doubs,Accidents de navigation,4,interventions2021.csv
+2021,25,Doubs,Accidents de téléportage,30,interventions2021.csv
+2021,25,Doubs,Accidents de circulation,2188,interventions2021.csv
+2021,25,Doubs,Odeurs - fuites de gaz,117,interventions2021.csv
+2021,25,Doubs,Odeurs (autres que gaz),194,interventions2021.csv
+2021,25,Doubs,Fait dus à l'électricité,0,interventions2021.csv
+2021,25,Doubs,Pollutions - contaminations,49,interventions2021.csv
+2021,25,Doubs,Autres risques technologiques,40,interventions2021.csv
+2021,25,Doubs,Risques technologiques,400,interventions2021.csv
+2021,25,Doubs,Fuites d'eau,683,interventions2021.csv
+2021,25,Doubs,Inondations,0,interventions2021.csv
+2021,25,Doubs,Ouvertures de portes,434,interventions2021.csv
+2021,25,Doubs,Recherches d'objets,88,interventions2021.csv
+2021,25,Doubs,Bruits suspects,0,interventions2021.csv
+2021,25,Doubs,Protection des biens,1205,interventions2021.csv
+2021,25,Doubs,Fausses alertes,685,interventions2021.csv
+2021,25,Doubs,dont fausses alertes DAAF,191,interventions2021.csv
+2021,25,Doubs,Faits d'animaux (hors hyménoptères),451,interventions2021.csv
+2021,25,Doubs,Hyménoptères,129,interventions2021.csv
+2021,25,Doubs,Dégagements de voies publiques,30,interventions2021.csv
+2021,25,Doubs,Nettoyages de voies publiques,0,interventions2021.csv
+2021,25,Doubs,Éboulements,5,interventions2021.csv
+2021,25,Doubs,Déposes d'objets,60,interventions2021.csv
+2021,25,Doubs,Piquets de sécurité - surveillances,0,interventions2021.csv
+2021,25,Doubs,Engins explosifs,0,interventions2021.csv
+2021,25,Doubs,Autres opérations diverses,104,interventions2021.csv
+2021,25,Doubs,Divers,1464,interventions2021.csv
+2021,25,Doubs,Opérations diverses,2669,interventions2021.csv
+2021,25,Doubs,Total interventions,38047,interventions2021.csv
+2021,39,Jura,Catégorie A,C,interventions2021.csv
+2021,39,Jura,Feux d'habitations-bureaux,528,interventions2021.csv
+2021,39,Jura,dont feux de cheminées,301,interventions2021.csv
+2021,39,Jura,Feux d'ERP avec local à sommeil,7,interventions2021.csv
+2021,39,Jura,Feux d'ERP sans local à sommeil,22,interventions2021.csv
+2021,39,Jura,Feux de locaux industriels,19,interventions2021.csv
+2021,39,Jura,Feux de locaux artisanaux,0,interventions2021.csv
+2021,39,Jura,Feux de locaux agricoles,25,interventions2021.csv
+2021,39,Jura,Feux sur voie publique,121,interventions2021.csv
+2021,39,Jura,Feux de véhicules,131,interventions2021.csv
+2021,39,Jura,Feux de végétations,169,interventions2021.csv
+2021,39,Jura,Autres feux,260,interventions2021.csv
+2021,39,Jura,Incendies,1282,interventions2021.csv
+2021,39,Jura,Accidents sur lieux de travail,363,interventions2021.csv
+2021,39,Jura,Accidents à domicile,937,interventions2021.csv
+2021,39,Jura,Accidents de sport,397,interventions2021.csv
+2021,39,Jura,Accidents sur voie publique,0,interventions2021.csv
+2021,39,Jura,Secours en montagne,135,interventions2021.csv
+2021,39,Jura,Malaises sur lieux de travail,261,interventions2021.csv
+2021,39,Jura,Malaises à domicile : urgence vitale,5360,interventions2021.csv
+2021,39,Jura,Malaises à domicile : carence,3459,interventions2021.csv
+2021,39,Jura,Malaises en sport,0,interventions2021.csv
+2021,39,Jura,Malaises sur voie publique,2662,interventions2021.csv
+2021,39,Jura,Autolyses,56,interventions2021.csv
+2021,39,Jura,Secours en piscines ou eaux intérieures,24,interventions2021.csv
+2021,39,Jura,Secours en mer (FDSM),0,interventions2021.csv
+2021,39,Jura,Intoxications,23,interventions2021.csv
+2021,39,Jura,dont intoxications au CO,0,interventions2021.csv
+2021,39,Jura,Autres SAV,6,interventions2021.csv
+2021,39,Jura,Secours à victime,13683,interventions2021.csv
+2021,39,Jura,Relevage de personnes,924,interventions2021.csv
+2021,39,Jura,Recherche de personnes,28,interventions2021.csv
+2021,39,Jura,Aides à personne,952,interventions2021.csv
+2021,39,Jura,Secours à personne,14635,interventions2021.csv
+2021,39,Jura,Accidents routiers,1124,interventions2021.csv
+2021,39,Jura,Accidents ferroviaires,2,interventions2021.csv
+2021,39,Jura,Accidents aériens,4,interventions2021.csv
+2021,39,Jura,Accidents de navigation,1,interventions2021.csv
+2021,39,Jura,Accidents de téléportage,0,interventions2021.csv
+2021,39,Jura,Accidents de circulation,1131,interventions2021.csv
+2021,39,Jura,Odeurs - fuites de gaz,65,interventions2021.csv
+2021,39,Jura,Odeurs (autres que gaz),138,interventions2021.csv
+2021,39,Jura,Fait dus à l'électricité,87,interventions2021.csv
+2021,39,Jura,Pollutions - contaminations,34,interventions2021.csv
+2021,39,Jura,Autres risques technologiques,60,interventions2021.csv
+2021,39,Jura,Risques technologiques,384,interventions2021.csv
+2021,39,Jura,Fuites d'eau,149,interventions2021.csv
+2021,39,Jura,Inondations,1,interventions2021.csv
+2021,39,Jura,Ouvertures de portes,176,interventions2021.csv
+2021,39,Jura,Recherches d'objets,4,interventions2021.csv
+2021,39,Jura,Bruits suspects,0,interventions2021.csv
+2021,39,Jura,Protection des biens,330,interventions2021.csv
+2021,39,Jura,Fausses alertes,0,interventions2021.csv
+2021,39,Jura,dont fausses alertes DAAF,0,interventions2021.csv
+2021,39,Jura,Faits d'animaux (hors hyménoptères),0,interventions2021.csv
+2021,39,Jura,Hyménoptères,153,interventions2021.csv
+2021,39,Jura,Dégagements de voies publiques,14,interventions2021.csv
+2021,39,Jura,Nettoyages de voies publiques,1,interventions2021.csv
+2021,39,Jura,Éboulements,1,interventions2021.csv
+2021,39,Jura,Déposes d'objets,99,interventions2021.csv
+2021,39,Jura,Piquets de sécurité - surveillances,0,interventions2021.csv
+2021,39,Jura,Engins explosifs,0,interventions2021.csv
+2021,39,Jura,Autres opérations diverses,110,interventions2021.csv
+2021,39,Jura,Divers,378,interventions2021.csv
+2021,39,Jura,Opérations diverses,708,interventions2021.csv
+2021,39,Jura,Total interventions,18140,interventions2021.csv
+2021,52,Haute-Marne,Catégorie A,C,interventions2021.csv
+2021,52,Haute-Marne,Feux d'habitations-bureaux,513,interventions2021.csv
+2021,52,Haute-Marne,dont feux de cheminées,243,interventions2021.csv
+2021,52,Haute-Marne,Feux d'ERP avec local à sommeil,205,interventions2021.csv
+2021,52,Haute-Marne,Feux d'ERP sans local à sommeil,191,interventions2021.csv
+2021,52,Haute-Marne,Feux de locaux industriels,10,interventions2021.csv
+2021,52,Haute-Marne,Feux de locaux artisanaux,2,interventions2021.csv
+2021,52,Haute-Marne,Feux de locaux agricoles,17,interventions2021.csv
+2021,52,Haute-Marne,Feux sur voie publique,65,interventions2021.csv
+2021,52,Haute-Marne,Feux de véhicules,160,interventions2021.csv
+2021,52,Haute-Marne,Feux de végétations,126,interventions2021.csv
+2021,52,Haute-Marne,Autres feux,79,interventions2021.csv
+2021,52,Haute-Marne,Incendies,1368,interventions2021.csv
+2021,52,Haute-Marne,Accidents sur lieux de travail,49,interventions2021.csv
+2021,52,Haute-Marne,Accidents à domicile,255,interventions2021.csv
+2021,52,Haute-Marne,Accidents de sport,22,interventions2021.csv
+2021,52,Haute-Marne,Accidents sur voie publique,51,interventions2021.csv
+2021,52,Haute-Marne,Secours en montagne,0,interventions2021.csv
+2021,52,Haute-Marne,Malaises sur lieux de travail,111,interventions2021.csv
+2021,52,Haute-Marne,Malaises à domicile : urgence vitale,4753,interventions2021.csv
+2021,52,Haute-Marne,Malaises à domicile : carence,594,interventions2021.csv
+2021,52,Haute-Marne,Malaises en sport,6,interventions2021.csv
+2021,52,Haute-Marne,Malaises sur voie publique,1026,interventions2021.csv
+2021,52,Haute-Marne,Autolyses,308,interventions2021.csv
+2021,52,Haute-Marne,Secours en piscines ou eaux intérieures,4,interventions2021.csv
+2021,52,Haute-Marne,Secours en mer (FDSM),0,interventions2021.csv
+2021,52,Haute-Marne,Intoxications,6,interventions2021.csv
+2021,52,Haute-Marne,dont intoxications au CO,4,interventions2021.csv
+2021,52,Haute-Marne,Autres SAV,745,interventions2021.csv
+2021,52,Haute-Marne,Secours à victime,7930,interventions2021.csv
+2021,52,Haute-Marne,Relevage de personnes,0,interventions2021.csv
+2021,52,Haute-Marne,Recherche de personnes,0,interventions2021.csv
+2021,52,Haute-Marne,Aides à personne,0,interventions2021.csv
+2021,52,Haute-Marne,Secours à personne,7930,interventions2021.csv
+2021,52,Haute-Marne,Accidents routiers,822,interventions2021.csv
+2021,52,Haute-Marne,Accidents ferroviaires,0,interventions2021.csv
+2021,52,Haute-Marne,Accidents aériens,1,interventions2021.csv
+2021,52,Haute-Marne,Accidents de navigation,0,interventions2021.csv
+2021,52,Haute-Marne,Accidents de téléportage,0,interventions2021.csv
+2021,52,Haute-Marne,Accidents de circulation,823,interventions2021.csv
+2021,52,Haute-Marne,Odeurs - fuites de gaz,70,interventions2021.csv
+2021,52,Haute-Marne,Odeurs (autres que gaz),54,interventions2021.csv
+2021,52,Haute-Marne,Fait dus à l'électricité,12,interventions2021.csv
+2021,52,Haute-Marne,Pollutions - contaminations,15,interventions2021.csv
+2021,52,Haute-Marne,Autres risques technologiques,8,interventions2021.csv
+2021,52,Haute-Marne,Risques technologiques,159,interventions2021.csv
+2021,52,Haute-Marne,Fuites d'eau,64,interventions2021.csv
+2021,52,Haute-Marne,Inondations,523,interventions2021.csv
+2021,52,Haute-Marne,Ouvertures de portes,23,interventions2021.csv
+2021,52,Haute-Marne,Recherches d'objets,0,interventions2021.csv
+2021,52,Haute-Marne,Bruits suspects,0,interventions2021.csv
+2021,52,Haute-Marne,Protection des biens,610,interventions2021.csv
+2021,52,Haute-Marne,Fausses alertes,0,interventions2021.csv
+2021,52,Haute-Marne,dont fausses alertes DAAF,0,interventions2021.csv
+2021,52,Haute-Marne,Faits d'animaux (hors hyménoptères),170,interventions2021.csv
+2021,52,Haute-Marne,Hyménoptères,15,interventions2021.csv
+2021,52,Haute-Marne,Dégagements de voies publiques,17,interventions2021.csv
+2021,52,Haute-Marne,Nettoyages de voies publiques,0,interventions2021.csv
+2021,52,Haute-Marne,Éboulements,0,interventions2021.csv
+2021,52,Haute-Marne,Déposes d'objets,15,interventions2021.csv
+2021,52,Haute-Marne,Piquets de sécurité - surveillances,16,interventions2021.csv
+2021,52,Haute-Marne,Engins explosifs,1,interventions2021.csv
+2021,52,Haute-Marne,Autres opérations diverses,234,interventions2021.csv
+2021,52,Haute-Marne,Divers,468,interventions2021.csv
+2021,52,Haute-Marne,Opérations diverses,1078,interventions2021.csv
+2021,52,Haute-Marne,Total interventions,11358,interventions2021.csv
+2021,70,Haute-Saône,Catégorie A,C,interventions2021.csv
+2021,70,Haute-Saône,Feux d'habitations-bureaux,647,interventions2021.csv
+2021,70,Haute-Saône,dont feux de cheminées,407,interventions2021.csv
+2021,70,Haute-Saône,Feux d'ERP avec local à sommeil,4,interventions2021.csv
+2021,70,Haute-Saône,Feux d'ERP sans local à sommeil,10,interventions2021.csv
+2021,70,Haute-Saône,Feux de locaux industriels,26,interventions2021.csv
+2021,70,Haute-Saône,Feux de locaux artisanaux,0,interventions2021.csv
+2021,70,Haute-Saône,Feux de locaux agricoles,25,interventions2021.csv
+2021,70,Haute-Saône,Feux sur voie publique,110,interventions2021.csv
+2021,70,Haute-Saône,Feux de véhicules,168,interventions2021.csv
+2021,70,Haute-Saône,Feux de végétations,223,interventions2021.csv
+2021,70,Haute-Saône,Autres feux,88,interventions2021.csv
+2021,70,Haute-Saône,Incendies,1301,interventions2021.csv
+2021,70,Haute-Saône,Accidents sur lieux de travail,436,interventions2021.csv
+2021,70,Haute-Saône,Accidents à domicile,1771,interventions2021.csv
+2021,70,Haute-Saône,Accidents de sport,202,interventions2021.csv
+2021,70,Haute-Saône,Accidents sur voie publique,2561,interventions2021.csv
+2021,70,Haute-Saône,Secours en montagne,0,interventions2021.csv
+2021,70,Haute-Saône,Malaises sur lieux de travail,0,interventions2021.csv
+2021,70,Haute-Saône,Malaises à domicile : urgence vitale,4304,interventions2021.csv
+2021,70,Haute-Saône,Malaises à domicile : carence,3580,interventions2021.csv
+2021,70,Haute-Saône,Malaises en sport,0,interventions2021.csv
+2021,70,Haute-Saône,Malaises sur voie publique,532,interventions2021.csv
+2021,70,Haute-Saône,Autolyses,18,interventions2021.csv
+2021,70,Haute-Saône,Secours en piscines ou eaux intérieures,6,interventions2021.csv
+2021,70,Haute-Saône,Secours en mer (FDSM),0,interventions2021.csv
+2021,70,Haute-Saône,Intoxications,25,interventions2021.csv
+2021,70,Haute-Saône,dont intoxications au CO,23,interventions2021.csv
+2021,70,Haute-Saône,Autres SAV,540,interventions2021.csv
+2021,70,Haute-Saône,Secours à victime,13975,interventions2021.csv
+2021,70,Haute-Saône,Relevage de personnes,657,interventions2021.csv
+2021,70,Haute-Saône,Recherche de personnes,2,interventions2021.csv
+2021,70,Haute-Saône,Aides à personne,659,interventions2021.csv
+2021,70,Haute-Saône,Secours à personne,14634,interventions2021.csv
+2021,70,Haute-Saône,Accidents routiers,849,interventions2021.csv
+2021,70,Haute-Saône,Accidents ferroviaires,0,interventions2021.csv
+2021,70,Haute-Saône,Accidents aériens,1,interventions2021.csv
+2021,70,Haute-Saône,Accidents de navigation,2,interventions2021.csv
+2021,70,Haute-Saône,Accidents de téléportage,0,interventions2021.csv
+2021,70,Haute-Saône,Accidents de circulation,852,interventions2021.csv
+2021,70,Haute-Saône,Odeurs - fuites de gaz,112,interventions2021.csv
+2021,70,Haute-Saône,Odeurs (autres que gaz),0,interventions2021.csv
+2021,70,Haute-Saône,Fait dus à l'électricité,0,interventions2021.csv
+2021,70,Haute-Saône,Pollutions - contaminations,50,interventions2021.csv
+2021,70,Haute-Saône,Autres risques technologiques,28,interventions2021.csv
+2021,70,Haute-Saône,Risques technologiques,190,interventions2021.csv
+2021,70,Haute-Saône,Fuites d'eau,283,interventions2021.csv
+2021,70,Haute-Saône,Inondations,315,interventions2021.csv
+2021,70,Haute-Saône,Ouvertures de portes,0,interventions2021.csv
+2021,70,Haute-Saône,Recherches d'objets,0,interventions2021.csv
+2021,70,Haute-Saône,Bruits suspects,0,interventions2021.csv
+2021,70,Haute-Saône,Protection des biens,598,interventions2021.csv
+2021,70,Haute-Saône,Fausses alertes,151,interventions2021.csv
+2021,70,Haute-Saône,dont fausses alertes DAAF,97,interventions2021.csv
+2021,70,Haute-Saône,Faits d'animaux (hors hyménoptères),288,interventions2021.csv
+2021,70,Haute-Saône,Hyménoptères,159,interventions2021.csv
+2021,70,Haute-Saône,Dégagements de voies publiques,35,interventions2021.csv
+2021,70,Haute-Saône,Nettoyages de voies publiques,0,interventions2021.csv
+2021,70,Haute-Saône,Éboulements,7,interventions2021.csv
+2021,70,Haute-Saône,Déposes d'objets,58,interventions2021.csv
+2021,70,Haute-Saône,Piquets de sécurité - surveillances,0,interventions2021.csv
+2021,70,Haute-Saône,Engins explosifs,2,interventions2021.csv
+2021,70,Haute-Saône,Autres opérations diverses,366,interventions2021.csv
+2021,70,Haute-Saône,Divers,1066,interventions2021.csv
+2021,70,Haute-Saône,Opérations diverses,1664,interventions2021.csv
+2021,70,Haute-Saône,Total interventions,18641,interventions2021.csv
+2021,88,Vosges,Catégorie A,C,interventions2021.csv
+2021,88,Vosges,Feux d'habitations-bureaux,948,interventions2021.csv
+2021,88,Vosges,dont feux de cheminées,462,interventions2021.csv
+2021,88,Vosges,Feux d'ERP avec local à sommeil,8,interventions2021.csv
+2021,88,Vosges,Feux d'ERP sans local à sommeil,13,interventions2021.csv
+2021,88,Vosges,Feux de locaux industriels,40,interventions2021.csv
+2021,88,Vosges,Feux de locaux artisanaux,3,interventions2021.csv
+2021,88,Vosges,Feux de locaux agricoles,10,interventions2021.csv
+2021,88,Vosges,Feux sur voie publique,280,interventions2021.csv
+2021,88,Vosges,Feux de véhicules,204,interventions2021.csv
+2021,88,Vosges,Feux de végétations,210,interventions2021.csv
+2021,88,Vosges,Autres feux,89,interventions2021.csv
+2021,88,Vosges,Incendies,1805,interventions2021.csv
+2021,88,Vosges,Accidents sur lieux de travail,445,interventions2021.csv
+2021,88,Vosges,Accidents à domicile,1629,interventions2021.csv
+2021,88,Vosges,Accidents de sport,0,interventions2021.csv
+2021,88,Vosges,Accidents sur voie publique,2300,interventions2021.csv
+2021,88,Vosges,Secours en montagne,153,interventions2021.csv
+2021,88,Vosges,Malaises sur lieux de travail,224,interventions2021.csv
+2021,88,Vosges,Malaises à domicile : urgence vitale,7131,interventions2021.csv
+2021,88,Vosges,Malaises à domicile : carence,1790,interventions2021.csv
+2021,88,Vosges,Malaises en sport,0,interventions2021.csv
+2021,88,Vosges,Malaises sur voie publique,2615,interventions2021.csv
+2021,88,Vosges,Autolyses,978,interventions2021.csv
+2021,88,Vosges,Secours en piscines ou eaux intérieures,10,interventions2021.csv
+2021,88,Vosges,Secours en mer (FDSM),0,interventions2021.csv
+2021,88,Vosges,Intoxications,20,interventions2021.csv
+2021,88,Vosges,dont intoxications au CO,0,interventions2021.csv
+2021,88,Vosges,Autres SAV,96,interventions2021.csv
+2021,88,Vosges,Secours à victime,17391,interventions2021.csv
+2021,88,Vosges,Relevage de personnes,1247,interventions2021.csv
+2021,88,Vosges,Recherche de personnes,16,interventions2021.csv
+2021,88,Vosges,Aides à personne,1263,interventions2021.csv
+2021,88,Vosges,Secours à personne,18654,interventions2021.csv
+2021,88,Vosges,Accidents routiers,1574,interventions2021.csv
+2021,88,Vosges,Accidents ferroviaires,1,interventions2021.csv
+2021,88,Vosges,Accidents aériens,0,interventions2021.csv
+2021,88,Vosges,Accidents de navigation,0,interventions2021.csv
+2021,88,Vosges,Accidents de téléportage,0,interventions2021.csv
+2021,88,Vosges,Accidents de circulation,1575,interventions2021.csv
+2021,88,Vosges,Odeurs - fuites de gaz,207,interventions2021.csv
+2021,88,Vosges,Odeurs (autres que gaz),111,interventions2021.csv
+2021,88,Vosges,Fait dus à l'électricité,85,interventions2021.csv
+2021,88,Vosges,Pollutions - contaminations,69,interventions2021.csv
+2021,88,Vosges,Autres risques technologiques,0,interventions2021.csv
+2021,88,Vosges,Risques technologiques,472,interventions2021.csv
+2021,88,Vosges,Fuites d'eau,347,interventions2021.csv
+2021,88,Vosges,Inondations,387,interventions2021.csv
+2021,88,Vosges,Ouvertures de portes,59,interventions2021.csv
+2021,88,Vosges,Recherches d'objets,0,interventions2021.csv
+2021,88,Vosges,Bruits suspects,0,interventions2021.csv
+2021,88,Vosges,Protection des biens,793,interventions2021.csv
+2021,88,Vosges,Fausses alertes,0,interventions2021.csv
+2021,88,Vosges,dont fausses alertes DAAF,0,interventions2021.csv
+2021,88,Vosges,Faits d'animaux (hors hyménoptères),356,interventions2021.csv
+2021,88,Vosges,Hyménoptères,341,interventions2021.csv
+2021,88,Vosges,Dégagements de voies publiques,324,interventions2021.csv
+2021,88,Vosges,Nettoyages de voies publiques,0,interventions2021.csv
+2021,88,Vosges,Éboulements,1,interventions2021.csv
+2021,88,Vosges,Déposes d'objets,32,interventions2021.csv
+2021,88,Vosges,Piquets de sécurité - surveillances,21,interventions2021.csv
+2021,88,Vosges,Engins explosifs,0,interventions2021.csv
+2021,88,Vosges,Autres opérations diverses,221,interventions2021.csv
+2021,88,Vosges,Divers,1296,interventions2021.csv
+2021,88,Vosges,Opérations diverses,2089,interventions2021.csv
+2021,88,Vosges,Total interventions,24595,interventions2021.csv
+2021,90,Territoire-de-Belfort,Catégorie A,C,interventions2021.csv
+2021,90,Territoire-de-Belfort,Feux d'habitations-bureaux,181,interventions2021.csv
+2021,90,Territoire-de-Belfort,dont feux de cheminées,70,interventions2021.csv
+2021,90,Territoire-de-Belfort,Feux d'ERP avec local à sommeil,4,interventions2021.csv
+2021,90,Territoire-de-Belfort,Feux d'ERP sans local à sommeil,16,interventions2021.csv
+2021,90,Territoire-de-Belfort,Feux de locaux industriels,6,interventions2021.csv
+2021,90,Territoire-de-Belfort,Feux de locaux artisanaux,0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Feux de locaux agricoles,6,interventions2021.csv
+2021,90,Territoire-de-Belfort,Feux sur voie publique,178,interventions2021.csv
+2021,90,Territoire-de-Belfort,Feux de véhicules,85,interventions2021.csv
+2021,90,Territoire-de-Belfort,Feux de végétations,57,interventions2021.csv
+2021,90,Territoire-de-Belfort,Autres feux,106,interventions2021.csv
+2021,90,Territoire-de-Belfort,Incendies,639,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents sur lieux de travail,344,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents à domicile,461,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents de sport,192,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents sur voie publique,778,interventions2021.csv
+2021,90,Territoire-de-Belfort,Secours en montagne,4,interventions2021.csv
+2021,90,Territoire-de-Belfort,Malaises sur lieux de travail,170,interventions2021.csv
+2021,90,Territoire-de-Belfort,Malaises à domicile : urgence vitale,2850,interventions2021.csv
+2021,90,Territoire-de-Belfort,Malaises à domicile : carence,459,interventions2021.csv
+2021,90,Territoire-de-Belfort,Malaises en sport,0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Malaises sur voie publique,942,interventions2021.csv
+2021,90,Territoire-de-Belfort,Autolyses,18,interventions2021.csv
+2021,90,Territoire-de-Belfort,Secours en piscines ou eaux intérieures,3,interventions2021.csv
+2021,90,Territoire-de-Belfort,Secours en mer (FDSM),0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Intoxications,120,interventions2021.csv
+2021,90,Territoire-de-Belfort,dont intoxications au CO,24,interventions2021.csv
+2021,90,Territoire-de-Belfort,Autres SAV,0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Secours à victime,6341,interventions2021.csv
+2021,90,Territoire-de-Belfort,Relevage de personnes,872,interventions2021.csv
+2021,90,Territoire-de-Belfort,Recherche de personnes,3,interventions2021.csv
+2021,90,Territoire-de-Belfort,Aides à personne,875,interventions2021.csv
+2021,90,Territoire-de-Belfort,Secours à personne,7216,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents routiers,502,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents ferroviaires,2,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents aériens,0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents de navigation,1,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents de téléportage,0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Accidents de circulation,505,interventions2021.csv
+2021,90,Territoire-de-Belfort,Odeurs - fuites de gaz,98,interventions2021.csv
+2021,90,Territoire-de-Belfort,Odeurs (autres que gaz),39,interventions2021.csv
+2021,90,Territoire-de-Belfort,Fait dus à l'électricité,45,interventions2021.csv
+2021,90,Territoire-de-Belfort,Pollutions - contaminations,26,interventions2021.csv
+2021,90,Territoire-de-Belfort,Autres risques technologiques,1,interventions2021.csv
+2021,90,Territoire-de-Belfort,Risques technologiques,209,interventions2021.csv
+2021,90,Territoire-de-Belfort,Fuites d'eau,177,interventions2021.csv
+2021,90,Territoire-de-Belfort,Inondations,82,interventions2021.csv
+2021,90,Territoire-de-Belfort,Ouvertures de portes,69,interventions2021.csv
+2021,90,Territoire-de-Belfort,Recherches d'objets,0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Bruits suspects,0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Protection des biens,328,interventions2021.csv
+2021,90,Territoire-de-Belfort,Fausses alertes,7,interventions2021.csv
+2021,90,Territoire-de-Belfort,dont fausses alertes DAAF,0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Faits d'animaux (hors hyménoptères),173,interventions2021.csv
+2021,90,Territoire-de-Belfort,Hyménoptères,25,interventions2021.csv
+2021,90,Territoire-de-Belfort,Dégagements de voies publiques,2,interventions2021.csv
+2021,90,Territoire-de-Belfort,Nettoyages de voies publiques,2,interventions2021.csv
+2021,90,Territoire-de-Belfort,Éboulements,5,interventions2021.csv
+2021,90,Territoire-de-Belfort,Déposes d'objets,28,interventions2021.csv
+2021,90,Territoire-de-Belfort,Piquets de sécurité - surveillances,0,interventions2021.csv
+2021,90,Territoire-de-Belfort,Engins explosifs,1,interventions2021.csv
+2021,90,Territoire-de-Belfort,Autres opérations diverses,104,interventions2021.csv
+2021,90,Territoire-de-Belfort,Divers,347,interventions2021.csv
+2021,90,Territoire-de-Belfort,Opérations diverses,675,interventions2021.csv
+2021,90,Territoire-de-Belfort,Total interventions,9244,interventions2021.csv
+2022,21,Côte-d'Or,Catégorie A,B,interventions2022.csv
+2022,21,Côte-d'Or,Feux d'habitations-bureaux,267,interventions2022.csv
+2022,21,Côte-d'Or,dont feux de cheminées,256,interventions2022.csv
+2022,21,Côte-d'Or,Feux d'ERP avec local à sommeil,8,interventions2022.csv
+2022,21,Côte-d'Or,Feux d'ERP sans local à sommeil,40,interventions2022.csv
+2022,21,Côte-d'Or,Feux de locaux industriels,37,interventions2022.csv
+2022,21,Côte-d'Or,Feux de locaux artisanaux,4,interventions2022.csv
+2022,21,Côte-d'Or,Feux de locaux agricoles,19,interventions2022.csv
+2022,21,Côte-d'Or,Feux sur voie publique,206,interventions2022.csv
+2022,21,Côte-d'Or,Feux de véhicules,369,interventions2022.csv
+2022,21,Côte-d'Or,Feux de végétations,538,interventions2022.csv
+2022,21,Côte-d'Or,Autres feux,508,interventions2022.csv
+2022,21,Côte-d'Or,Incendies,1996,interventions2022.csv
+2022,21,Côte-d'Or,Accidents sur lieux de travail,0,interventions2022.csv
+2022,21,Côte-d'Or,Accidents à domicile,132,interventions2022.csv
+2022,21,Côte-d'Or,Accidents de sport,0,interventions2022.csv
+2022,21,Côte-d'Or,Accidents sur voie publique,0,interventions2022.csv
+2022,21,Côte-d'Or,Secours en montagne,0,interventions2022.csv
+2022,21,Côte-d'Or,Malaises sur lieux de travail,0,interventions2022.csv
+2022,21,Côte-d'Or,Malaises à domicile : urgence vitale,5637,interventions2022.csv
+2022,21,Côte-d'Or,Malaises à domicile : carence,4599,interventions2022.csv
+2022,21,Côte-d'Or,Malaises en sport,0,interventions2022.csv
+2022,21,Côte-d'Or,Malaises sur voie publique,7028,interventions2022.csv
+2022,21,Côte-d'Or,Autolyses,589,interventions2022.csv
+2022,21,Côte-d'Or,Secours en piscines ou eaux intérieures,9,interventions2022.csv
+2022,21,Côte-d'Or,Secours en mer (FDSM),0,interventions2022.csv
+2022,21,Côte-d'Or,Intoxications,29,interventions2022.csv
+2022,21,Côte-d'Or,dont intoxications au CO,2,interventions2022.csv
+2022,21,Côte-d'Or,Autres SAV,3444,interventions2022.csv
+2022,21,Côte-d'Or,Secours à victime,21467,interventions2022.csv
+2022,21,Côte-d'Or,Relevage de personnes,462,interventions2022.csv
+2022,21,Côte-d'Or,Recherche de personnes,6,interventions2022.csv
+2022,21,Côte-d'Or,Aides à personne,468,interventions2022.csv
+2022,21,Côte-d'Or,Secours à personne,21935,interventions2022.csv
+2022,21,Côte-d'Or,Accidents routiers,2202,interventions2022.csv
+2022,21,Côte-d'Or,Accidents ferroviaires,10,interventions2022.csv
+2022,21,Côte-d'Or,Accidents aériens,4,interventions2022.csv
+2022,21,Côte-d'Or,Accidents de navigation,0,interventions2022.csv
+2022,21,Côte-d'Or,Accidents de téléportage,0,interventions2022.csv
+2022,21,Côte-d'Or,Accidents de circulation,2216,interventions2022.csv
+2022,21,Côte-d'Or,Odeurs - fuites de gaz,223,interventions2022.csv
+2022,21,Côte-d'Or,Odeurs (autres que gaz),157,interventions2022.csv
+2022,21,Côte-d'Or,Fait dus à l'électricité,39,interventions2022.csv
+2022,21,Côte-d'Or,Pollutions - contaminations,28,interventions2022.csv
+2022,21,Côte-d'Or,Autres risques technologiques,14,interventions2022.csv
+2022,21,Côte-d'Or,Risques technologiques,461,interventions2022.csv
+2022,21,Côte-d'Or,Fuites d'eau,447,interventions2022.csv
+2022,21,Côte-d'Or,Inondations,389,interventions2022.csv
+2022,21,Côte-d'Or,Ouvertures de portes,0,interventions2022.csv
+2022,21,Côte-d'Or,Recherches d'objets,5,interventions2022.csv
+2022,21,Côte-d'Or,Bruits suspects,0,interventions2022.csv
+2022,21,Côte-d'Or,Protection des biens,841,interventions2022.csv
+2022,21,Côte-d'Or,Fausses alertes,0,interventions2022.csv
+2022,21,Côte-d'Or,dont fausses alertes DAAF,0,interventions2022.csv
+2022,21,Côte-d'Or,Faits d'animaux (hors hyménoptères),190,interventions2022.csv
+2022,21,Côte-d'Or,Hyménoptères,217,interventions2022.csv
+2022,21,Côte-d'Or,Dégagements de voies publiques,9,interventions2022.csv
+2022,21,Côte-d'Or,Nettoyages de voies publiques,0,interventions2022.csv
+2022,21,Côte-d'Or,Éboulements,3,interventions2022.csv
+2022,21,Côte-d'Or,Déposes d'objets,56,interventions2022.csv
+2022,21,Côte-d'Or,Piquets de sécurité - surveillances,21,interventions2022.csv
+2022,21,Côte-d'Or,Engins explosifs,0,interventions2022.csv
+2022,21,Côte-d'Or,Autres opérations diverses,385,interventions2022.csv
+2022,21,Côte-d'Or,Divers,881,interventions2022.csv
+2022,21,Côte-d'Or,Opérations diverses,1722,interventions2022.csv
+2022,21,Côte-d'Or,Total interventions,28330,interventions2022.csv
+2022,25,Doubs,Catégorie A,B,interventions2022.csv
+2022,25,Doubs,Feux d'habitations-bureaux,777,interventions2022.csv
+2022,25,Doubs,dont feux de cheminées,363,interventions2022.csv
+2022,25,Doubs,Feux d'ERP avec local à sommeil,10,interventions2022.csv
+2022,25,Doubs,Feux d'ERP sans local à sommeil,31,interventions2022.csv
+2022,25,Doubs,Feux de locaux industriels,66,interventions2022.csv
+2022,25,Doubs,Feux de locaux artisanaux,8,interventions2022.csv
+2022,25,Doubs,Feux de locaux agricoles,30,interventions2022.csv
+2022,25,Doubs,Feux sur voie publique,465,interventions2022.csv
+2022,25,Doubs,Feux de véhicules,339,interventions2022.csv
+2022,25,Doubs,Feux de végétations,460,interventions2022.csv
+2022,25,Doubs,Autres feux,248,interventions2022.csv
+2022,25,Doubs,Incendies,2434,interventions2022.csv
+2022,25,Doubs,Accidents sur lieux de travail,895,interventions2022.csv
+2022,25,Doubs,Accidents à domicile,2584,interventions2022.csv
+2022,25,Doubs,Accidents de sport,323,interventions2022.csv
+2022,25,Doubs,Accidents sur voie publique,5697,interventions2022.csv
+2022,25,Doubs,Secours en montagne,42,interventions2022.csv
+2022,25,Doubs,Malaises sur lieux de travail,727,interventions2022.csv
+2022,25,Doubs,Malaises à domicile : urgence vitale,7106,interventions2022.csv
+2022,25,Doubs,Malaises à domicile : carence,5046,interventions2022.csv
+2022,25,Doubs,Malaises en sport,75,interventions2022.csv
+2022,25,Doubs,Malaises sur voie publique,3453,interventions2022.csv
+2022,25,Doubs,Autolyses,1103,interventions2022.csv
+2022,25,Doubs,Secours en piscines ou eaux intérieures,23,interventions2022.csv
+2022,25,Doubs,Secours en mer (FDSM),0,interventions2022.csv
+2022,25,Doubs,Intoxications,53,interventions2022.csv
+2022,25,Doubs,dont intoxications au CO,51,interventions2022.csv
+2022,25,Doubs,Autres SAV,711,interventions2022.csv
+2022,25,Doubs,Secours à victime,27838,interventions2022.csv
+2022,25,Doubs,Relevage de personnes,2300,interventions2022.csv
+2022,25,Doubs,Recherche de personnes,33,interventions2022.csv
+2022,25,Doubs,Aides à personne,2333,interventions2022.csv
+2022,25,Doubs,Secours à personne,30171,interventions2022.csv
+2022,25,Doubs,Accidents routiers,2292,interventions2022.csv
+2022,25,Doubs,Accidents ferroviaires,3,interventions2022.csv
+2022,25,Doubs,Accidents aériens,4,interventions2022.csv
+2022,25,Doubs,Accidents de navigation,5,interventions2022.csv
+2022,25,Doubs,Accidents de téléportage,0,interventions2022.csv
+2022,25,Doubs,Accidents de circulation,2304,interventions2022.csv
+2022,25,Doubs,Odeurs - fuites de gaz,114,interventions2022.csv
+2022,25,Doubs,Odeurs (autres que gaz),187,interventions2022.csv
+2022,25,Doubs,Fait dus à l'électricité,0,interventions2022.csv
+2022,25,Doubs,Pollutions - contaminations,43,interventions2022.csv
+2022,25,Doubs,Autres risques technologiques,33,interventions2022.csv
+2022,25,Doubs,Risques technologiques,377,interventions2022.csv
+2022,25,Doubs,Fuites d'eau,543,interventions2022.csv
+2022,25,Doubs,Inondations,0,interventions2022.csv
+2022,25,Doubs,Ouvertures de portes,494,interventions2022.csv
+2022,25,Doubs,Recherches d'objets,763,interventions2022.csv
+2022,25,Doubs,Bruits suspects,0,interventions2022.csv
+2022,25,Doubs,Protection des biens,1800,interventions2022.csv
+2022,25,Doubs,Fausses alertes,662,interventions2022.csv
+2022,25,Doubs,dont fausses alertes DAAF,193,interventions2022.csv
+2022,25,Doubs,Faits d'animaux (hors hyménoptères),252,interventions2022.csv
+2022,25,Doubs,Hyménoptères,200,interventions2022.csv
+2022,25,Doubs,Dégagements de voies publiques,13,interventions2022.csv
+2022,25,Doubs,Nettoyages de voies publiques,0,interventions2022.csv
+2022,25,Doubs,Éboulements,17,interventions2022.csv
+2022,25,Doubs,Déposes d'objets,43,interventions2022.csv
+2022,25,Doubs,Piquets de sécurité - surveillances,0,interventions2022.csv
+2022,25,Doubs,Engins explosifs,0,interventions2022.csv
+2022,25,Doubs,Autres opérations diverses,112,interventions2022.csv
+2022,25,Doubs,Divers,1299,interventions2022.csv
+2022,25,Doubs,Opérations diverses,3099,interventions2022.csv
+2022,25,Doubs,Total interventions,38385,interventions2022.csv
+2022,39,Jura,Catégorie A,C,interventions2022.csv
+2022,39,Jura,Feux d'habitations-bureaux,514,interventions2022.csv
+2022,39,Jura,dont feux de cheminées,250,interventions2022.csv
+2022,39,Jura,Feux d'ERP avec local à sommeil,0,interventions2022.csv
+2022,39,Jura,Feux d'ERP sans local à sommeil,28,interventions2022.csv
+2022,39,Jura,Feux de locaux industriels,38,interventions2022.csv
+2022,39,Jura,Feux de locaux artisanaux,0,interventions2022.csv
+2022,39,Jura,Feux de locaux agricoles,30,interventions2022.csv
+2022,39,Jura,Feux sur voie publique,143,interventions2022.csv
+2022,39,Jura,Feux de véhicules,162,interventions2022.csv
+2022,39,Jura,Feux de végétations,429,interventions2022.csv
+2022,39,Jura,Autres feux,238,interventions2022.csv
+2022,39,Jura,Incendies,1582,interventions2022.csv
+2022,39,Jura,Accidents sur lieux de travail,363,interventions2022.csv
+2022,39,Jura,Accidents à domicile,0,interventions2022.csv
+2022,39,Jura,Accidents de sport,536,interventions2022.csv
+2022,39,Jura,Accidents sur voie publique,0,interventions2022.csv
+2022,39,Jura,Secours en montagne,135,interventions2022.csv
+2022,39,Jura,Malaises sur lieux de travail,286,interventions2022.csv
+2022,39,Jura,Malaises à domicile : urgence vitale,5820,interventions2022.csv
+2022,39,Jura,Malaises à domicile : carence,3814,interventions2022.csv
+2022,39,Jura,Malaises en sport,0,interventions2022.csv
+2022,39,Jura,Malaises sur voie publique,3228,interventions2022.csv
+2022,39,Jura,Autolyses,70,interventions2022.csv
+2022,39,Jura,Secours en piscines ou eaux intérieures,16,interventions2022.csv
+2022,39,Jura,Secours en mer (FDSM),0,interventions2022.csv
+2022,39,Jura,Intoxications,21,interventions2022.csv
+2022,39,Jura,dont intoxications au CO,0,interventions2022.csv
+2022,39,Jura,Autres SAV,0,interventions2022.csv
+2022,39,Jura,Secours à victime,14289,interventions2022.csv
+2022,39,Jura,Relevage de personnes,1003,interventions2022.csv
+2022,39,Jura,Recherche de personnes,21,interventions2022.csv
+2022,39,Jura,Aides à personne,1024,interventions2022.csv
+2022,39,Jura,Secours à personne,15313,interventions2022.csv
+2022,39,Jura,Accidents routiers,1277,interventions2022.csv
+2022,39,Jura,Accidents ferroviaires,0,interventions2022.csv
+2022,39,Jura,Accidents aériens,3,interventions2022.csv
+2022,39,Jura,Accidents de navigation,0,interventions2022.csv
+2022,39,Jura,Accidents de téléportage,0,interventions2022.csv
+2022,39,Jura,Accidents de circulation,1280,interventions2022.csv
+2022,39,Jura,Odeurs - fuites de gaz,83,interventions2022.csv
+2022,39,Jura,Odeurs (autres que gaz),88,interventions2022.csv
+2022,39,Jura,Fait dus à l'électricité,0,interventions2022.csv
+2022,39,Jura,Pollutions - contaminations,19,interventions2022.csv
+2022,39,Jura,Autres risques technologiques,38,interventions2022.csv
+2022,39,Jura,Risques technologiques,228,interventions2022.csv
+2022,39,Jura,Fuites d'eau,185,interventions2022.csv
+2022,39,Jura,Inondations,7,interventions2022.csv
+2022,39,Jura,Ouvertures de portes,184,interventions2022.csv
+2022,39,Jura,Recherches d'objets,2,interventions2022.csv
+2022,39,Jura,Bruits suspects,0,interventions2022.csv
+2022,39,Jura,Protection des biens,378,interventions2022.csv
+2022,39,Jura,Fausses alertes,0,interventions2022.csv
+2022,39,Jura,dont fausses alertes DAAF,0,interventions2022.csv
+2022,39,Jura,Faits d'animaux (hors hyménoptères),136,interventions2022.csv
+2022,39,Jura,Hyménoptères,89,interventions2022.csv
+2022,39,Jura,Dégagements de voies publiques,1,interventions2022.csv
+2022,39,Jura,Nettoyages de voies publiques,1,interventions2022.csv
+2022,39,Jura,Éboulements,2,interventions2022.csv
+2022,39,Jura,Déposes d'objets,25,interventions2022.csv
+2022,39,Jura,Piquets de sécurité - surveillances,0,interventions2022.csv
+2022,39,Jura,Engins explosifs,0,interventions2022.csv
+2022,39,Jura,Autres opérations diverses,65,interventions2022.csv
+2022,39,Jura,Divers,319,interventions2022.csv
+2022,39,Jura,Opérations diverses,697,interventions2022.csv
+2022,39,Jura,Total interventions,19100,interventions2022.csv
+2022,52,Haute-Marne,Catégorie A,C,interventions2022.csv
+2022,52,Haute-Marne,Feux d'habitations-bureaux,339,interventions2022.csv
+2022,52,Haute-Marne,dont feux de cheminées,221,interventions2022.csv
+2022,52,Haute-Marne,Feux d'ERP avec local à sommeil,316,interventions2022.csv
+2022,52,Haute-Marne,Feux d'ERP sans local à sommeil,267,interventions2022.csv
+2022,52,Haute-Marne,Feux de locaux industriels,13,interventions2022.csv
+2022,52,Haute-Marne,Feux de locaux artisanaux,0,interventions2022.csv
+2022,52,Haute-Marne,Feux de locaux agricoles,30,interventions2022.csv
+2022,52,Haute-Marne,Feux sur voie publique,75,interventions2022.csv
+2022,52,Haute-Marne,Feux de véhicules,176,interventions2022.csv
+2022,52,Haute-Marne,Feux de végétations,322,interventions2022.csv
+2022,52,Haute-Marne,Autres feux,98,interventions2022.csv
+2022,52,Haute-Marne,Incendies,1636,interventions2022.csv
+2022,52,Haute-Marne,Accidents sur lieux de travail,10,interventions2022.csv
+2022,52,Haute-Marne,Accidents à domicile,278,interventions2022.csv
+2022,52,Haute-Marne,Accidents de sport,37,interventions2022.csv
+2022,52,Haute-Marne,Accidents sur voie publique,98,interventions2022.csv
+2022,52,Haute-Marne,Secours en montagne,0,interventions2022.csv
+2022,52,Haute-Marne,Malaises sur lieux de travail,61,interventions2022.csv
+2022,52,Haute-Marne,Malaises à domicile : urgence vitale,4788,interventions2022.csv
+2022,52,Haute-Marne,Malaises à domicile : carence,436,interventions2022.csv
+2022,52,Haute-Marne,Malaises en sport,7,interventions2022.csv
+2022,52,Haute-Marne,Malaises sur voie publique,1093,interventions2022.csv
+2022,52,Haute-Marne,Autolyses,360,interventions2022.csv
+2022,52,Haute-Marne,Secours en piscines ou eaux intérieures,7,interventions2022.csv
+2022,52,Haute-Marne,Secours en mer (FDSM),0,interventions2022.csv
+2022,52,Haute-Marne,Intoxications,9,interventions2022.csv
+2022,52,Haute-Marne,dont intoxications au CO,5,interventions2022.csv
+2022,52,Haute-Marne,Autres SAV,473,interventions2022.csv
+2022,52,Haute-Marne,Secours à victime,7657,interventions2022.csv
+2022,52,Haute-Marne,Relevage de personnes,0,interventions2022.csv
+2022,52,Haute-Marne,Recherche de personnes,0,interventions2022.csv
+2022,52,Haute-Marne,Aides à personne,0,interventions2022.csv
+2022,52,Haute-Marne,Secours à personne,7657,interventions2022.csv
+2022,52,Haute-Marne,Accidents routiers,862,interventions2022.csv
+2022,52,Haute-Marne,Accidents ferroviaires,0,interventions2022.csv
+2022,52,Haute-Marne,Accidents aériens,1,interventions2022.csv
+2022,52,Haute-Marne,Accidents de navigation,1,interventions2022.csv
+2022,52,Haute-Marne,Accidents de téléportage,0,interventions2022.csv
+2022,52,Haute-Marne,Accidents de circulation,864,interventions2022.csv
+2022,52,Haute-Marne,Odeurs - fuites de gaz,82,interventions2022.csv
+2022,52,Haute-Marne,Odeurs (autres que gaz),41,interventions2022.csv
+2022,52,Haute-Marne,Fait dus à l'électricité,0,interventions2022.csv
+2022,52,Haute-Marne,Pollutions - contaminations,16,interventions2022.csv
+2022,52,Haute-Marne,Autres risques technologiques,10,interventions2022.csv
+2022,52,Haute-Marne,Risques technologiques,149,interventions2022.csv
+2022,52,Haute-Marne,Fuites d'eau,65,interventions2022.csv
+2022,52,Haute-Marne,Inondations,0,interventions2022.csv
+2022,52,Haute-Marne,Ouvertures de portes,31,interventions2022.csv
+2022,52,Haute-Marne,Recherches d'objets,0,interventions2022.csv
+2022,52,Haute-Marne,Bruits suspects,0,interventions2022.csv
+2022,52,Haute-Marne,Protection des biens,96,interventions2022.csv
+2022,52,Haute-Marne,Fausses alertes,0,interventions2022.csv
+2022,52,Haute-Marne,dont fausses alertes DAAF,0,interventions2022.csv
+2022,52,Haute-Marne,Faits d'animaux (hors hyménoptères),157,interventions2022.csv
+2022,52,Haute-Marne,Hyménoptères,16,interventions2022.csv
+2022,52,Haute-Marne,Dégagements de voies publiques,10,interventions2022.csv
+2022,52,Haute-Marne,Nettoyages de voies publiques,0,interventions2022.csv
+2022,52,Haute-Marne,Éboulements,0,interventions2022.csv
+2022,52,Haute-Marne,Déposes d'objets,21,interventions2022.csv
+2022,52,Haute-Marne,Piquets de sécurité - surveillances,20,interventions2022.csv
+2022,52,Haute-Marne,Engins explosifs,0,interventions2022.csv
+2022,52,Haute-Marne,Autres opérations diverses,185,interventions2022.csv
+2022,52,Haute-Marne,Divers,409,interventions2022.csv
+2022,52,Haute-Marne,Opérations diverses,505,interventions2022.csv
+2022,52,Haute-Marne,Total interventions,10811,interventions2022.csv
+2022,70,Haute-Saône,Catégorie A,C,interventions2022.csv
+2022,70,Haute-Saône,Feux d'habitations-bureaux,572,interventions2022.csv
+2022,70,Haute-Saône,dont feux de cheminées,320,interventions2022.csv
+2022,70,Haute-Saône,Feux d'ERP avec local à sommeil,5,interventions2022.csv
+2022,70,Haute-Saône,Feux d'ERP sans local à sommeil,12,interventions2022.csv
+2022,70,Haute-Saône,Feux de locaux industriels,23,interventions2022.csv
+2022,70,Haute-Saône,Feux de locaux artisanaux,0,interventions2022.csv
+2022,70,Haute-Saône,Feux de locaux agricoles,40,interventions2022.csv
+2022,70,Haute-Saône,Feux sur voie publique,117,interventions2022.csv
+2022,70,Haute-Saône,Feux de véhicules,183,interventions2022.csv
+2022,70,Haute-Saône,Feux de végétations,434,interventions2022.csv
+2022,70,Haute-Saône,Autres feux,83,interventions2022.csv
+2022,70,Haute-Saône,Incendies,1469,interventions2022.csv
+2022,70,Haute-Saône,Accidents sur lieux de travail,413,interventions2022.csv
+2022,70,Haute-Saône,Accidents à domicile,1728,interventions2022.csv
+2022,70,Haute-Saône,Accidents de sport,268,interventions2022.csv
+2022,70,Haute-Saône,Accidents sur voie publique,3213,interventions2022.csv
+2022,70,Haute-Saône,Secours en montagne,0,interventions2022.csv
+2022,70,Haute-Saône,Malaises sur lieux de travail,0,interventions2022.csv
+2022,70,Haute-Saône,Malaises à domicile : urgence vitale,4677,interventions2022.csv
+2022,70,Haute-Saône,Malaises à domicile : carence,3293,interventions2022.csv
+2022,70,Haute-Saône,Malaises en sport,0,interventions2022.csv
+2022,70,Haute-Saône,Malaises sur voie publique,719,interventions2022.csv
+2022,70,Haute-Saône,Autolyses,11,interventions2022.csv
+2022,70,Haute-Saône,Secours en piscines ou eaux intérieures,10,interventions2022.csv
+2022,70,Haute-Saône,Secours en mer (FDSM),0,interventions2022.csv
+2022,70,Haute-Saône,Intoxications,12,interventions2022.csv
+2022,70,Haute-Saône,dont intoxications au CO,12,interventions2022.csv
+2022,70,Haute-Saône,Autres SAV,566,interventions2022.csv
+2022,70,Haute-Saône,Secours à victime,14910,interventions2022.csv
+2022,70,Haute-Saône,Relevage de personnes,869,interventions2022.csv
+2022,70,Haute-Saône,Recherche de personnes,0,interventions2022.csv
+2022,70,Haute-Saône,Aides à personne,869,interventions2022.csv
+2022,70,Haute-Saône,Secours à personne,15779,interventions2022.csv
+2022,70,Haute-Saône,Accidents routiers,833,interventions2022.csv
+2022,70,Haute-Saône,Accidents ferroviaires,0,interventions2022.csv
+2022,70,Haute-Saône,Accidents aériens,3,interventions2022.csv
+2022,70,Haute-Saône,Accidents de navigation,0,interventions2022.csv
+2022,70,Haute-Saône,Accidents de téléportage,0,interventions2022.csv
+2022,70,Haute-Saône,Accidents de circulation,836,interventions2022.csv
+2022,70,Haute-Saône,Odeurs - fuites de gaz,142,interventions2022.csv
+2022,70,Haute-Saône,Odeurs (autres que gaz),0,interventions2022.csv
+2022,70,Haute-Saône,Fait dus à l'électricité,0,interventions2022.csv
+2022,70,Haute-Saône,Pollutions - contaminations,39,interventions2022.csv
+2022,70,Haute-Saône,Autres risques technologiques,20,interventions2022.csv
+2022,70,Haute-Saône,Risques technologiques,201,interventions2022.csv
+2022,70,Haute-Saône,Fuites d'eau,218,interventions2022.csv
+2022,70,Haute-Saône,Inondations,178,interventions2022.csv
+2022,70,Haute-Saône,Ouvertures de portes,0,interventions2022.csv
+2022,70,Haute-Saône,Recherches d'objets,0,interventions2022.csv
+2022,70,Haute-Saône,Bruits suspects,0,interventions2022.csv
+2022,70,Haute-Saône,Protection des biens,396,interventions2022.csv
+2022,70,Haute-Saône,Fausses alertes,196,interventions2022.csv
+2022,70,Haute-Saône,dont fausses alertes DAAF,126,interventions2022.csv
+2022,70,Haute-Saône,Faits d'animaux (hors hyménoptères),249,interventions2022.csv
+2022,70,Haute-Saône,Hyménoptères,407,interventions2022.csv
+2022,70,Haute-Saône,Dégagements de voies publiques,70,interventions2022.csv
+2022,70,Haute-Saône,Nettoyages de voies publiques,0,interventions2022.csv
+2022,70,Haute-Saône,Éboulements,7,interventions2022.csv
+2022,70,Haute-Saône,Déposes d'objets,134,interventions2022.csv
+2022,70,Haute-Saône,Piquets de sécurité - surveillances,0,interventions2022.csv
+2022,70,Haute-Saône,Engins explosifs,2,interventions2022.csv
+2022,70,Haute-Saône,Autres opérations diverses,373,interventions2022.csv
+2022,70,Haute-Saône,Divers,1438,interventions2022.csv
+2022,70,Haute-Saône,Opérations diverses,1834,interventions2022.csv
+2022,70,Haute-Saône,Total interventions,20119,interventions2022.csv
+2022,88,Vosges,Catégorie A,C,interventions2022.csv
+2022,88,Vosges,Feux d'habitations-bureaux,876,interventions2022.csv
+2022,88,Vosges,dont feux de cheminées,337,interventions2022.csv
+2022,88,Vosges,Feux d'ERP avec local à sommeil,5,interventions2022.csv
+2022,88,Vosges,Feux d'ERP sans local à sommeil,8,interventions2022.csv
+2022,88,Vosges,Feux de locaux industriels,50,interventions2022.csv
+2022,88,Vosges,Feux de locaux artisanaux,2,interventions2022.csv
+2022,88,Vosges,Feux de locaux agricoles,15,interventions2022.csv
+2022,88,Vosges,Feux sur voie publique,367,interventions2022.csv
+2022,88,Vosges,Feux de véhicules,228,interventions2022.csv
+2022,88,Vosges,Feux de végétations,459,interventions2022.csv
+2022,88,Vosges,Autres feux,78,interventions2022.csv
+2022,88,Vosges,Incendies,2088,interventions2022.csv
+2022,88,Vosges,Accidents sur lieux de travail,608,interventions2022.csv
+2022,88,Vosges,Accidents à domicile,3462,interventions2022.csv
+2022,88,Vosges,Accidents de sport,0,interventions2022.csv
+2022,88,Vosges,Accidents sur voie publique,2921,interventions2022.csv
+2022,88,Vosges,Secours en montagne,109,interventions2022.csv
+2022,88,Vosges,Malaises sur lieux de travail,277,interventions2022.csv
+2022,88,Vosges,Malaises à domicile : urgence vitale,7739,interventions2022.csv
+2022,88,Vosges,Malaises à domicile : carence,1913,interventions2022.csv
+2022,88,Vosges,Malaises en sport,0,interventions2022.csv
+2022,88,Vosges,Malaises sur voie publique,3328,interventions2022.csv
+2022,88,Vosges,Autolyses,1107,interventions2022.csv
+2022,88,Vosges,Secours en piscines ou eaux intérieures,9,interventions2022.csv
+2022,88,Vosges,Secours en mer (FDSM),0,interventions2022.csv
+2022,88,Vosges,Intoxications,18,interventions2022.csv
+2022,88,Vosges,dont intoxications au CO,16,interventions2022.csv
+2022,88,Vosges,Autres SAV,65,interventions2022.csv
+2022,88,Vosges,Secours à victime,21556,interventions2022.csv
+2022,88,Vosges,Relevage de personnes,1400,interventions2022.csv
+2022,88,Vosges,Recherche de personnes,12,interventions2022.csv
+2022,88,Vosges,Aides à personne,1412,interventions2022.csv
+2022,88,Vosges,Secours à personne,22968,interventions2022.csv
+2022,88,Vosges,Accidents routiers,1657,interventions2022.csv
+2022,88,Vosges,Accidents ferroviaires,2,interventions2022.csv
+2022,88,Vosges,Accidents aériens,1,interventions2022.csv
+2022,88,Vosges,Accidents de navigation,0,interventions2022.csv
+2022,88,Vosges,Accidents de téléportage,0,interventions2022.csv
+2022,88,Vosges,Accidents de circulation,1660,interventions2022.csv
+2022,88,Vosges,Odeurs - fuites de gaz,229,interventions2022.csv
+2022,88,Vosges,Odeurs (autres que gaz),103,interventions2022.csv
+2022,88,Vosges,Fait dus à l'électricité,93,interventions2022.csv
+2022,88,Vosges,Pollutions - contaminations,40,interventions2022.csv
+2022,88,Vosges,Autres risques technologiques,1,interventions2022.csv
+2022,88,Vosges,Risques technologiques,466,interventions2022.csv
+2022,88,Vosges,Fuites d'eau,340,interventions2022.csv
+2022,88,Vosges,Inondations,144,interventions2022.csv
+2022,88,Vosges,Ouvertures de portes,65,interventions2022.csv
+2022,88,Vosges,Recherches d'objets,0,interventions2022.csv
+2022,88,Vosges,Bruits suspects,0,interventions2022.csv
+2022,88,Vosges,Protection des biens,549,interventions2022.csv
+2022,88,Vosges,Fausses alertes,0,interventions2022.csv
+2022,88,Vosges,dont fausses alertes DAAF,0,interventions2022.csv
+2022,88,Vosges,Faits d'animaux (hors hyménoptères),356,interventions2022.csv
+2022,88,Vosges,Hyménoptères,1007,interventions2022.csv
+2022,88,Vosges,Dégagements de voies publiques,243,interventions2022.csv
+2022,88,Vosges,Nettoyages de voies publiques,0,interventions2022.csv
+2022,88,Vosges,Éboulements,2,interventions2022.csv
+2022,88,Vosges,Déposes d'objets,25,interventions2022.csv
+2022,88,Vosges,Piquets de sécurité - surveillances,10,interventions2022.csv
+2022,88,Vosges,Engins explosifs,0,interventions2022.csv
+2022,88,Vosges,Autres opérations diverses,198,interventions2022.csv
+2022,88,Vosges,Divers,1841,interventions2022.csv
+2022,88,Vosges,Opérations diverses,2390,interventions2022.csv
+2022,88,Vosges,Total interventions,29572,interventions2022.csv
+2022,90,Territoire-de-Belfort,Catégorie A,C,interventions2022.csv
+2022,90,Territoire-de-Belfort,Feux d'habitations-bureaux,191,interventions2022.csv
+2022,90,Territoire-de-Belfort,dont feux de cheminées,62,interventions2022.csv
+2022,90,Territoire-de-Belfort,Feux d'ERP avec local à sommeil,4,interventions2022.csv
+2022,90,Territoire-de-Belfort,Feux d'ERP sans local à sommeil,16,interventions2022.csv
+2022,90,Territoire-de-Belfort,Feux de locaux industriels,11,interventions2022.csv
+2022,90,Territoire-de-Belfort,Feux de locaux artisanaux,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Feux de locaux agricoles,9,interventions2022.csv
+2022,90,Territoire-de-Belfort,Feux sur voie publique,153,interventions2022.csv
+2022,90,Territoire-de-Belfort,Feux de véhicules,99,interventions2022.csv
+2022,90,Territoire-de-Belfort,Feux de végétations,105,interventions2022.csv
+2022,90,Territoire-de-Belfort,Autres feux,29,interventions2022.csv
+2022,90,Territoire-de-Belfort,Incendies,617,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents sur lieux de travail,307,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents à domicile,556,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents de sport,274,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents sur voie publique,1098,interventions2022.csv
+2022,90,Territoire-de-Belfort,Secours en montagne,4,interventions2022.csv
+2022,90,Territoire-de-Belfort,Malaises sur lieux de travail,185,interventions2022.csv
+2022,90,Territoire-de-Belfort,Malaises à domicile : urgence vitale,3110,interventions2022.csv
+2022,90,Territoire-de-Belfort,Malaises à domicile : carence,326,interventions2022.csv
+2022,90,Territoire-de-Belfort,Malaises en sport,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Malaises sur voie publique,943,interventions2022.csv
+2022,90,Territoire-de-Belfort,Autolyses,15,interventions2022.csv
+2022,90,Territoire-de-Belfort,Secours en piscines ou eaux intérieures,1,interventions2022.csv
+2022,90,Territoire-de-Belfort,Secours en mer (FDSM),0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Intoxications,68,interventions2022.csv
+2022,90,Territoire-de-Belfort,dont intoxications au CO,16,interventions2022.csv
+2022,90,Territoire-de-Belfort,Autres SAV,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Secours à victime,6887,interventions2022.csv
+2022,90,Territoire-de-Belfort,Relevage de personnes,775,interventions2022.csv
+2022,90,Territoire-de-Belfort,Recherche de personnes,4,interventions2022.csv
+2022,90,Territoire-de-Belfort,Aides à personne,779,interventions2022.csv
+2022,90,Territoire-de-Belfort,Secours à personne,7666,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents routiers,541,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents ferroviaires,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents aériens,1,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents de navigation,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents de téléportage,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Accidents de circulation,542,interventions2022.csv
+2022,90,Territoire-de-Belfort,Odeurs - fuites de gaz,116,interventions2022.csv
+2022,90,Territoire-de-Belfort,Odeurs (autres que gaz),42,interventions2022.csv
+2022,90,Territoire-de-Belfort,Fait dus à l'électricité,55,interventions2022.csv
+2022,90,Territoire-de-Belfort,Pollutions - contaminations,20,interventions2022.csv
+2022,90,Territoire-de-Belfort,Autres risques technologiques,4,interventions2022.csv
+2022,90,Territoire-de-Belfort,Risques technologiques,237,interventions2022.csv
+2022,90,Territoire-de-Belfort,Fuites d'eau,137,interventions2022.csv
+2022,90,Territoire-de-Belfort,Inondations,110,interventions2022.csv
+2022,90,Territoire-de-Belfort,Ouvertures de portes,60,interventions2022.csv
+2022,90,Territoire-de-Belfort,Recherches d'objets,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Bruits suspects,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Protection des biens,307,interventions2022.csv
+2022,90,Territoire-de-Belfort,Fausses alertes,3,interventions2022.csv
+2022,90,Territoire-de-Belfort,dont fausses alertes DAAF,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Faits d'animaux (hors hyménoptères),170,interventions2022.csv
+2022,90,Territoire-de-Belfort,Hyménoptères,16,interventions2022.csv
+2022,90,Territoire-de-Belfort,Dégagements de voies publiques,22,interventions2022.csv
+2022,90,Territoire-de-Belfort,Nettoyages de voies publiques,2,interventions2022.csv
+2022,90,Territoire-de-Belfort,Éboulements,3,interventions2022.csv
+2022,90,Territoire-de-Belfort,Déposes d'objets,75,interventions2022.csv
+2022,90,Territoire-de-Belfort,Piquets de sécurité - surveillances,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Engins explosifs,0,interventions2022.csv
+2022,90,Territoire-de-Belfort,Autres opérations diverses,123,interventions2022.csv
+2022,90,Territoire-de-Belfort,Divers,414,interventions2022.csv
+2022,90,Territoire-de-Belfort,Opérations diverses,721,interventions2022.csv
+2022,90,Territoire-de-Belfort,Total interventions,9783,interventions2022.csv
+2023,21,Côte-d'Or,Catégorie A,B,interventions2023.csv
+2023,21,Côte-d'Or,Feux d'habitations-bureaux,549,interventions2023.csv
+2023,21,Côte-d'Or,dont feux de cheminées,250,interventions2023.csv
+2023,21,Côte-d'Or,Feux d'ERP avec local à sommeil,14,interventions2023.csv
+2023,21,Côte-d'Or,Feux d'ERP sans local à sommeil,38,interventions2023.csv
+2023,21,Côte-d'Or,Feux de locaux industriels,47,interventions2023.csv
+2023,21,Côte-d'Or,Feux de locaux artisanaux,5,interventions2023.csv
+2023,21,Côte-d'Or,Feux de locaux agricoles,17,interventions2023.csv
+2023,21,Côte-d'Or,Feux sur voie publique,232,interventions2023.csv
+2023,21,Côte-d'Or,Feux de véhicules,387,interventions2023.csv
+2023,21,Côte-d'Or,Feux de végétations,477,interventions2023.csv
+2023,21,Côte-d'Or,Autres feux,486,interventions2023.csv
+2023,21,Côte-d'Or,Incendies,2252,interventions2023.csv
+2023,21,Côte-d'Or,Accidents sur lieux de travail,0,interventions2023.csv
+2023,21,Côte-d'Or,Accidents à domicile,134,interventions2023.csv
+2023,21,Côte-d'Or,Accidents de sport,0,interventions2023.csv
+2023,21,Côte-d'Or,Accidents sur voie publique,0,interventions2023.csv
+2023,21,Côte-d'Or,Secours en montagne,0,interventions2023.csv
+2023,21,Côte-d'Or,Malaises sur lieux de travail,0,interventions2023.csv
+2023,21,Côte-d'Or,Malaises à domicile : urgence vitale,5026,interventions2023.csv
+2023,21,Côte-d'Or,Malaises à domicile : carence,4471,interventions2023.csv
+2023,21,Côte-d'Or,Malaises en sport,0,interventions2023.csv
+2023,21,Côte-d'Or,Malaises sur voie publique,6163,interventions2023.csv
+2023,21,Côte-d'Or,Autolyses,526,interventions2023.csv
+2023,21,Côte-d'Or,Secours en piscines ou eaux intérieures,9,interventions2023.csv
+2023,21,Côte-d'Or,Secours en mer (FDSM),0,interventions2023.csv
+2023,21,Côte-d'Or,Intoxications,39,interventions2023.csv
+2023,21,Côte-d'Or,dont intoxications au CO,35,interventions2023.csv
+2023,21,Côte-d'Or,Autres SAV,2907,interventions2023.csv
+2023,21,Côte-d'Or,Secours à victime,19275,interventions2023.csv
+2023,21,Côte-d'Or,Relevage de personnes,4,interventions2023.csv
+2023,21,Côte-d'Or,Recherche de personnes,376,interventions2023.csv
+2023,21,Côte-d'Or,Aides à personne,380,interventions2023.csv
+2023,21,Côte-d'Or,Secours à personne,19655,interventions2023.csv
+2023,21,Côte-d'Or,Accidents routiers,2263,interventions2023.csv
+2023,21,Côte-d'Or,Accidents ferroviaires,12,interventions2023.csv
+2023,21,Côte-d'Or,Accidents aériens,8,interventions2023.csv
+2023,21,Côte-d'Or,Accidents de navigation,1,interventions2023.csv
+2023,21,Côte-d'Or,Accidents de téléportage,0,interventions2023.csv
+2023,21,Côte-d'Or,Accidents de circulation,2284,interventions2023.csv
+2023,21,Côte-d'Or,Odeurs - fuites de gaz,211,interventions2023.csv
+2023,21,Côte-d'Or,Odeurs (autres que gaz),174,interventions2023.csv
+2023,21,Côte-d'Or,Fait dus à l'électricité,38,interventions2023.csv
+2023,21,Côte-d'Or,Pollutions - contaminations,24,interventions2023.csv
+2023,21,Côte-d'Or,Autres risques technologiques,7,interventions2023.csv
+2023,21,Côte-d'Or,Risques technologiques,454,interventions2023.csv
+2023,21,Côte-d'Or,Fuites d'eau,422,interventions2023.csv
+2023,21,Côte-d'Or,Inondations,231,interventions2023.csv
+2023,21,Côte-d'Or,Ouvertures de portes,0,interventions2023.csv
+2023,21,Côte-d'Or,Recherches d'objets,6,interventions2023.csv
+2023,21,Côte-d'Or,Bruits suspects,0,interventions2023.csv
+2023,21,Côte-d'Or,Protection des biens,659,interventions2023.csv
+2023,21,Côte-d'Or,Fausses alertes,0,interventions2023.csv
+2023,21,Côte-d'Or,dont fausses alertes DAAF,0,interventions2023.csv
+2023,21,Côte-d'Or,Faits d'animaux (hors hyménoptères),175,interventions2023.csv
+2023,21,Côte-d'Or,Hyménoptères,349,interventions2023.csv
+2023,21,Côte-d'Or,Dégagements de voies publiques,23,interventions2023.csv
+2023,21,Côte-d'Or,Nettoyages de voies publiques,0,interventions2023.csv
+2023,21,Côte-d'Or,Éboulements,2,interventions2023.csv
+2023,21,Côte-d'Or,Déposes d'objets,142,interventions2023.csv
+2023,21,Côte-d'Or,Piquets de sécurité - surveillances,29,interventions2023.csv
+2023,21,Côte-d'Or,Engins explosifs,0,interventions2023.csv
+2023,21,Côte-d'Or,Autres opérations diverses,407,interventions2023.csv
+2023,21,Côte-d'Or,Divers,1127,interventions2023.csv
+2023,21,Côte-d'Or,Opérations diverses,1786,interventions2023.csv
+2023,21,Côte-d'Or,Total interventions,26431,interventions2023.csv
+2023,25,Doubs,Catégorie A,B,interventions2023.csv
+2023,25,Doubs,Feux d'habitations-bureaux,766,interventions2023.csv
+2023,25,Doubs,dont feux de cheminées,343,interventions2023.csv
+2023,25,Doubs,Feux d'ERP avec local à sommeil,18,interventions2023.csv
+2023,25,Doubs,Feux d'ERP sans local à sommeil,39,interventions2023.csv
+2023,25,Doubs,Feux de locaux industriels,41,interventions2023.csv
+2023,25,Doubs,Feux de locaux artisanaux,17,interventions2023.csv
+2023,25,Doubs,Feux de locaux agricoles,38,interventions2023.csv
+2023,25,Doubs,Feux sur voie publique,498,interventions2023.csv
+2023,25,Doubs,Feux de véhicules,388,interventions2023.csv
+2023,25,Doubs,Feux de végétations,320,interventions2023.csv
+2023,25,Doubs,Autres feux,288,interventions2023.csv
+2023,25,Doubs,Incendies,2413,interventions2023.csv
+2023,25,Doubs,Accidents sur lieux de travail,685,interventions2023.csv
+2023,25,Doubs,Accidents à domicile,2157,interventions2023.csv
+2023,25,Doubs,Accidents de sport,277,interventions2023.csv
+2023,25,Doubs,Accidents sur voie publique,5332,interventions2023.csv
+2023,25,Doubs,Secours en montagne,54,interventions2023.csv
+2023,25,Doubs,Malaises sur lieux de travail,652,interventions2023.csv
+2023,25,Doubs,Malaises à domicile : urgence vitale,6160,interventions2023.csv
+2023,25,Doubs,Malaises à domicile : carence,4091,interventions2023.csv
+2023,25,Doubs,Malaises en sport,50,interventions2023.csv
+2023,25,Doubs,Malaises sur voie publique,3219,interventions2023.csv
+2023,25,Doubs,Autolyses,1045,interventions2023.csv
+2023,25,Doubs,Secours en piscines ou eaux intérieures,27,interventions2023.csv
+2023,25,Doubs,Secours en mer (FDSM),0,interventions2023.csv
+2023,25,Doubs,Intoxications,46,interventions2023.csv
+2023,25,Doubs,dont intoxications au CO,42,interventions2023.csv
+2023,25,Doubs,Autres SAV,646,interventions2023.csv
+2023,25,Doubs,Secours à victime,24441,interventions2023.csv
+2023,25,Doubs,Relevage de personnes,2495,interventions2023.csv
+2023,25,Doubs,Recherche de personnes,24,interventions2023.csv
+2023,25,Doubs,Aides à personne,2519,interventions2023.csv
+2023,25,Doubs,Secours à personne,26960,interventions2023.csv
+2023,25,Doubs,Accidents routiers,2392,interventions2023.csv
+2023,25,Doubs,Accidents ferroviaires,6,interventions2023.csv
+2023,25,Doubs,Accidents aériens,0,interventions2023.csv
+2023,25,Doubs,Accidents de navigation,4,interventions2023.csv
+2023,25,Doubs,Accidents de téléportage,0,interventions2023.csv
+2023,25,Doubs,Accidents de circulation,2402,interventions2023.csv
+2023,25,Doubs,Odeurs - fuites de gaz,156,interventions2023.csv
+2023,25,Doubs,Odeurs (autres que gaz),176,interventions2023.csv
+2023,25,Doubs,Fait dus à l'électricité,0,interventions2023.csv
+2023,25,Doubs,Pollutions - contaminations,63,interventions2023.csv
+2023,25,Doubs,Autres risques technologiques,46,interventions2023.csv
+2023,25,Doubs,Risques technologiques,441,interventions2023.csv
+2023,25,Doubs,Fuites d'eau,415,interventions2023.csv
+2023,25,Doubs,Inondations,77,interventions2023.csv
+2023,25,Doubs,Ouvertures de portes,392,interventions2023.csv
+2023,25,Doubs,Recherches d'objets,84,interventions2023.csv
+2023,25,Doubs,Bruits suspects,0,interventions2023.csv
+2023,25,Doubs,Protection des biens,968,interventions2023.csv
+2023,25,Doubs,Fausses alertes,686,interventions2023.csv
+2023,25,Doubs,dont fausses alertes DAAF,218,interventions2023.csv
+2023,25,Doubs,Faits d'animaux (hors hyménoptères),274,interventions2023.csv
+2023,25,Doubs,Hyménoptères,279,interventions2023.csv
+2023,25,Doubs,Dégagements de voies publiques,17,interventions2023.csv
+2023,25,Doubs,Nettoyages de voies publiques,0,interventions2023.csv
+2023,25,Doubs,Éboulements,6,interventions2023.csv
+2023,25,Doubs,Déposes d'objets,117,interventions2023.csv
+2023,25,Doubs,Piquets de sécurité - surveillances,13,interventions2023.csv
+2023,25,Doubs,Engins explosifs,2,interventions2023.csv
+2023,25,Doubs,Autres opérations diverses,90,interventions2023.csv
+2023,25,Doubs,Divers,1484,interventions2023.csv
+2023,25,Doubs,Opérations diverses,2452,interventions2023.csv
+2023,25,Doubs,Total interventions,34668,interventions2023.csv
+2023,39,Jura,Catégorie A,C,interventions2023.csv
+2023,39,Jura,Feux d'habitations-bureaux,486,interventions2023.csv
+2023,39,Jura,dont feux de cheminées,250,interventions2023.csv
+2023,39,Jura,Feux d'ERP avec local à sommeil,0,interventions2023.csv
+2023,39,Jura,Feux d'ERP sans local à sommeil,24,interventions2023.csv
+2023,39,Jura,Feux de locaux industriels,45,interventions2023.csv
+2023,39,Jura,Feux de locaux artisanaux,0,interventions2023.csv
+2023,39,Jura,Feux de locaux agricoles,18,interventions2023.csv
+2023,39,Jura,Feux sur voie publique,130,interventions2023.csv
+2023,39,Jura,Feux de véhicules,172,interventions2023.csv
+2023,39,Jura,Feux de végétations,273,interventions2023.csv
+2023,39,Jura,Autres feux,122,interventions2023.csv
+2023,39,Jura,Incendies,1270,interventions2023.csv
+2023,39,Jura,Accidents sur lieux de travail,412,interventions2023.csv
+2023,39,Jura,Accidents à domicile,2183,interventions2023.csv
+2023,39,Jura,Accidents de sport,645,interventions2023.csv
+2023,39,Jura,Accidents sur voie publique,1428,interventions2023.csv
+2023,39,Jura,Secours en montagne,7,interventions2023.csv
+2023,39,Jura,Malaises sur lieux de travail,275,interventions2023.csv
+2023,39,Jura,Malaises à domicile : urgence vitale,3226,interventions2023.csv
+2023,39,Jura,Malaises à domicile : carence,1882,interventions2023.csv
+2023,39,Jura,Malaises en sport,0,interventions2023.csv
+2023,39,Jura,Malaises sur voie publique,1624,interventions2023.csv
+2023,39,Jura,Autolyses,225,interventions2023.csv
+2023,39,Jura,Secours en piscines ou eaux intérieures,16,interventions2023.csv
+2023,39,Jura,Secours en mer (FDSM),0,interventions2023.csv
+2023,39,Jura,Intoxications,29,interventions2023.csv
+2023,39,Jura,dont intoxications au CO,0,interventions2023.csv
+2023,39,Jura,Autres SAV,944,interventions2023.csv
+2023,39,Jura,Secours à victime,12896,interventions2023.csv
+2023,39,Jura,Relevage de personnes,1093,interventions2023.csv
+2023,39,Jura,Recherche de personnes,25,interventions2023.csv
+2023,39,Jura,Aides à personne,1118,interventions2023.csv
+2023,39,Jura,Secours à personne,14014,interventions2023.csv
+2023,39,Jura,Accidents routiers,1283,interventions2023.csv
+2023,39,Jura,Accidents ferroviaires,1,interventions2023.csv
+2023,39,Jura,Accidents aériens,0,interventions2023.csv
+2023,39,Jura,Accidents de navigation,0,interventions2023.csv
+2023,39,Jura,Accidents de téléportage,0,interventions2023.csv
+2023,39,Jura,Accidents de circulation,1284,interventions2023.csv
+2023,39,Jura,Odeurs - fuites de gaz,82,interventions2023.csv
+2023,39,Jura,Odeurs (autres que gaz),0,interventions2023.csv
+2023,39,Jura,Fait dus à l'électricité,35,interventions2023.csv
+2023,39,Jura,Pollutions - contaminations,12,interventions2023.csv
+2023,39,Jura,Autres risques technologiques,110,interventions2023.csv
+2023,39,Jura,Risques technologiques,239,interventions2023.csv
+2023,39,Jura,Fuites d'eau,181,interventions2023.csv
+2023,39,Jura,Inondations,239,interventions2023.csv
+2023,39,Jura,Ouvertures de portes,28,interventions2023.csv
+2023,39,Jura,Recherches d'objets,1,interventions2023.csv
+2023,39,Jura,Bruits suspects,0,interventions2023.csv
+2023,39,Jura,Protection des biens,449,interventions2023.csv
+2023,39,Jura,Fausses alertes,74,interventions2023.csv
+2023,39,Jura,dont fausses alertes DAAF,0,interventions2023.csv
+2023,39,Jura,Faits d'animaux (hors hyménoptères),146,interventions2023.csv
+2023,39,Jura,Hyménoptères,103,interventions2023.csv
+2023,39,Jura,Dégagements de voies publiques,10,interventions2023.csv
+2023,39,Jura,Nettoyages de voies publiques,1,interventions2023.csv
+2023,39,Jura,Éboulements,2,interventions2023.csv
+2023,39,Jura,Déposes d'objets,53,interventions2023.csv
+2023,39,Jura,Piquets de sécurité - surveillances,0,interventions2023.csv
+2023,39,Jura,Engins explosifs,4,interventions2023.csv
+2023,39,Jura,Autres opérations diverses,182,interventions2023.csv
+2023,39,Jura,Divers,575,interventions2023.csv
+2023,39,Jura,Opérations diverses,1024,interventions2023.csv
+2023,39,Jura,Total interventions,17831,interventions2023.csv
+2023,52,Haute-Marne,Catégorie A,C,interventions2023.csv
+2023,52,Haute-Marne,Feux d'habitations-bureaux,504,interventions2023.csv
+2023,52,Haute-Marne,dont feux de cheminées,186,interventions2023.csv
+2023,52,Haute-Marne,Feux d'ERP avec local à sommeil,325,interventions2023.csv
+2023,52,Haute-Marne,Feux d'ERP sans local à sommeil,248,interventions2023.csv
+2023,52,Haute-Marne,Feux de locaux industriels,17,interventions2023.csv
+2023,52,Haute-Marne,Feux de locaux artisanaux,1,interventions2023.csv
+2023,52,Haute-Marne,Feux de locaux agricoles,30,interventions2023.csv
+2023,52,Haute-Marne,Feux sur voie publique,81,interventions2023.csv
+2023,52,Haute-Marne,Feux de véhicules,180,interventions2023.csv
+2023,52,Haute-Marne,Feux de végétations,201,interventions2023.csv
+2023,52,Haute-Marne,Autres feux,105,interventions2023.csv
+2023,52,Haute-Marne,Incendies,1692,interventions2023.csv
+2023,52,Haute-Marne,Accidents sur lieux de travail,18,interventions2023.csv
+2023,52,Haute-Marne,Accidents à domicile,286,interventions2023.csv
+2023,52,Haute-Marne,Accidents de sport,42,interventions2023.csv
+2023,52,Haute-Marne,Accidents sur voie publique,102,interventions2023.csv
+2023,52,Haute-Marne,Secours en montagne,0,interventions2023.csv
+2023,52,Haute-Marne,Malaises sur lieux de travail,57,interventions2023.csv
+2023,52,Haute-Marne,Malaises à domicile : urgence vitale,4666,interventions2023.csv
+2023,52,Haute-Marne,Malaises à domicile : carence,385,interventions2023.csv
+2023,52,Haute-Marne,Malaises en sport,5,interventions2023.csv
+2023,52,Haute-Marne,Malaises sur voie publique,1112,interventions2023.csv
+2023,52,Haute-Marne,Autolyses,373,interventions2023.csv
+2023,52,Haute-Marne,Secours en piscines ou eaux intérieures,3,interventions2023.csv
+2023,52,Haute-Marne,Secours en mer (FDSM),0,interventions2023.csv
+2023,52,Haute-Marne,Intoxications,8,interventions2023.csv
+2023,52,Haute-Marne,dont intoxications au CO,7,interventions2023.csv
+2023,52,Haute-Marne,Autres SAV,422,interventions2023.csv
+2023,52,Haute-Marne,Secours à victime,7479,interventions2023.csv
+2023,52,Haute-Marne,Relevage de personnes,0,interventions2023.csv
+2023,52,Haute-Marne,Recherche de personnes,0,interventions2023.csv
+2023,52,Haute-Marne,Aides à personne,0,interventions2023.csv
+2023,52,Haute-Marne,Secours à personne,7479,interventions2023.csv
+2023,52,Haute-Marne,Accidents routiers,838,interventions2023.csv
+2023,52,Haute-Marne,Accidents ferroviaires,7,interventions2023.csv
+2023,52,Haute-Marne,Accidents aériens,2,interventions2023.csv
+2023,52,Haute-Marne,Accidents de navigation,1,interventions2023.csv
+2023,52,Haute-Marne,Accidents de téléportage,0,interventions2023.csv
+2023,52,Haute-Marne,Accidents de circulation,848,interventions2023.csv
+2023,52,Haute-Marne,Odeurs - fuites de gaz,77,interventions2023.csv
+2023,52,Haute-Marne,Odeurs (autres que gaz),32,interventions2023.csv
+2023,52,Haute-Marne,Fait dus à l'électricité,0,interventions2023.csv
+2023,52,Haute-Marne,Pollutions - contaminations,15,interventions2023.csv
+2023,52,Haute-Marne,Autres risques technologiques,8,interventions2023.csv
+2023,52,Haute-Marne,Risques technologiques,132,interventions2023.csv
+2023,52,Haute-Marne,Fuites d'eau,61,interventions2023.csv
+2023,52,Haute-Marne,Inondations,98,interventions2023.csv
+2023,52,Haute-Marne,Ouvertures de portes,12,interventions2023.csv
+2023,52,Haute-Marne,Recherches d'objets,0,interventions2023.csv
+2023,52,Haute-Marne,Bruits suspects,0,interventions2023.csv
+2023,52,Haute-Marne,Protection des biens,171,interventions2023.csv
+2023,52,Haute-Marne,Fausses alertes,0,interventions2023.csv
+2023,52,Haute-Marne,dont fausses alertes DAAF,0,interventions2023.csv
+2023,52,Haute-Marne,Faits d'animaux (hors hyménoptères),148,interventions2023.csv
+2023,52,Haute-Marne,Hyménoptères,5,interventions2023.csv
+2023,52,Haute-Marne,Dégagements de voies publiques,15,interventions2023.csv
+2023,52,Haute-Marne,Nettoyages de voies publiques,0,interventions2023.csv
+2023,52,Haute-Marne,Éboulements,0,interventions2023.csv
+2023,52,Haute-Marne,Déposes d'objets,29,interventions2023.csv
+2023,52,Haute-Marne,Piquets de sécurité - surveillances,18,interventions2023.csv
+2023,52,Haute-Marne,Engins explosifs,1,interventions2023.csv
+2023,52,Haute-Marne,Autres opérations diverses,280,interventions2023.csv
+2023,52,Haute-Marne,Divers,496,interventions2023.csv
+2023,52,Haute-Marne,Opérations diverses,667,interventions2023.csv
+2023,52,Haute-Marne,Total interventions,10818,interventions2023.csv
+2023,70,Haute-Saône,Catégorie A,C,interventions2023.csv
+2023,70,Haute-Saône,Feux d'habitations-bureaux,575,interventions2023.csv
+2023,70,Haute-Saône,dont feux de cheminées,324,interventions2023.csv
+2023,70,Haute-Saône,Feux d'ERP avec local à sommeil,6,interventions2023.csv
+2023,70,Haute-Saône,Feux d'ERP sans local à sommeil,13,interventions2023.csv
+2023,70,Haute-Saône,Feux de locaux industriels,11,interventions2023.csv
+2023,70,Haute-Saône,Feux de locaux artisanaux,0,interventions2023.csv
+2023,70,Haute-Saône,Feux de locaux agricoles,20,interventions2023.csv
+2023,70,Haute-Saône,Feux sur voie publique,120,interventions2023.csv
+2023,70,Haute-Saône,Feux de véhicules,223,interventions2023.csv
+2023,70,Haute-Saône,Feux de végétations,319,interventions2023.csv
+2023,70,Haute-Saône,Autres feux,66,interventions2023.csv
+2023,70,Haute-Saône,Incendies,1353,interventions2023.csv
+2023,70,Haute-Saône,Accidents sur lieux de travail,353,interventions2023.csv
+2023,70,Haute-Saône,Accidents à domicile,1618,interventions2023.csv
+2023,70,Haute-Saône,Accidents de sport,334,interventions2023.csv
+2023,70,Haute-Saône,Accidents sur voie publique,2652,interventions2023.csv
+2023,70,Haute-Saône,Secours en montagne,0,interventions2023.csv
+2023,70,Haute-Saône,Malaises sur lieux de travail,0,interventions2023.csv
+2023,70,Haute-Saône,Malaises à domicile : urgence vitale,4766,interventions2023.csv
+2023,70,Haute-Saône,Malaises à domicile : carence,2274,interventions2023.csv
+2023,70,Haute-Saône,Malaises en sport,0,interventions2023.csv
+2023,70,Haute-Saône,Malaises sur voie publique,770,interventions2023.csv
+2023,70,Haute-Saône,Autolyses,9,interventions2023.csv
+2023,70,Haute-Saône,Secours en piscines ou eaux intérieures,7,interventions2023.csv
+2023,70,Haute-Saône,Secours en mer (FDSM),0,interventions2023.csv
+2023,70,Haute-Saône,Intoxications,16,interventions2023.csv
+2023,70,Haute-Saône,dont intoxications au CO,16,interventions2023.csv
+2023,70,Haute-Saône,Autres SAV,578,interventions2023.csv
+2023,70,Haute-Saône,Secours à victime,13377,interventions2023.csv
+2023,70,Haute-Saône,Relevage de personnes,895,interventions2023.csv
+2023,70,Haute-Saône,Recherche de personnes,0,interventions2023.csv
+2023,70,Haute-Saône,Aides à personne,895,interventions2023.csv
+2023,70,Haute-Saône,Secours à personne,14272,interventions2023.csv
+2023,70,Haute-Saône,Accidents routiers,909,interventions2023.csv
+2023,70,Haute-Saône,Accidents ferroviaires,1,interventions2023.csv
+2023,70,Haute-Saône,Accidents aériens,1,interventions2023.csv
+2023,70,Haute-Saône,Accidents de navigation,2,interventions2023.csv
+2023,70,Haute-Saône,Accidents de téléportage,0,interventions2023.csv
+2023,70,Haute-Saône,Accidents de circulation,913,interventions2023.csv
+2023,70,Haute-Saône,Odeurs - fuites de gaz,140,interventions2023.csv
+2023,70,Haute-Saône,Odeurs (autres que gaz),0,interventions2023.csv
+2023,70,Haute-Saône,Fait dus à l'électricité,0,interventions2023.csv
+2023,70,Haute-Saône,Pollutions - contaminations,41,interventions2023.csv
+2023,70,Haute-Saône,Autres risques technologiques,26,interventions2023.csv
+2023,70,Haute-Saône,Risques technologiques,207,interventions2023.csv
+2023,70,Haute-Saône,Fuites d'eau,225,interventions2023.csv
+2023,70,Haute-Saône,Inondations,45,interventions2023.csv
+2023,70,Haute-Saône,Ouvertures de portes,0,interventions2023.csv
+2023,70,Haute-Saône,Recherches d'objets,0,interventions2023.csv
+2023,70,Haute-Saône,Bruits suspects,0,interventions2023.csv
+2023,70,Haute-Saône,Protection des biens,270,interventions2023.csv
+2023,70,Haute-Saône,Fausses alertes,222,interventions2023.csv
+2023,70,Haute-Saône,dont fausses alertes DAAF,134,interventions2023.csv
+2023,70,Haute-Saône,Faits d'animaux (hors hyménoptères),240,interventions2023.csv
+2023,70,Haute-Saône,Hyménoptères,359,interventions2023.csv
+2023,70,Haute-Saône,Dégagements de voies publiques,132,interventions2023.csv
+2023,70,Haute-Saône,Nettoyages de voies publiques,0,interventions2023.csv
+2023,70,Haute-Saône,Éboulements,3,interventions2023.csv
+2023,70,Haute-Saône,Déposes d'objets,123,interventions2023.csv
+2023,70,Haute-Saône,Piquets de sécurité - surveillances,0,interventions2023.csv
+2023,70,Haute-Saône,Engins explosifs,5,interventions2023.csv
+2023,70,Haute-Saône,Autres opérations diverses,378,interventions2023.csv
+2023,70,Haute-Saône,Divers,1462,interventions2023.csv
+2023,70,Haute-Saône,Opérations diverses,1732,interventions2023.csv
+2023,70,Haute-Saône,Total interventions,18477,interventions2023.csv
+2023,88,Vosges,Catégorie A,C,interventions2023.csv
+2023,88,Vosges,Feux d'habitations-bureaux,665,interventions2023.csv
+2023,88,Vosges,dont feux de cheminées,395,interventions2023.csv
+2023,88,Vosges,Feux d'ERP avec local à sommeil,4,interventions2023.csv
+2023,88,Vosges,Feux d'ERP sans local à sommeil,45,interventions2023.csv
+2023,88,Vosges,Feux de locaux industriels,24,interventions2023.csv
+2023,88,Vosges,Feux de locaux artisanaux,0,interventions2023.csv
+2023,88,Vosges,Feux de locaux agricoles,18,interventions2023.csv
+2023,88,Vosges,Feux sur voie publique,306,interventions2023.csv
+2023,88,Vosges,Feux de véhicules,218,interventions2023.csv
+2023,88,Vosges,Feux de végétations,288,interventions2023.csv
+2023,88,Vosges,Autres feux,292,interventions2023.csv
+2023,88,Vosges,Incendies,1860,interventions2023.csv
+2023,88,Vosges,Accidents sur lieux de travail,505,interventions2023.csv
+2023,88,Vosges,Accidents à domicile,3532,interventions2023.csv
+2023,88,Vosges,Accidents de sport,0,interventions2023.csv
+2023,88,Vosges,Accidents sur voie publique,2578,interventions2023.csv
+2023,88,Vosges,Secours en montagne,101,interventions2023.csv
+2023,88,Vosges,Malaises sur lieux de travail,245,interventions2023.csv
+2023,88,Vosges,Malaises à domicile : urgence vitale,6637,interventions2023.csv
+2023,88,Vosges,Malaises à domicile : carence,1138,interventions2023.csv
+2023,88,Vosges,Malaises en sport,0,interventions2023.csv
+2023,88,Vosges,Malaises sur voie publique,3358,interventions2023.csv
+2023,88,Vosges,Autolyses,1148,interventions2023.csv
+2023,88,Vosges,Secours en piscines ou eaux intérieures,12,interventions2023.csv
+2023,88,Vosges,Secours en mer (FDSM),0,interventions2023.csv
+2023,88,Vosges,Intoxications,22,interventions2023.csv
+2023,88,Vosges,dont intoxications au CO,22,interventions2023.csv
+2023,88,Vosges,Autres SAV,498,interventions2023.csv
+2023,88,Vosges,Secours à victime,19774,interventions2023.csv
+2023,88,Vosges,Relevage de personnes,1422,interventions2023.csv
+2023,88,Vosges,Recherche de personnes,8,interventions2023.csv
+2023,88,Vosges,Aides à personne,1430,interventions2023.csv
+2023,88,Vosges,Secours à personne,21204,interventions2023.csv
+2023,88,Vosges,Accidents routiers,1592,interventions2023.csv
+2023,88,Vosges,Accidents ferroviaires,5,interventions2023.csv
+2023,88,Vosges,Accidents aériens,0,interventions2023.csv
+2023,88,Vosges,Accidents de navigation,0,interventions2023.csv
+2023,88,Vosges,Accidents de téléportage,0,interventions2023.csv
+2023,88,Vosges,Accidents de circulation,1597,interventions2023.csv
+2023,88,Vosges,Odeurs - fuites de gaz,141,interventions2023.csv
+2023,88,Vosges,Odeurs (autres que gaz),152,interventions2023.csv
+2023,88,Vosges,Fait dus à l'électricité,74,interventions2023.csv
+2023,88,Vosges,Pollutions - contaminations,72,interventions2023.csv
+2023,88,Vosges,Autres risques technologiques,0,interventions2023.csv
+2023,88,Vosges,Risques technologiques,439,interventions2023.csv
+2023,88,Vosges,Fuites d'eau,329,interventions2023.csv
+2023,88,Vosges,Inondations,334,interventions2023.csv
+2023,88,Vosges,Ouvertures de portes,49,interventions2023.csv
+2023,88,Vosges,Recherches d'objets,0,interventions2023.csv
+2023,88,Vosges,Bruits suspects,0,interventions2023.csv
+2023,88,Vosges,Protection des biens,712,interventions2023.csv
+2023,88,Vosges,Fausses alertes,0,interventions2023.csv
+2023,88,Vosges,dont fausses alertes DAAF,0,interventions2023.csv
+2023,88,Vosges,Faits d'animaux (hors hyménoptères),324,interventions2023.csv
+2023,88,Vosges,Hyménoptères,455,interventions2023.csv
+2023,88,Vosges,Dégagements de voies publiques,322,interventions2023.csv
+2023,88,Vosges,Nettoyages de voies publiques,0,interventions2023.csv
+2023,88,Vosges,Éboulements,2,interventions2023.csv
+2023,88,Vosges,Déposes d'objets,47,interventions2023.csv
+2023,88,Vosges,Piquets de sécurité - surveillances,34,interventions2023.csv
+2023,88,Vosges,Engins explosifs,0,interventions2023.csv
+2023,88,Vosges,Autres opérations diverses,334,interventions2023.csv
+2023,88,Vosges,Divers,1518,interventions2023.csv
+2023,88,Vosges,Opérations diverses,2230,interventions2023.csv
+2023,88,Vosges,Total interventions,27330,interventions2023.csv
+2023,90,Territoire-de-Belfort,Catégorie A,C,interventions2023.csv
+2023,90,Territoire-de-Belfort,Feux d'habitations-bureaux,293,interventions2023.csv
+2023,90,Territoire-de-Belfort,dont feux de cheminées,72,interventions2023.csv
+2023,90,Territoire-de-Belfort,Feux d'ERP avec local à sommeil,1,interventions2023.csv
+2023,90,Territoire-de-Belfort,Feux d'ERP sans local à sommeil,19,interventions2023.csv
+2023,90,Territoire-de-Belfort,Feux de locaux industriels,12,interventions2023.csv
+2023,90,Territoire-de-Belfort,Feux de locaux artisanaux,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Feux de locaux agricoles,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Feux sur voie publique,136,interventions2023.csv
+2023,90,Territoire-de-Belfort,Feux de véhicules,127,interventions2023.csv
+2023,90,Territoire-de-Belfort,Feux de végétations,74,interventions2023.csv
+2023,90,Territoire-de-Belfort,Autres feux,32,interventions2023.csv
+2023,90,Territoire-de-Belfort,Incendies,694,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents sur lieux de travail,277,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents à domicile,625,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents de sport,246,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents sur voie publique,1004,interventions2023.csv
+2023,90,Territoire-de-Belfort,Secours en montagne,12,interventions2023.csv
+2023,90,Territoire-de-Belfort,Malaises sur lieux de travail,152,interventions2023.csv
+2023,90,Territoire-de-Belfort,Malaises à domicile : urgence vitale,2885,interventions2023.csv
+2023,90,Territoire-de-Belfort,Malaises à domicile : carence,392,interventions2023.csv
+2023,90,Territoire-de-Belfort,Malaises en sport,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Malaises sur voie publique,1287,interventions2023.csv
+2023,90,Territoire-de-Belfort,Autolyses,22,interventions2023.csv
+2023,90,Territoire-de-Belfort,Secours en piscines ou eaux intérieures,8,interventions2023.csv
+2023,90,Territoire-de-Belfort,Secours en mer (FDSM),0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Intoxications,99,interventions2023.csv
+2023,90,Territoire-de-Belfort,dont intoxications au CO,20,interventions2023.csv
+2023,90,Territoire-de-Belfort,Autres SAV,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Secours à victime,7009,interventions2023.csv
+2023,90,Territoire-de-Belfort,Relevage de personnes,715,interventions2023.csv
+2023,90,Territoire-de-Belfort,Recherche de personnes,1,interventions2023.csv
+2023,90,Territoire-de-Belfort,Aides à personne,716,interventions2023.csv
+2023,90,Territoire-de-Belfort,Secours à personne,7725,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents routiers,511,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents ferroviaires,2,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents aériens,1,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents de navigation,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents de téléportage,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Accidents de circulation,514,interventions2023.csv
+2023,90,Territoire-de-Belfort,Odeurs - fuites de gaz,91,interventions2023.csv
+2023,90,Territoire-de-Belfort,Odeurs (autres que gaz),44,interventions2023.csv
+2023,90,Territoire-de-Belfort,Fait dus à l'électricité,60,interventions2023.csv
+2023,90,Territoire-de-Belfort,Pollutions - contaminations,23,interventions2023.csv
+2023,90,Territoire-de-Belfort,Autres risques technologiques,44,interventions2023.csv
+2023,90,Territoire-de-Belfort,Risques technologiques,262,interventions2023.csv
+2023,90,Territoire-de-Belfort,Fuites d'eau,131,interventions2023.csv
+2023,90,Territoire-de-Belfort,Inondations,53,interventions2023.csv
+2023,90,Territoire-de-Belfort,Ouvertures de portes,78,interventions2023.csv
+2023,90,Territoire-de-Belfort,Recherches d'objets,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Bruits suspects,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Protection des biens,262,interventions2023.csv
+2023,90,Territoire-de-Belfort,Fausses alertes,2,interventions2023.csv
+2023,90,Territoire-de-Belfort,dont fausses alertes DAAF,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Faits d'animaux (hors hyménoptères),177,interventions2023.csv
+2023,90,Territoire-de-Belfort,Hyménoptères,17,interventions2023.csv
+2023,90,Territoire-de-Belfort,Dégagements de voies publiques,49,interventions2023.csv
+2023,90,Territoire-de-Belfort,Nettoyages de voies publiques,1,interventions2023.csv
+2023,90,Territoire-de-Belfort,Éboulements,5,interventions2023.csv
+2023,90,Territoire-de-Belfort,Déposes d'objets,57,interventions2023.csv
+2023,90,Territoire-de-Belfort,Piquets de sécurité - surveillances,0,interventions2023.csv
+2023,90,Territoire-de-Belfort,Engins explosifs,1,interventions2023.csv
+2023,90,Territoire-de-Belfort,Autres opérations diverses,94,interventions2023.csv
+2023,90,Territoire-de-Belfort,Divers,403,interventions2023.csv
+2023,90,Territoire-de-Belfort,Opérations diverses,665,interventions2023.csv
+2023,90,Territoire-de-Belfort,Total interventions,9860,interventions2023.csv
+2024,21,Côte-d'Or,Catégorie A,B,interventions2024.csv
+2024,21,Côte-d'Or,Feux d'habitations-bureaux,582,interventions2024.csv
+2024,21,Côte-d'Or,dont feux de cheminées,256,interventions2024.csv
+2024,21,Côte-d'Or,Feux d'ERP avec local à sommeil,5,interventions2024.csv
+2024,21,Côte-d'Or,Feux d'ERP sans local à sommeil,50,interventions2024.csv
+2024,21,Côte-d'Or,Feux de locaux industriels,40,interventions2024.csv
+2024,21,Côte-d'Or,Feux de locaux artisanaux,0,interventions2024.csv
+2024,21,Côte-d'Or,Feux de locaux agricoles,20,interventions2024.csv
+2024,21,Côte-d'Or,Feux sur voie publique,111,interventions2024.csv
+2024,21,Côte-d'Or,Feux de véhicules,360,interventions2024.csv
+2024,21,Côte-d'Or,Feux de végétations,161,interventions2024.csv
+2024,21,Côte-d'Or,Autres feux,483,interventions2024.csv
+2024,21,Côte-d'Or,Incendies,1812,interventions2024.csv
+2024,21,Côte-d'Or,Accidents sur lieux de travail,0,interventions2024.csv
+2024,21,Côte-d'Or,Accidents à domicile,128,interventions2024.csv
+2024,21,Côte-d'Or,Accidents de sport,0,interventions2024.csv
+2024,21,Côte-d'Or,Accidents sur voie publique,0,interventions2024.csv
+2024,21,Côte-d'Or,Secours en montagne,0,interventions2024.csv
+2024,21,Côte-d'Or,Malaises sur lieux de travail,0,interventions2024.csv
+2024,21,Côte-d'Or,Malaises à domicile : urgence vitale,5112,interventions2024.csv
+2024,21,Côte-d'Or,Malaises à domicile : carence,3701,interventions2024.csv
+2024,21,Côte-d'Or,Malaises en sport,0,interventions2024.csv
+2024,21,Côte-d'Or,Malaises sur voie publique,5867,interventions2024.csv
+2024,21,Côte-d'Or,Autolyses,508,interventions2024.csv
+2024,21,Côte-d'Or,Secours en piscines ou eaux intérieures,15,interventions2024.csv
+2024,21,Côte-d'Or,Secours en mer (FDSM),0,interventions2024.csv
+2024,21,Côte-d'Or,Intoxications,26,interventions2024.csv
+2024,21,Côte-d'Or,dont intoxications au CO,25,interventions2024.csv
+2024,21,Côte-d'Or,Autres SAV,2833,interventions2024.csv
+2024,21,Côte-d'Or,Secours à victime,18190,interventions2024.csv
+2024,21,Côte-d'Or,Relevage de personnes,270,interventions2024.csv
+2024,21,Côte-d'Or,Recherche de personnes,4,interventions2024.csv
+2024,21,Côte-d'Or,Aides à personne,274,interventions2024.csv
+2024,21,Côte-d'Or,Secours à personne,18464,interventions2024.csv
+2024,21,Côte-d'Or,Accidents routiers,2191,interventions2024.csv
+2024,21,Côte-d'Or,Accidents ferroviaires,14,interventions2024.csv
+2024,21,Côte-d'Or,Accidents aériens,4,interventions2024.csv
+2024,21,Côte-d'Or,Accidents de navigation,1,interventions2024.csv
+2024,21,Côte-d'Or,Accidents de téléportage,0,interventions2024.csv
+2024,21,Côte-d'Or,Accidents de circulation,2210,interventions2024.csv
+2024,21,Côte-d'Or,Odeurs - fuites de gaz,240,interventions2024.csv
+2024,21,Côte-d'Or,Odeurs (autres que gaz),212,interventions2024.csv
+2024,21,Côte-d'Or,Fait dus à l'électricité,46,interventions2024.csv
+2024,21,Côte-d'Or,Pollutions - contaminations,17,interventions2024.csv
+2024,21,Côte-d'Or,Autres risques technologiques,16,interventions2024.csv
+2024,21,Côte-d'Or,Risques technologiques,531,interventions2024.csv
+2024,21,Côte-d'Or,Fuites d'eau,527,interventions2024.csv
+2024,21,Côte-d'Or,Inondations,735,interventions2024.csv
+2024,21,Côte-d'Or,Ouvertures de portes,0,interventions2024.csv
+2024,21,Côte-d'Or,Recherches d'objets,2,interventions2024.csv
+2024,21,Côte-d'Or,Bruits suspects,0,interventions2024.csv
+2024,21,Côte-d'Or,Protection des biens,1264,interventions2024.csv
+2024,21,Côte-d'Or,Fausses alertes,0,interventions2024.csv
+2024,21,Côte-d'Or,dont fausses alertes DAAF,0,interventions2024.csv
+2024,21,Côte-d'Or,Faits d'animaux (hors hyménoptères),169,interventions2024.csv
+2024,21,Côte-d'Or,Hyménoptères,337,interventions2024.csv
+2024,21,Côte-d'Or,Dégagements de voies publiques,14,interventions2024.csv
+2024,21,Côte-d'Or,Nettoyages de voies publiques,0,interventions2024.csv
+2024,21,Côte-d'Or,Éboulements,5,interventions2024.csv
+2024,21,Côte-d'Or,Déposes d'objets,71,interventions2024.csv
+2024,21,Côte-d'Or,Piquets de sécurité - surveillances,53,interventions2024.csv
+2024,21,Côte-d'Or,Engins explosifs,0,interventions2024.csv
+2024,21,Côte-d'Or,Autres opérations diverses,504,interventions2024.csv
+2024,21,Côte-d'Or,Divers,1153,interventions2024.csv
+2024,21,Côte-d'Or,Opérations diverses,2417,interventions2024.csv
+2024,21,Côte-d'Or,Total interventions,25434,interventions2024.csv
+2024,25,Doubs,Catégorie A,B,interventions2024.csv
+2024,25,Doubs,Feux d'habitations-bureaux,733,interventions2024.csv
+2024,25,Doubs,dont feux de cheminées,341,interventions2024.csv
+2024,25,Doubs,Feux d'ERP avec local à sommeil,17,interventions2024.csv
+2024,25,Doubs,Feux d'ERP sans local à sommeil,33,interventions2024.csv
+2024,25,Doubs,Feux de locaux industriels,57,interventions2024.csv
+2024,25,Doubs,Feux de locaux artisanaux,25,interventions2024.csv
+2024,25,Doubs,Feux de locaux agricoles,21,interventions2024.csv
+2024,25,Doubs,Feux sur voie publique,327,interventions2024.csv
+2024,25,Doubs,Feux de véhicules,358,interventions2024.csv
+2024,25,Doubs,Feux de végétations,197,interventions2024.csv
+2024,25,Doubs,Autres feux,310,interventions2024.csv
+2024,25,Doubs,Incendies,2078,interventions2024.csv
+2024,25,Doubs,Accidents sur lieux de travail,695,interventions2024.csv
+2024,25,Doubs,Accidents à domicile,3142,interventions2024.csv
+2024,25,Doubs,Accidents de sport,265,interventions2024.csv
+2024,25,Doubs,Accidents sur voie publique,5545,interventions2024.csv
+2024,25,Doubs,Secours en montagne,35,interventions2024.csv
+2024,25,Doubs,Malaises sur lieux de travail,626,interventions2024.csv
+2024,25,Doubs,Malaises à domicile : urgence vitale,6077,interventions2024.csv
+2024,25,Doubs,Malaises à domicile : carence,3890,interventions2024.csv
+2024,25,Doubs,Malaises en sport,50,interventions2024.csv
+2024,25,Doubs,Malaises sur voie publique,3357,interventions2024.csv
+2024,25,Doubs,Autolyses,1100,interventions2024.csv
+2024,25,Doubs,Secours en piscines ou eaux intérieures,25,interventions2024.csv
+2024,25,Doubs,Secours en mer (FDSM),0,interventions2024.csv
+2024,25,Doubs,Intoxications,42,interventions2024.csv
+2024,25,Doubs,dont intoxications au CO,40,interventions2024.csv
+2024,25,Doubs,Autres SAV,743,interventions2024.csv
+2024,25,Doubs,Secours à victime,25592,interventions2024.csv
+2024,25,Doubs,Relevage de personnes,2622,interventions2024.csv
+2024,25,Doubs,Recherche de personnes,15,interventions2024.csv
+2024,25,Doubs,Aides à personne,2637,interventions2024.csv
+2024,25,Doubs,Secours à personne,28229,interventions2024.csv
+2024,25,Doubs,Accidents routiers,2502,interventions2024.csv
+2024,25,Doubs,Accidents ferroviaires,3,interventions2024.csv
+2024,25,Doubs,Accidents aériens,2,interventions2024.csv
+2024,25,Doubs,Accidents de navigation,4,interventions2024.csv
+2024,25,Doubs,Accidents de téléportage,0,interventions2024.csv
+2024,25,Doubs,Accidents de circulation,2511,interventions2024.csv
+2024,25,Doubs,Odeurs - fuites de gaz,183,interventions2024.csv
+2024,25,Doubs,Odeurs (autres que gaz),139,interventions2024.csv
+2024,25,Doubs,Fait dus à l'électricité,0,interventions2024.csv
+2024,25,Doubs,Pollutions - contaminations,52,interventions2024.csv
+2024,25,Doubs,Autres risques technologiques,59,interventions2024.csv
+2024,25,Doubs,Risques technologiques,433,interventions2024.csv
+2024,25,Doubs,Fuites d'eau,473,interventions2024.csv
+2024,25,Doubs,Inondations,98,interventions2024.csv
+2024,25,Doubs,Ouvertures de portes,380,interventions2024.csv
+2024,25,Doubs,Recherches d'objets,69,interventions2024.csv
+2024,25,Doubs,Bruits suspects,0,interventions2024.csv
+2024,25,Doubs,Protection des biens,1020,interventions2024.csv
+2024,25,Doubs,Fausses alertes,687,interventions2024.csv
+2024,25,Doubs,dont fausses alertes DAAF,217,interventions2024.csv
+2024,25,Doubs,Faits d'animaux (hors hyménoptères),288,interventions2024.csv
+2024,25,Doubs,Hyménoptères,174,interventions2024.csv
+2024,25,Doubs,Dégagements de voies publiques,16,interventions2024.csv
+2024,25,Doubs,Nettoyages de voies publiques,0,interventions2024.csv
+2024,25,Doubs,Éboulements,8,interventions2024.csv
+2024,25,Doubs,Déposes d'objets,54,interventions2024.csv
+2024,25,Doubs,Piquets de sécurité - surveillances,2,interventions2024.csv
+2024,25,Doubs,Engins explosifs,0,interventions2024.csv
+2024,25,Doubs,Autres opérations diverses,117,interventions2024.csv
+2024,25,Doubs,Divers,1346,interventions2024.csv
+2024,25,Doubs,Opérations diverses,2366,interventions2024.csv
+2024,25,Doubs,Total interventions,35617,interventions2024.csv
+2024,39,Jura,Catégorie A,C,interventions2024.csv
+2024,39,Jura,Feux d'habitations-bureaux,485,interventions2024.csv
+2024,39,Jura,dont feux de cheminées,259,interventions2024.csv
+2024,39,Jura,Feux d'ERP avec local à sommeil,0,interventions2024.csv
+2024,39,Jura,Feux d'ERP sans local à sommeil,0,interventions2024.csv
+2024,39,Jura,Feux de locaux industriels,46,interventions2024.csv
+2024,39,Jura,Feux de locaux artisanaux,0,interventions2024.csv
+2024,39,Jura,Feux de locaux agricoles,17,interventions2024.csv
+2024,39,Jura,Feux sur voie publique,65,interventions2024.csv
+2024,39,Jura,Feux de véhicules,180,interventions2024.csv
+2024,39,Jura,Feux de végétations,175,interventions2024.csv
+2024,39,Jura,Autres feux,238,interventions2024.csv
+2024,39,Jura,Incendies,1206,interventions2024.csv
+2024,39,Jura,Accidents sur lieux de travail,349,interventions2024.csv
+2024,39,Jura,Accidents à domicile,2115,interventions2024.csv
+2024,39,Jura,Accidents de sport,629,interventions2024.csv
+2024,39,Jura,Accidents sur voie publique,1419,interventions2024.csv
+2024,39,Jura,Secours en montagne,10,interventions2024.csv
+2024,39,Jura,Malaises sur lieux de travail,232,interventions2024.csv
+2024,39,Jura,Malaises à domicile : urgence vitale,3255,interventions2024.csv
+2024,39,Jura,Malaises à domicile : carence,1967,interventions2024.csv
+2024,39,Jura,Malaises en sport,0,interventions2024.csv
+2024,39,Jura,Malaises sur voie publique,1681,interventions2024.csv
+2024,39,Jura,Autolyses,195,interventions2024.csv
+2024,39,Jura,Secours en piscines ou eaux intérieures,24,interventions2024.csv
+2024,39,Jura,Secours en mer (FDSM),0,interventions2024.csv
+2024,39,Jura,Intoxications,34,interventions2024.csv
+2024,39,Jura,dont intoxications au CO,0,interventions2024.csv
+2024,39,Jura,Autres SAV,1119,interventions2024.csv
+2024,39,Jura,Secours à victime,13029,interventions2024.csv
+2024,39,Jura,Relevage de personnes,1142,interventions2024.csv
+2024,39,Jura,Recherche de personnes,41,interventions2024.csv
+2024,39,Jura,Aides à personne,1183,interventions2024.csv
+2024,39,Jura,Secours à personne,14212,interventions2024.csv
+2024,39,Jura,Accidents routiers,1281,interventions2024.csv
+2024,39,Jura,Accidents ferroviaires,2,interventions2024.csv
+2024,39,Jura,Accidents aériens,0,interventions2024.csv
+2024,39,Jura,Accidents de navigation,0,interventions2024.csv
+2024,39,Jura,Accidents de téléportage,0,interventions2024.csv
+2024,39,Jura,Accidents de circulation,1283,interventions2024.csv
+2024,39,Jura,Odeurs - fuites de gaz,112,interventions2024.csv
+2024,39,Jura,Odeurs (autres que gaz),0,interventions2024.csv
+2024,39,Jura,Fait dus à l'électricité,0,interventions2024.csv
+2024,39,Jura,Pollutions - contaminations,26,interventions2024.csv
+2024,39,Jura,Autres risques technologiques,107,interventions2024.csv
+2024,39,Jura,Risques technologiques,245,interventions2024.csv
+2024,39,Jura,Fuites d'eau,230,interventions2024.csv
+2024,39,Jura,Inondations,194,interventions2024.csv
+2024,39,Jura,Ouvertures de portes,15,interventions2024.csv
+2024,39,Jura,Recherches d'objets,0,interventions2024.csv
+2024,39,Jura,Bruits suspects,0,interventions2024.csv
+2024,39,Jura,Protection des biens,439,interventions2024.csv
+2024,39,Jura,Fausses alertes,0,interventions2024.csv
+2024,39,Jura,dont fausses alertes DAAF,0,interventions2024.csv
+2024,39,Jura,Faits d'animaux (hors hyménoptères),145,interventions2024.csv
+2024,39,Jura,Hyménoptères,78,interventions2024.csv
+2024,39,Jura,Dégagements de voies publiques,8,interventions2024.csv
+2024,39,Jura,Nettoyages de voies publiques,1,interventions2024.csv
+2024,39,Jura,Éboulements,5,interventions2024.csv
+2024,39,Jura,Déposes d'objets,46,interventions2024.csv
+2024,39,Jura,Piquets de sécurité - surveillances,0,interventions2024.csv
+2024,39,Jura,Engins explosifs,0,interventions2024.csv
+2024,39,Jura,Autres opérations diverses,186,interventions2024.csv
+2024,39,Jura,Divers,469,interventions2024.csv
+2024,39,Jura,Opérations diverses,908,interventions2024.csv
+2024,39,Jura,Total interventions,17854,interventions2024.csv
+2024,52,Haute-Marne,Catégorie A,C,interventions2024.csv
+2024,52,Haute-Marne,Feux d'habitations-bureaux,529,interventions2024.csv
+2024,52,Haute-Marne,dont feux de cheminées,189,interventions2024.csv
+2024,52,Haute-Marne,Feux d'ERP avec local à sommeil,352,interventions2024.csv
+2024,52,Haute-Marne,Feux d'ERP sans local à sommeil,196,interventions2024.csv
+2024,52,Haute-Marne,Feux de locaux industriels,12,interventions2024.csv
+2024,52,Haute-Marne,Feux de locaux artisanaux,0,interventions2024.csv
+2024,52,Haute-Marne,Feux de locaux agricoles,26,interventions2024.csv
+2024,52,Haute-Marne,Feux sur voie publique,52,interventions2024.csv
+2024,52,Haute-Marne,Feux de véhicules,158,interventions2024.csv
+2024,52,Haute-Marne,Feux de végétations,98,interventions2024.csv
+2024,52,Haute-Marne,Autres feux,86,interventions2024.csv
+2024,52,Haute-Marne,Incendies,1509,interventions2024.csv
+2024,52,Haute-Marne,Accidents sur lieux de travail,21,interventions2024.csv
+2024,52,Haute-Marne,Accidents à domicile,314,interventions2024.csv
+2024,52,Haute-Marne,Accidents de sport,45,interventions2024.csv
+2024,52,Haute-Marne,Accidents sur voie publique,109,interventions2024.csv
+2024,52,Haute-Marne,Secours en montagne,0,interventions2024.csv
+2024,52,Haute-Marne,Malaises sur lieux de travail,75,interventions2024.csv
+2024,52,Haute-Marne,Malaises à domicile : urgence vitale,5357,interventions2024.csv
+2024,52,Haute-Marne,Malaises à domicile : carence,338,interventions2024.csv
+2024,52,Haute-Marne,Malaises en sport,10,interventions2024.csv
+2024,52,Haute-Marne,Malaises sur voie publique,1230,interventions2024.csv
+2024,52,Haute-Marne,Autolyses,421,interventions2024.csv
+2024,52,Haute-Marne,Secours en piscines ou eaux intérieures,10,interventions2024.csv
+2024,52,Haute-Marne,Secours en mer (FDSM),0,interventions2024.csv
+2024,52,Haute-Marne,Intoxications,7,interventions2024.csv
+2024,52,Haute-Marne,dont intoxications au CO,4,interventions2024.csv
+2024,52,Haute-Marne,Autres SAV,669,interventions2024.csv
+2024,52,Haute-Marne,Secours à victime,8606,interventions2024.csv
+2024,52,Haute-Marne,Relevage de personnes,0,interventions2024.csv
+2024,52,Haute-Marne,Recherche de personnes,0,interventions2024.csv
+2024,52,Haute-Marne,Aides à personne,0,interventions2024.csv
+2024,52,Haute-Marne,Secours à personne,8606,interventions2024.csv
+2024,52,Haute-Marne,Accidents routiers,1016,interventions2024.csv
+2024,52,Haute-Marne,Accidents ferroviaires,1,interventions2024.csv
+2024,52,Haute-Marne,Accidents aériens,1,interventions2024.csv
+2024,52,Haute-Marne,Accidents de navigation,0,interventions2024.csv
+2024,52,Haute-Marne,Accidents de téléportage,0,interventions2024.csv
+2024,52,Haute-Marne,Accidents de circulation,1018,interventions2024.csv
+2024,52,Haute-Marne,Odeurs - fuites de gaz,84,interventions2024.csv
+2024,52,Haute-Marne,Odeurs (autres que gaz),42,interventions2024.csv
+2024,52,Haute-Marne,Fait dus à l'électricité,0,interventions2024.csv
+2024,52,Haute-Marne,Pollutions - contaminations,14,interventions2024.csv
+2024,52,Haute-Marne,Autres risques technologiques,10,interventions2024.csv
+2024,52,Haute-Marne,Risques technologiques,150,interventions2024.csv
+2024,52,Haute-Marne,Fuites d'eau,71,interventions2024.csv
+2024,52,Haute-Marne,Inondations,797,interventions2024.csv
+2024,52,Haute-Marne,Ouvertures de portes,8,interventions2024.csv
+2024,52,Haute-Marne,Recherches d'objets,0,interventions2024.csv
+2024,52,Haute-Marne,Bruits suspects,0,interventions2024.csv
+2024,52,Haute-Marne,Protection des biens,876,interventions2024.csv
+2024,52,Haute-Marne,Fausses alertes,0,interventions2024.csv
+2024,52,Haute-Marne,dont fausses alertes DAAF,0,interventions2024.csv
+2024,52,Haute-Marne,Faits d'animaux (hors hyménoptères),176,interventions2024.csv
+2024,52,Haute-Marne,Hyménoptères,4,interventions2024.csv
+2024,52,Haute-Marne,Dégagements de voies publiques,42,interventions2024.csv
+2024,52,Haute-Marne,Nettoyages de voies publiques,0,interventions2024.csv
+2024,52,Haute-Marne,Éboulements,0,interventions2024.csv
+2024,52,Haute-Marne,Déposes d'objets,40,interventions2024.csv
+2024,52,Haute-Marne,Piquets de sécurité - surveillances,16,interventions2024.csv
+2024,52,Haute-Marne,Engins explosifs,0,interventions2024.csv
+2024,52,Haute-Marne,Autres opérations diverses,249,interventions2024.csv
+2024,52,Haute-Marne,Divers,527,interventions2024.csv
+2024,52,Haute-Marne,Opérations diverses,1403,interventions2024.csv
+2024,52,Haute-Marne,Total interventions,12686,interventions2024.csv
+2024,70,Haute-Saône,Catégorie A,C,interventions2024.csv
+2024,70,Haute-Saône,Feux d'habitations-bureaux,575,interventions2024.csv
+2024,70,Haute-Saône,dont feux de cheminées,269,interventions2024.csv
+2024,70,Haute-Saône,Feux d'ERP avec local à sommeil,6,interventions2024.csv
+2024,70,Haute-Saône,Feux d'ERP sans local à sommeil,22,interventions2024.csv
+2024,70,Haute-Saône,Feux de locaux industriels,18,interventions2024.csv
+2024,70,Haute-Saône,Feux de locaux artisanaux,0,interventions2024.csv
+2024,70,Haute-Saône,Feux de locaux agricoles,15,interventions2024.csv
+2024,70,Haute-Saône,Feux sur voie publique,85,interventions2024.csv
+2024,70,Haute-Saône,Feux de véhicules,180,interventions2024.csv
+2024,70,Haute-Saône,Feux de végétations,158,interventions2024.csv
+2024,70,Haute-Saône,Autres feux,203,interventions2024.csv
+2024,70,Haute-Saône,Incendies,1262,interventions2024.csv
+2024,70,Haute-Saône,Accidents sur lieux de travail,291,interventions2024.csv
+2024,70,Haute-Saône,Accidents à domicile,1446,interventions2024.csv
+2024,70,Haute-Saône,Accidents de sport,286,interventions2024.csv
+2024,70,Haute-Saône,Accidents sur voie publique,1872,interventions2024.csv
+2024,70,Haute-Saône,Secours en montagne,0,interventions2024.csv
+2024,70,Haute-Saône,Malaises sur lieux de travail,140,interventions2024.csv
+2024,70,Haute-Saône,Malaises à domicile : urgence vitale,5065,interventions2024.csv
+2024,70,Haute-Saône,Malaises à domicile : carence,2113,interventions2024.csv
+2024,70,Haute-Saône,Malaises en sport,14,interventions2024.csv
+2024,70,Haute-Saône,Malaises sur voie publique,1687,interventions2024.csv
+2024,70,Haute-Saône,Autolyses,11,interventions2024.csv
+2024,70,Haute-Saône,Secours en piscines ou eaux intérieures,7,interventions2024.csv
+2024,70,Haute-Saône,Secours en mer (FDSM),0,interventions2024.csv
+2024,70,Haute-Saône,Intoxications,30,interventions2024.csv
+2024,70,Haute-Saône,dont intoxications au CO,30,interventions2024.csv
+2024,70,Haute-Saône,Autres SAV,657,interventions2024.csv
+2024,70,Haute-Saône,Secours à victime,13619,interventions2024.csv
+2024,70,Haute-Saône,Relevage de personnes,1047,interventions2024.csv
+2024,70,Haute-Saône,Recherche de personnes,9,interventions2024.csv
+2024,70,Haute-Saône,Aides à personne,1056,interventions2024.csv
+2024,70,Haute-Saône,Secours à personne,14675,interventions2024.csv
+2024,70,Haute-Saône,Accidents routiers,995,interventions2024.csv
+2024,70,Haute-Saône,Accidents ferroviaires,4,interventions2024.csv
+2024,70,Haute-Saône,Accidents aériens,0,interventions2024.csv
+2024,70,Haute-Saône,Accidents de navigation,1,interventions2024.csv
+2024,70,Haute-Saône,Accidents de téléportage,0,interventions2024.csv
+2024,70,Haute-Saône,Accidents de circulation,1000,interventions2024.csv
+2024,70,Haute-Saône,Odeurs - fuites de gaz,92,interventions2024.csv
+2024,70,Haute-Saône,Odeurs (autres que gaz),64,interventions2024.csv
+2024,70,Haute-Saône,Fait dus à l'électricité,0,interventions2024.csv
+2024,70,Haute-Saône,Pollutions - contaminations,38,interventions2024.csv
+2024,70,Haute-Saône,Autres risques technologiques,13,interventions2024.csv
+2024,70,Haute-Saône,Risques technologiques,207,interventions2024.csv
+2024,70,Haute-Saône,Fuites d'eau,336,interventions2024.csv
+2024,70,Haute-Saône,Inondations,459,interventions2024.csv
+2024,70,Haute-Saône,Ouvertures de portes,0,interventions2024.csv
+2024,70,Haute-Saône,Recherches d'objets,0,interventions2024.csv
+2024,70,Haute-Saône,Bruits suspects,0,interventions2024.csv
+2024,70,Haute-Saône,Protection des biens,795,interventions2024.csv
+2024,70,Haute-Saône,Fausses alertes,56,interventions2024.csv
+2024,70,Haute-Saône,dont fausses alertes DAAF,19,interventions2024.csv
+2024,70,Haute-Saône,Faits d'animaux (hors hyménoptères),270,interventions2024.csv
+2024,70,Haute-Saône,Hyménoptères,200,interventions2024.csv
+2024,70,Haute-Saône,Dégagements de voies publiques,98,interventions2024.csv
+2024,70,Haute-Saône,Nettoyages de voies publiques,6,interventions2024.csv
+2024,70,Haute-Saône,Éboulements,2,interventions2024.csv
+2024,70,Haute-Saône,Déposes d'objets,45,interventions2024.csv
+2024,70,Haute-Saône,Piquets de sécurité - surveillances,0,interventions2024.csv
+2024,70,Haute-Saône,Engins explosifs,2,interventions2024.csv
+2024,70,Haute-Saône,Autres opérations diverses,240,interventions2024.csv
+2024,70,Haute-Saône,Divers,919,interventions2024.csv
+2024,70,Haute-Saône,Opérations diverses,1714,interventions2024.csv
+2024,70,Haute-Saône,Total interventions,18858,interventions2024.csv
+2024,88,Vosges,Catégorie A,C,interventions2024.csv
+2024,88,Vosges,Feux d'habitations-bureaux,687,interventions2024.csv
+2024,88,Vosges,dont feux de cheminées,361,interventions2024.csv
+2024,88,Vosges,Feux d'ERP avec local à sommeil,8,interventions2024.csv
+2024,88,Vosges,Feux d'ERP sans local à sommeil,49,interventions2024.csv
+2024,88,Vosges,Feux de locaux industriels,27,interventions2024.csv
+2024,88,Vosges,Feux de locaux artisanaux,0,interventions2024.csv
+2024,88,Vosges,Feux de locaux agricoles,9,interventions2024.csv
+2024,88,Vosges,Feux sur voie publique,299,interventions2024.csv
+2024,88,Vosges,Feux de véhicules,235,interventions2024.csv
+2024,88,Vosges,Feux de végétations,113,interventions2024.csv
+2024,88,Vosges,Autres feux,305,interventions2024.csv
+2024,88,Vosges,Incendies,1732,interventions2024.csv
+2024,88,Vosges,Accidents sur lieux de travail,496,interventions2024.csv
+2024,88,Vosges,Accidents à domicile,3838,interventions2024.csv
+2024,88,Vosges,Accidents de sport,0,interventions2024.csv
+2024,88,Vosges,Accidents sur voie publique,25,interventions2024.csv
+2024,88,Vosges,Secours en montagne,102,interventions2024.csv
+2024,88,Vosges,Malaises sur lieux de travail,270,interventions2024.csv
+2024,88,Vosges,Malaises à domicile : urgence vitale,7709,interventions2024.csv
+2024,88,Vosges,Malaises à domicile : carence,928,interventions2024.csv
+2024,88,Vosges,Malaises en sport,0,interventions2024.csv
+2024,88,Vosges,Malaises sur voie publique,4543,interventions2024.csv
+2024,88,Vosges,Autolyses,1310,interventions2024.csv
+2024,88,Vosges,Secours en piscines ou eaux intérieures,21,interventions2024.csv
+2024,88,Vosges,Secours en mer (FDSM),0,interventions2024.csv
+2024,88,Vosges,Intoxications,33,interventions2024.csv
+2024,88,Vosges,dont intoxications au CO,33,interventions2024.csv
+2024,88,Vosges,Autres SAV,1681,interventions2024.csv
+2024,88,Vosges,Secours à victime,20956,interventions2024.csv
+2024,88,Vosges,Relevage de personnes,1414,interventions2024.csv
+2024,88,Vosges,Recherche de personnes,16,interventions2024.csv
+2024,88,Vosges,Aides à personne,1430,interventions2024.csv
+2024,88,Vosges,Secours à personne,22386,interventions2024.csv
+2024,88,Vosges,Accidents routiers,1746,interventions2024.csv
+2024,88,Vosges,Accidents ferroviaires,4,interventions2024.csv
+2024,88,Vosges,Accidents aériens,2,interventions2024.csv
+2024,88,Vosges,Accidents de navigation,0,interventions2024.csv
+2024,88,Vosges,Accidents de téléportage,0,interventions2024.csv
+2024,88,Vosges,Accidents de circulation,1752,interventions2024.csv
+2024,88,Vosges,Odeurs - fuites de gaz,198,interventions2024.csv
+2024,88,Vosges,Odeurs (autres que gaz),125,interventions2024.csv
+2024,88,Vosges,Fait dus à l'électricité,78,interventions2024.csv
+2024,88,Vosges,Pollutions - contaminations,66,interventions2024.csv
+2024,88,Vosges,Autres risques technologiques,1,interventions2024.csv
+2024,88,Vosges,Risques technologiques,468,interventions2024.csv
+2024,88,Vosges,Fuites d'eau,368,interventions2024.csv
+2024,88,Vosges,Inondations,526,interventions2024.csv
+2024,88,Vosges,Ouvertures de portes,67,interventions2024.csv
+2024,88,Vosges,Recherches d'objets,0,interventions2024.csv
+2024,88,Vosges,Bruits suspects,0,interventions2024.csv
+2024,88,Vosges,Protection des biens,961,interventions2024.csv
+2024,88,Vosges,Fausses alertes,0,interventions2024.csv
+2024,88,Vosges,dont fausses alertes DAAF,0,interventions2024.csv
+2024,88,Vosges,Faits d'animaux (hors hyménoptères),302,interventions2024.csv
+2024,88,Vosges,Hyménoptères,454,interventions2024.csv
+2024,88,Vosges,Dégagements de voies publiques,305,interventions2024.csv
+2024,88,Vosges,Nettoyages de voies publiques,0,interventions2024.csv
+2024,88,Vosges,Éboulements,0,interventions2024.csv
+2024,88,Vosges,Déposes d'objets,36,interventions2024.csv
+2024,88,Vosges,Piquets de sécurité - surveillances,27,interventions2024.csv
+2024,88,Vosges,Engins explosifs,0,interventions2024.csv
+2024,88,Vosges,Autres opérations diverses,310,interventions2024.csv
+2024,88,Vosges,Divers,1434,interventions2024.csv
+2024,88,Vosges,Opérations diverses,2395,interventions2024.csv
+2024,88,Vosges,Total interventions,28733,interventions2024.csv
+2024,90,Territoire-de-Belfort,Catégorie A,C,interventions2024.csv
+2024,90,Territoire-de-Belfort,Feux d'habitations-bureaux,255,interventions2024.csv
+2024,90,Territoire-de-Belfort,dont feux de cheminées,65,interventions2024.csv
+2024,90,Territoire-de-Belfort,Feux d'ERP avec local à sommeil,5,interventions2024.csv
+2024,90,Territoire-de-Belfort,Feux d'ERP sans local à sommeil,12,interventions2024.csv
+2024,90,Territoire-de-Belfort,Feux de locaux industriels,2,interventions2024.csv
+2024,90,Territoire-de-Belfort,Feux de locaux artisanaux,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Feux de locaux agricoles,5,interventions2024.csv
+2024,90,Territoire-de-Belfort,Feux sur voie publique,91,interventions2024.csv
+2024,90,Territoire-de-Belfort,Feux de véhicules,112,interventions2024.csv
+2024,90,Territoire-de-Belfort,Feux de végétations,37,interventions2024.csv
+2024,90,Territoire-de-Belfort,Autres feux,24,interventions2024.csv
+2024,90,Territoire-de-Belfort,Incendies,543,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents sur lieux de travail,296,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents à domicile,563,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents de sport,217,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents sur voie publique,849,interventions2024.csv
+2024,90,Territoire-de-Belfort,Secours en montagne,14,interventions2024.csv
+2024,90,Territoire-de-Belfort,Malaises sur lieux de travail,184,interventions2024.csv
+2024,90,Territoire-de-Belfort,Malaises à domicile : urgence vitale,3345,interventions2024.csv
+2024,90,Territoire-de-Belfort,Malaises à domicile : carence,472,interventions2024.csv
+2024,90,Territoire-de-Belfort,Malaises en sport,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Malaises sur voie publique,1224,interventions2024.csv
+2024,90,Territoire-de-Belfort,Autolyses,18,interventions2024.csv
+2024,90,Territoire-de-Belfort,Secours en piscines ou eaux intérieures,7,interventions2024.csv
+2024,90,Territoire-de-Belfort,Secours en mer (FDSM),0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Intoxications,89,interventions2024.csv
+2024,90,Territoire-de-Belfort,dont intoxications au CO,23,interventions2024.csv
+2024,90,Territoire-de-Belfort,Autres SAV,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Secours à victime,7278,interventions2024.csv
+2024,90,Territoire-de-Belfort,Relevage de personnes,839,interventions2024.csv
+2024,90,Territoire-de-Belfort,Recherche de personnes,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Aides à personne,839,interventions2024.csv
+2024,90,Territoire-de-Belfort,Secours à personne,8117,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents routiers,568,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents ferroviaires,1,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents aériens,1,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents de navigation,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents de téléportage,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Accidents de circulation,570,interventions2024.csv
+2024,90,Territoire-de-Belfort,Odeurs - fuites de gaz,92,interventions2024.csv
+2024,90,Territoire-de-Belfort,Odeurs (autres que gaz),51,interventions2024.csv
+2024,90,Territoire-de-Belfort,Fait dus à l'électricité,66,interventions2024.csv
+2024,90,Territoire-de-Belfort,Pollutions - contaminations,24,interventions2024.csv
+2024,90,Territoire-de-Belfort,Autres risques technologiques,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Risques technologiques,233,interventions2024.csv
+2024,90,Territoire-de-Belfort,Fuites d'eau,154,interventions2024.csv
+2024,90,Territoire-de-Belfort,Inondations,89,interventions2024.csv
+2024,90,Territoire-de-Belfort,Ouvertures de portes,91,interventions2024.csv
+2024,90,Territoire-de-Belfort,Recherches d'objets,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Bruits suspects,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Protection des biens,334,interventions2024.csv
+2024,90,Territoire-de-Belfort,Fausses alertes,3,interventions2024.csv
+2024,90,Territoire-de-Belfort,dont fausses alertes DAAF,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Faits d'animaux (hors hyménoptères),192,interventions2024.csv
+2024,90,Territoire-de-Belfort,Hyménoptères,18,interventions2024.csv
+2024,90,Territoire-de-Belfort,Dégagements de voies publiques,54,interventions2024.csv
+2024,90,Territoire-de-Belfort,Nettoyages de voies publiques,4,interventions2024.csv
+2024,90,Territoire-de-Belfort,Éboulements,2,interventions2024.csv
+2024,90,Territoire-de-Belfort,Déposes d'objets,13,interventions2024.csv
+2024,90,Territoire-de-Belfort,Piquets de sécurité - surveillances,0,interventions2024.csv
+2024,90,Territoire-de-Belfort,Engins explosifs,2,interventions2024.csv
+2024,90,Territoire-de-Belfort,Autres opérations diverses,81,interventions2024.csv
+2024,90,Territoire-de-Belfort,Divers,369,interventions2024.csv
+2024,90,Territoire-de-Belfort,Opérations diverses,703,interventions2024.csv
+2024,90,Territoire-de-Belfort,Total interventions,10166,interventions2024.csv

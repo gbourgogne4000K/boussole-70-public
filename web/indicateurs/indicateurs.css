@@ -1,0 +1,143 @@
+/* Écran « Indicateurs par centre ». Couleurs : uniquement les variables de web/shared/theme.css. */
+body { overflow-x: hidden; overflow-y: auto; height: auto; min-height: 100%; }
+
+/* --- Bandeaux ----------------------------------------------------------------------------- */
+.bandeau-simule {
+  position: sticky; top: 0; z-index: 10; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap;
+  background: var(--simule-fond); color: var(--simule-encre); border-bottom: 2px solid var(--simule-encre);
+  padding: 6px 16px; font-size: 13px;
+}
+.bandeau-simule strong { font-size: 14px; letter-spacing: 0.04em; }
+.fraicheur { padding: 6px 16px; font-size: 13px; color: var(--encre-2); background: var(--surface-2); border-bottom: 1px solid var(--trait); }
+.fraicheur.perime { background: var(--simule-fond); color: var(--simule-encre); font-weight: 600; }
+.fraicheur.reserve { background: var(--alerte-fond); color: var(--alerte-encre); }
+
+/* --- En-tête et menu ---------------------------------------------------------------------- */
+.entete-ind { display: flex; align-items: center; gap: 8px 20px; flex-wrap: wrap; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--bordure); }
+.titre-ind { display: flex; flex-direction: column; }
+.titre-ind span { color: var(--encre-2); font-size: 13px; }
+.menu-ind { display: flex; flex-wrap: wrap; gap: 4px; }
+.menu-ind a { color: var(--encre); text-decoration: none; padding: 6px 10px; border-radius: 6px; font-size: 14px; }
+.menu-ind a:hover { background: var(--surface-2); }
+.menu-ind a[aria-current="page"] { background: var(--accent); color: var(--accent-encre); }
+.liens-ind { margin-left: auto; display: flex; gap: 12px; font-size: 13px; }
+.liens-ind a, .page-ind a { color: var(--accent); }
+
+/* --- Page --------------------------------------------------------------------------------- */
+.page-ind { max-width: 1180px; margin: 0 auto; padding: 16px; }
+.page-ind:focus { outline: none; }
+.page-ind h1 { font-size: 24px; margin: 4px 0 6px; }
+.page-ind h2 { font-size: 18px; margin: 28px 0 8px; border-top: 1px solid var(--trait); padding-top: 16px; }
+.page-ind h3 { font-size: 15px; margin: 0 0 4px; }
+.chapeau { color: var(--encre-2); margin: 0 0 12px; max-width: 75ch; }
+.note { font-size: 12.5px; color: var(--encre-muette); margin: 6px 0; }
+.source { font-size: 12px; color: var(--encre-muette); margin: 4px 0 0; }
+.pied-ind { max-width: 1180px; margin: 24px auto 0; padding: 12px 16px 24px; font-size: 12.5px; color: var(--encre-2); border-top: 1px solid var(--trait); }
+
+/* Étiquettes de nature : toujours à côté d'un chiffre. */
+.puce { display: inline-block; font-size: 11px; font-weight: 600; border-radius: 4px; padding: 1px 6px; vertical-align: 1px; white-space: nowrap; }
+.puce-simule { background: var(--simule-fond); color: var(--simule-encre); }
+.puce-officiel { background: var(--surface-2); color: var(--encre); border: 1px solid var(--bordure); }
+.puce-valider { background: var(--alerte-fond); color: var(--alerte-encre); }
+
+/* --- Tuiles du tableau de bord ------------------------------------------------------------- */
+.tuiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.tuile { background: var(--surface); border: 1px solid var(--bordure); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.tuile .aide { font-size: 12.5px; color: var(--encre-2); margin: 0; }
+.valeur-mois { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+.valeur-mois strong { font-size: 28px; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.valeur-mois .unite, .periode { color: var(--encre-2); font-size: 13px; }
+.ligne-off { font-size: 13px; margin: 2px 0; }
+.ligne-off strong { font-variant-numeric: tabular-nums; }
+.objectif { font-size: 12.5px; margin: 2px 0; color: var(--encre-2); }
+.tendance { font-size: 12.5px; margin: 0; color: var(--encre-2); }
+
+.etincelle { position: relative; }
+.etincelle svg { display: block; width: 100%; height: 46px; overflow: visible; }
+
+/* --- Cartes de chiffres (fiches) -------------------------------------------------------------- */
+.chiffres-cles { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.carte-chiffre { background: var(--surface); border: 1px solid var(--bordure); border-radius: 8px; padding: 10px 12px; min-width: 0; }
+.carte-chiffre .libelle { font-size: 13px; color: var(--encre-2); }
+.carte-chiffre .val { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.carte-chiffre .val small { font-size: 13px; font-weight: 400; color: var(--encre-2); }
+.carte-chiffre .comparaison { font-size: 12.5px; margin-top: 2px; }
+
+/* --- Tableaux : jamais un mot coupé, texte à gauche ------------------------------------------ */
+.tableau { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.tableau th, .tableau td { text-align: left; word-break: normal; overflow-wrap: normal; hyphens: manual; }
+.tableau th button { all: unset; cursor: pointer; color: var(--encre-2); font-weight: 600; }
+.tableau th button:focus-visible { outline: 2px solid var(--accent); }
+.tableau td.nombre { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tableau tbody tr.cliquable { cursor: pointer; }
+.tableau tbody tr.cliquable:hover { background: var(--surface-2); }
+/* Noms composés (« Saint-Loup-sur-Semouse ») : le navigateur coupe seulement après « - ». */
+.barre { display: block; height: 6px; border-radius: 3px; background: var(--serie-1); margin-top: 3px; }
+.barre.b2 { background: var(--serie-2); }
+.defile-tableau { max-width: 100%; }
+
+/* --- Contrôles ------------------------------------------------------------------------------- */
+.controles { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: end; margin: 8px 0 12px; }
+.controles label { display: flex; flex-direction: column; font-size: 13px; color: var(--encre-2); gap: 4px; }
+.controles select { padding: 6px 8px; border: 1px solid var(--bordure); border-radius: 6px; background: var(--surface); max-width: 100%; }
+.segments { display: inline-flex; border: 1px solid var(--bordure); border-radius: 6px; overflow: hidden; }
+.segments button { border: 0; background: var(--surface); padding: 6px 10px; cursor: pointer; }
+.segments button[aria-pressed="true"] { background: var(--accent); color: var(--accent-encre); }
+
+/* --- Heatmaps (grille CSS : s'adapte à la largeur, 48 colonnes même sur téléphone) ------------ */
+.heatmap { margin: 6px 0 4px; }
+.heatmap-titre { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+.hm-grille { display: grid; gap: 1px; align-items: stretch; }
+.hm-grille .hm-ligne { font-size: 11px; color: var(--encre-2); padding-right: 4px; align-self: center; white-space: nowrap; }
+.hm-grille .hm-case { height: 16px; border-radius: 1px; }
+.hm-grille .hm-case.masque {
+  background: repeating-linear-gradient(45deg, var(--surface-2) 0 3px, var(--trait) 3px 5px);
+}
+.hm-grille .hm-case.vide { background: var(--surface-2); }
+.hm-axe { display: grid; font-size: 10.5px; color: var(--encre-2); margin-top: 2px; }
+.hm-legende { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 11.5px; color: var(--encre-2); margin-top: 6px; }
+.hm-legende i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -2px; margin-right: 4px; }
+.hm-legende i.masque { background: repeating-linear-gradient(45deg, var(--surface-2) 0 3px, var(--trait) 3px 5px); }
+
+/* --- Courbes (mêmes classes que la carte pour web/shared/courbe.ts) ---------------------------- */
+.courbe { position: relative; }
+.courbe svg { display: block; width: 100%; height: auto; overflow: visible; }
+.courbe-titre { font-size: 13px; font-weight: 600; color: var(--encre); margin-bottom: 2px; }
+.courbe-legende { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12.5px; color: var(--encre); margin-bottom: 4px; }
+.courbe-legende i { display: inline-block; width: 14px; height: 4px; border-radius: 2px; margin-right: 5px; vertical-align: middle; }
+.courbe-source { font-size: 11.5px; color: var(--encre-2); margin-top: 2px; }
+.graphes { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px 24px; }
+.graphes > div { min-width: 0; }
+.infobulle {
+  position: fixed; pointer-events: none; background: var(--surface); border: 1px solid var(--bordure); color: var(--encre);
+  border-radius: 6px; padding: 4px 8px; font-size: 12px; z-index: 20; max-width: 260px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+.courbe .infobulle { position: absolute; white-space: nowrap; }
+
+/* --- Catalogue --------------------------------------------------------------------------------- */
+.definition { border: 1px solid var(--bordure); border-radius: 8px; padding: 10px 14px; margin: 8px 0; background: var(--surface); }
+.definition dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 6px 0 0; font-size: 13.5px; }
+.definition dt { color: var(--encre-2); }
+.definition dd { margin: 0; }
+.definition code { font-size: 12.5px; } /* coupures permises seulement après « . » et « _ » (balises <wbr>) */
+
+.encart { border-left: 3px solid var(--accent); background: var(--surface); padding: 8px 12px; margin: 10px 0; font-size: 13.5px; }
+.vide-msg { color: var(--encre-2); font-style: italic; }
+
+/* --- Téléphone (390 px) ------------------------------------------------------------------------ */
+@media (max-width: 640px) {
+  .entete-ind { padding: 8px 12px; }
+  .liens-ind { margin-left: 0; }
+  .menu-ind a { padding: 5px 8px; font-size: 13.5px; }
+  .page-ind { padding: 12px; }
+  .page-ind h1 { font-size: 20px; }
+  .tuiles, .chiffres-cles { grid-template-columns: 1fr; }
+  .graphes { grid-template-columns: 1fr; }
+  .tableau { font-size: 12.5px; }
+  .tableau th, .tableau td { padding: 5px 4px; }
+  .tableau td.nombre { white-space: normal; } /* retour à la ligne entre deux mots, jamais dans un mot */
+  .masque-mobile { display: none; }
+  .definition dl { grid-template-columns: 1fr; }
+  .definition dt { margin-top: 4px; }
+  .hm-grille .hm-case { height: 13px; }
+}

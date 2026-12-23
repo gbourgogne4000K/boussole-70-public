@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Boussole 70</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="./accueil.css" />
+  </head>
+  <body>
+    <!-- Barre commune aux pages : les trois outils, la carte en premier. -->
+    <nav class="barre-outils" aria-label="Outils de Boussole 70">
+      <a class="marque" href="../accueil/">Boussole 70</a>
+      <a class="outil-lien" href="../carte/">Carte de couverture</a>
+      <a class="outil-lien" href="../indicateurs/">Indicateurs par centre</a>
+      <a class="outil-lien" href="../cpi/">Guichet des CPI</a>
+      <a class="secondaire" href="../demarche/">Notre démarche</a>
+      <a class="secondaire" href="../methode/">Méthodologie</a>
+    </nav>
+    <main class="page">
+      <header class="tete">
+        <h1>Boussole 70</h1>
+        <p class="chapeau">Trois outils d'aide à la décision pour le SDIS de la Haute-Saône, construits sur les besoins écrits dans le
+          SDACR 2026-2031 et les délibérations du conseil d'administration.</p>
+        <p class="avertissement"><strong>Prototype de démonstration.</strong> Rien n'est branché sur les systèmes du SDIS. Les chiffres
+          viennent de données publiques, d'un modèle, ou d'un jeu simulé : chaque écran dit lequel.</p>
+      </header>
+
+      <section class="outils" aria-label="Les trois outils">
+        <a class="outil" href="../carte/">
+          <span class="besoin">SDACR, action 7.1 : « acquérir un SIG »</span>
+          <strong>Carte de couverture</strong>
+          <span>Qui est protégé, demi-heure par demi-heure ; scénarios de centres ; tache d'huile depuis un ou plusieurs centres ;
+            intervention rejouée minute par minute sur le vrai réseau routier.</span>
+          <span class="nature nature-modele">Modèle sur données publiques</span>
+        </a>
+        <a class="outil" href="../indicateurs/">
+          <span class="besoin">SDACR, action 4.4 : indicateurs par compagnie</span>
+          <strong>Indicateurs par centre</strong>
+          <span>Délais (décroché, départ, route, arrivée), départs incomplets, non-réponses, disponibilité, ruptures prévues à
+            7 jours, équité entre volontaires, carences.</span>
+          <span class="nature nature-simule">Séries officielles du SDACR et jeu simulé</span>
+        </a>
+        <a class="outil" href="../cpi/">
+          <span class="besoin">CA-2022-68, CA-2023-40, CA-2025-71 : bilan des CPI « assez flou »</span>
+          <strong>Guichet des CPI</strong>
+          <span>Un espace par CPI pour le maire, le chef de corps et le SDIS : contrôles et plan d'action, équipement et
+            péremptions, personnel, finances et vacations, journal d'audit.</span>
+          <span class="nature nature-simule">Démonstration, données fictives</span>
+        </a>
+      </section>
+
+      <p class="lien-demarche"><a href="../demarche/">Notre démarche : des besoins écrits par le SDIS 70 à ce prototype →</a></p>
+
+      <section>
+        <h2>Comment lire un chiffre</h2>
+        <table class="natures">
+          <thead><tr><th>Étiquette</th><th>Ce que cela veut dire</th></tr></thead>
+          <tbody>
+            <tr><td><span class="nature nature-officiel">Officiel</span></td><td>Publié par le SDIS 70 ou par l'État, avec sa page et sa date.</td></tr>
+            <tr><td><span class="nature nature-modele">Modèle</span></td><td>Calculé à partir des chiffres publics. Le modèle retrouve les délais moyens publiés par le SDIS ; ses limites sont décrites dans la méthodologie.</td></tr>
+            <tr><td><span class="nature nature-simule">Simulé</span></td><td>Produit par un jeu de données inventé, au format national ObSIS, calé sur les totaux publiés. Il sert à montrer les écrans, jamais à décrire la réalité d'un centre.</td></tr>
+            <tr><td><span class="nature nature-simule">Fictif</span></td><td>Inventé pour la démonstration (pompiers, finances, inventaires des CPI).</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Le jour où les données du SDIS arrivent</h2>
+        <p>Le prototype est construit pour qu'il n'y ait rien à refaire. Les écrans restent les mêmes : seule la source change.</p>
+        <ul>
+          <li><strong>Source</strong> : la copie que le SDIS prépare déjà pour l'entrepôt national ObSIS, pseudonymisée par le SDIS,
+            sans texte libre, sans victime, sans nom. Le format est celui d'ObSIS ; en 2029, NexSIS devient une autre source au même format.</li>
+          <li><strong>Lieu</strong> : une machine virtuelle sur le réseau administratif du SDIS. Les données ne sortent pas du SDIS ;
+            seuls des chiffres agrégés en sortent, avec un secret statistique (« &lt; 11 »).</li>
+          <li><strong>Hors chaîne d'alerte</strong> : lecture d'une copie seulement. Boussole n'écrit jamais dans GIPSI, Dispoweb ni NexSIS
+            et ne déclenche rien ; s'il s'arrête, le traitement des appels ne change pas.</li>
+          <li><strong>Contrôles à chaque import</strong>, « tout ou rien » : schéma exact, aucune donnée nominative, horodatages dans l'ordre,
+            codes connus, doublons, volume du jour. Si un contrôle bloquant échoue, les écrans gardent la veille.</li>
+          <li><strong>Ce qui devient réel</strong> : sur la carte, le délai de départ et la disponibilité de chaque centre, mesurés par
+            demi-heure ; les indicateurs calculés sur vos interventions ; dans le guichet, les interventions et les vacations alimentées
+            automatiquement.</li>
+          <li><strong>Avant la première donnée</strong>, sept pièces sont prêtes à adapter avec votre délégué à la protection des données :
+            note de cadrage, projet d'analyse d'impact, clauses de sous-traitance, convention de mise à disposition (modèle ObSIS),
+            engagement de confidentialité, préparation de l'homologation MonServiceSécurisé, dossier d'exploitation.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Ce que Boussole ne fera jamais</h2>
+        <ul>
+          <li>Écrire dans un logiciel du SDIS ou recevoir un flux venant du réseau opérationnel.</li>
+          <li>Envoyer des données réelles hors du SDIS, y compris à un service d'intelligence artificielle.</li>
+          <li>Afficher un chiffre simulé sans le dire.</li>
+          <li>Stocker un texte libre, un bilan ou une donnée médicale.</li>
+        </ul>
+      </section>
+
+      <footer class="pied">
+        <a href="../methode/">Méthodologie, sources, hypothèses et contrôles du modèle</a>
+        <span>Code libre (licence EUPL 1.2), destiné à appartenir au SDIS. Guillaume Bourgogne.</span>
+      </footer>
+    </main>
+  </body>
+</html>

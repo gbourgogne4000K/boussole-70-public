@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Boussole 70 · Indicateurs par centre</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="./indicateurs.css" />
+  </head>
+  <body>
+    <!-- Barre commune aux pages : les trois outils, la carte en premier. -->
+    <nav class="barre-outils" aria-label="Outils de Boussole 70">
+      <a class="marque" href="../accueil/">Boussole 70</a>
+      <a class="outil-lien" href="../carte/">Carte de couverture</a>
+      <a class="outil-lien" href="../indicateurs/" aria-current="page">Indicateurs par centre</a>
+      <a class="outil-lien" href="../cpi/">Guichet des CPI</a>
+      <a class="secondaire" href="../demarche/">Notre démarche</a>
+      <a class="secondaire" href="../methode/">Méthodologie</a>
+    </nav>
+    <!-- Bandeau rouge permanent sur tout écran qui affiche des chiffres simulés. -->
+    <div class="bandeau-simule" id="bandeau-simule" role="status" hidden>
+      <strong>DONNÉES SIMULÉES</strong>
+      <span>Jeu fictif au format ObSIS, calé sur les chiffres publics du SDACR 2026. Un chiffre marqué « simulé » ne décrit pas la réalité d'un centre.</span>
+    </div>
+
+    <header class="entete-ind">
+      <div class="titre-ind">
+        <strong>Boussole 70</strong>
+        <span>Indicateurs par centre</span>
+      </div>
+      <nav class="menu-ind" aria-label="Écrans">
+        <a href="#/" data-ecran="departement">Tableau de bord</a>
+        <a href="#/classement" data-ecran="classement">Classement</a>
+        <a href="#/zone/est" data-ecran="zone">Zones</a>
+        <a href="#/ruptures" data-ecran="ruptures">Ruptures à venir</a>
+        <a href="#/equite" data-ecran="equite">Équité</a>
+        <a href="#/definitions" data-ecran="definitions">Définitions</a>
+      </nav>
+      <div class="liens-ind">
+
+      </div>
+    </header>
+
+    <!-- Fraîcheur des données : toujours visible. -->
+    <div class="fraicheur" id="fraicheur" aria-live="polite">Chargement des données…</div>
+
+    <main class="page-ind" id="ecran" tabindex="-1"></main>
+
+    <footer class="pied-ind">
+      <p>Chaque chiffre porte sa nature : <span class="puce puce-officiel">Officiel</span> série publiée par le SDIS 70 (SDACR 2026, page indiquée),
+        <span class="puce puce-simule">Simulé</span> calculé sur le jeu simulé. Secret statistique : toute case qui repose sur moins de 11 interventions
+        de secours à personne s'affiche « &lt; 11 ».</p>
+    </footer>
+
+    <div class="infobulle" id="infobulle" hidden></div>
+    <script type="module" src="./indicateurs.ts"></script>
+  </body>
+</html>

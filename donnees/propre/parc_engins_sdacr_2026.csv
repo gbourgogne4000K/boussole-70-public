@@ -1,0 +1,18 @@
+mission,type_engin,nombre,age_moyen_ans,page_source,methode
+secours_a_personne,VSAV,41,7.53,42,transcription visuelle (image)
+secours_a_personne,VSU,3,10.00,42,transcription visuelle (image)
+secours_a_personne,VISU,6,7.22,42,transcription visuelle (image)
+secours_a_personne,VLI,1,5.00,42,transcription visuelle (image)
+secours_a_personne,VLM,1,1.00,42,transcription visuelle (image)
+secours_a_personne,VSM,1,10.00,42,transcription visuelle (image)
+incendie,CCR,13,10.08,42,transcription visuelle (image)
+incendie,FPT,10,15.20,42,transcription visuelle (image)
+incendie,FPTSR,7,11.85,42,transcription visuelle (image)
+incendie,CCRM,4,5.50,42,transcription visuelle (image)
+elevateurs,EPS-EPC,6,21.00,42,transcription visuelle (image)
+elevateurs,BEA,1,15.00,42,transcription visuelle (image)
+feux_espaces_naturels,CCFL,11,27.18,43,transcription visuelle (image)
+feux_espaces_naturels,CCFM,4,2.00,43,transcription visuelle (image)
+feux_espaces_naturels,CCFS,1,20.00,43,transcription visuelle (image)
+feux_espaces_naturels,VLTT,5,24.00,43,transcription visuelle (image)
+cpi,VL premiers secours mises à disposition,26,,54,texte : « Depuis 2020, le SDIS met à disposition à 26 CPI des VL destinées aux premiers secours à personne »

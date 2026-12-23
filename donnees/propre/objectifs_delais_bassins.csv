@@ -1,0 +1,24 @@
+bassin_risque,mission,moyen,delai_max_min,option,page_source,methode
+RI,secours_a_personne,VSAV,12,seul,70,transcription visuelle
+RI,secours_routier,moyen de secours routier,20,seul,70,transcription visuelle
+RI,incendie,engin pompe,15,seul,70,transcription visuelle
+RI,incendie,échelle aérienne,20,seul,70,transcription visuelle
+RM,secours_a_personne,VSAV,20,option A : VSAV seul,70,transcription visuelle
+RM,secours_a_personne,lot de premiers secours,20,option B,70,transcription visuelle
+RM,secours_a_personne,VSAV,25,option B : après lot de premiers secours,70,transcription visuelle
+RM,secours_routier,moyen de secours routier,25,seul,70,transcription visuelle
+RM,incendie,engin pompe,20,option A : engin pompe seul,70,transcription visuelle
+RM,incendie,véhicule de première intervention,20,option B,70,transcription visuelle
+RM,incendie,engin pompe,25,option B : après véhicule de première intervention,70,transcription visuelle
+RM,incendie,échelle aérienne,30,seul,70,transcription visuelle
+RF,secours_a_personne,VSAV,20,option A : VSAV seul,70,transcription visuelle
+RF,secours_a_personne,lot de premiers secours,20,option B,70,transcription visuelle
+RF,secours_a_personne,VSAV,25,option B : après lot de premiers secours,70,transcription visuelle
+RF,secours_routier,moyen de secours routier,30,seul,70,transcription visuelle
+RF,incendie,engin pompe,20,option A : engin pompe seul,70,transcription visuelle
+RF,incendie,véhicule de première intervention,20,option B,70,transcription visuelle
+RF,incendie,engin pompe,25,option B : après véhicule de première intervention,70,transcription visuelle
+RF,incendie,échelle aérienne,50,seul,70,transcription visuelle
+RI,operations_diverses,VTU,30,cellule fusionnée RI-RM-RF,70,transcription visuelle
+RM,operations_diverses,VTU,30,cellule fusionnée RI-RM-RF,70,transcription visuelle
+RF,operations_diverses,VTU,30,cellule fusionnée RI-RM-RF,70,transcription visuelle

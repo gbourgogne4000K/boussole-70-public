@@ -1,0 +1,4 @@
+osm_id,osm_nom,operator,fire_station_type_fr,lat,lon,commune,code_insee
+way/180495396,Centre de première intervention,SDIS 70,CPINI,47.771017,6.744671,Plancher-les-Mines,70414
+way/827346026,,,,47.831423,5.993292,Venisey,70545
+way/976368475,ESIS,,,47.787572,6.363982,Baudoncourt,70055

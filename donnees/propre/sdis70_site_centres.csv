@@ -1,0 +1,29 @@
+id_site,centre,type,adresse,code_postal,ville,population_commune_affichee,population_secteur_1er_appel,superficie_secteur_km2,communes_1er_appel,communes_2e_appel,spp_officiers,spp_sous_officiers,spp_caporaux,spp_sapeurs,spv_officiers,spv_sous_officiers,spv_caporaux,spv_sapeurs,interventions_total_2023_2024_2025_affichees,url
+1,GRAY,Centre d'Intervention Principal,GRAY Rue du Cimetière des Juifs,70100,GRAY,5945,15920,223.20,20,33,1,7,2,0,0,15,9,42,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=1
+2,HÉRICOURT,Centre d'Intervention Principal,HÉRICOURT 4-6 rue du 47ème régiment d'Artillerie,70400,HERICOURT,,19145,164.21,20,,1,5,3,1,0,18,11,17,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=2
+3,LURE,Centre d'Intervention Principal,LURE 1 rue Parmentier,70200,LURE,8596,24270,301.99,35,43,2,8,3,0,0,20,19,33,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=3
+4,LUXEUIL LES BAINS,Centre d'Intervention Principal,LUXEUIL LES BAINS 7 rue Paul Doumer,70300,LUXEUIL LES BAINS,7393,21450,215.88,27,43,3,6,4,0,0,18,11,15,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=4
+5,VESOUL,Centre d'Intervention Principal,VESOUL 90 boulevard des Alliés,70000,VESOUL,16623,43880,484.98,59,38,3,19,11,1,0,26,24,53,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=5
+6,AUTREY-LES-GRAY,Centre d'Intervention,AUTREY-LES-GRAY 4 rue du Polon,70100,AUTREY-LES-GRAY,,2785,139.45,12,15,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=6
+7,CHAMPAGNEY,Centre d'Intervention,CHAMPAGNEY Rue du Paquis,70290,CHAMPAGNEY,3884,11883,152.80,9,19,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=7
+8,CHAMPLITTE,Centre d'Intervention,CHAMPLITTE 142 rue de la République,70600,CHAMPLITTE,1808,2514,195.44,7,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=8
+9,COMBEAUFONTAINE,Centre d'Intervention,,,,609,3245,207.31,21,20,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=9
+10,DAMPIERRE-SUR-SALON,Centre d'Intervention,DAMPIERRE-SUR-SALON Zone industrielle La Côte Renverse,70180,DAMPIERRE-SUR-SALON,1327,5216,185.92,15,20,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=10
+11,FAUCOGNEY,Centre d'Intervention,,,,579,3801,203.55,19,4,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=11
+12,FOUGEROLLES,Centre d'Intervention,,,,3940,4259,34.16,2,5,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=12
+13,FRÉTIGNEY,Centre d'Intervention,FRÉTIGNEY 19 rue Adolphe Mischler,70130,FRÉTIGNEY,716,5934,240.74,22,30,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=13
+14,GY,Centre d'Intervention,GY 54 rue de Beauregard,70700,GY,1118,4817,230.48,22,19,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=14
+15,JUSSEY,Centre d'Intervention,JUSSEY Place du Champ de Foire,70500,JUSSEY,1836,5952,279.91,29,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=15
+16,LAVONCOURT,Centre d'Intervention,LAVONCOURT 2 Rue de la Saône,70210,LAVONCOURT,293,2641,191.08,17,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=16
+17,MARNAY,Centre d'Intervention,MARNAY Rue Georges Gabiot,70150,MARNAY,1451,3434,58.10,7,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=17
+18,MONTBOZON,Centre d'Intervention,MONTBOZON Rue des Chenevières,70230,MONTBOZON,525,4433,191.85,21,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=18
+19,PASSAVANT-LA-ROCHÈRE,Centre d'Intervention,PASSAVANT-LA-ROCHÈRE Grande Rue,70210,PASSAVANT-LA-ROCHÈRE,749,4477,161.34,18,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=19
+20,PORT-SUR-SAÔNE,Centre d'Intervention,,,,3100,10000,235.35,24,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=20
+21,RIOZ,Centre d'Intervention,RIOZ Parc d'activités - 3R Rioz Rhin Rhône Rioz Nord Est -10 rue Albert Einstein,70190,RIOZ,1742,9008,223.04,27,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=21
+22,SAINT-LOUP-SUR-SEMOUSE,Centre d'Intervention,SAINT-LOUP-SUR-SEMOUSE Rue de la Semouse ZAC de la Combeauté,70800,SAINT-LOUP-SUR-SEMOUSE,4291,12089,267.25,26,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=22
+23,SAINT-RÉMY,Centre d'Intervention,SAINT-RÉMY Place Gaston Chariot,70160,SAINT-RÉMY-EN-COMTE,709,3699,122.86,10,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=23
+24,SERVANCE,Centre d'Intervention,SERVANCE Route des Vosges,70440,SERVANCE,923,3102,140.59,7,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=24
+25,VALAY,Centre d'Intervention,VALAY 3 Rue du Château Neuf,70140,VALAY,655,5379,188.94,24,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=25
+26,VILLERSEXEL,Centre d'Intervention,VILLERSEXEL Rue des Champs de l'Aumônier,70110,VILLERSEXEL,1444,8356,252.44,38,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=26
+27,SCEY-SUR-SAÔNE,Centre d'Intervention,,,,,,,,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=27
+28,RONCHAMP,Centre d'Intervention,RONCHAMP 11 rue Strauss,70250,RONCHAMP,,,,,,,,,,,,,,0 / 0 / 0,http://www.sdis70.fr/cgi-local/affiche_centre.pl?action=Detail&ID=28

@@ -1,0 +1,534 @@
+code_insee,commune,appel1_sap,appel1_sap_lu,appel1_feu,appel1_feu_lu,appel1_div,appel1_div_lu,appel2_sap,appel2_sap_lu,appel2_feu,appel2_feu_lu,cpi_conventionne,cpi_conventionne_lu
+70001,Abelcourt,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70002,Aboncourt-Gesincourt,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70003,Achey,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Framont,FRAMONT
+70004,Adelans-et-le-Val-de-Bithaine,Lure,LURE,Lure,LURE,Lure,LURE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS de déploiement,Cinq Villages (Les),CITERS-DAMBENOIT
+70005,Aillevans,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,Aynans (Les),AYNANS (LES)
+70006,Aillevillers-et-Lyaumont,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Aillevillers,AILLEVILLERS,Fougerolles,FOUGEROLLES,Fougerolles,FOUGEROLLES,Aillevillers,AILLEVILLERS
+70007,Ailloncourt,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Cinq Villages (Les),CITERS-DAMBENOIT,Lure,LURE,Lure,LURE,Cinq Villages (Les),CITERS-DAMBENOIT
+70008,Ainvelle,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70009,Aisey-et-Richecourt,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Corre,CORRE
+70010,Alaincourt,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Vauvillers,VAUVILLERS
+70011,Amage,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Raddon Breuchotte,RADDON-BREUCHOTE
+70012,Amance,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Amance,AMANCE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70013,Ambiévillers,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,BAINS LES BAINS (88),,BAINS LES BAINS (88),,
+70014,Amblans-et-Velotte,Lure,LURE,Lure,LURE,Lure,LURE,Villersexel,VILLER SEXEL,Villersexel,VILLERSEXEL,,
+70015,Amoncourt,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,Fleurey les Faverney,FLEUREY LES FAVERNEY
+70016,Amont-et-Effreney,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70017,Anchenoncourt-et-Chazel,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Loup-sur-Semouse,ST LOUP sUR sEMOUsE,Saint-Loup-sur-Semouse,ST LQUP sUR sEMQUsE,,
+70018,Ancier,Gray,GRAY,Gray,GRAY,Gray,GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,
+70019,Andelarre,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70020,Andelarrot,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70021,Andornay,Lure,LURE,Lure,LURE,Lyoffans,LYOFFANS,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,Lyoffans,LYOF FANS
+70022,Angirey,Gy,GY,Gy,GY,Gy,GY,Gray,GRAY,Gray,GRAY,,
+70023,Anjeux,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70024,Apremont,Gray,GRAY,Gray,GRAY,Apremont,APREMONT,Valay,VALAY,Valay,VALAY,,
+70025,Arbecey,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70026,Arc-lès-Gray,Gray,GRAY,Gray,GRAY,Gray,GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,
+70027,Argillières,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Fouvent,FOUVENT
+70028,Aroz,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Traves,TRAVES
+70029,Arpenans,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,Aynans (Les),AYNANS (LES)
+70030,Arsans,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70031,Athesans-Étroitefontaine,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,,
+70032,Attricourt,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,,,FONTAINE FRANCAISE (21),,
+70035,Augicourt,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70036,Aulx-lès-Cromary,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,,MONTCEY (25),,MONTCEY (25),,
+70037,Autet,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Gray,GRAY,Gray,GRAY,,
+70038,Authoison,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Rioz,RiOZ,Rioz,RIOZ,Loulans Verchamp,LOULANS
+70039,Autoreille,Gy,GY,Gy,GY,Gy,GY,Marnay,MARNAY,Marnay,MARNAY,,
+70040,Autrey-lès-Cerre,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Grands Bois (Les),NOROY LE BOURG (Les Grands Bois),Vesoul,VESOUL,Vesoul,VESOUL,Grands Bois (Les),NOROY LE BOURG (Les Grands Bois)
+70041,Autrey-lès-Gray,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Gray,GRAY,Gray,GRAY,,
+70042,Autrey-le-Vay,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,ROUGEMONT (25),,ROUGEMONT (25),,
+70043,Auvet-et-la-Chapelotte,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Auvet,AUVET,Gray,GRAY,Gray,GRAY,,
+70044,Auxon,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70045,Avrigney-Virey,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Gy,GY,Gy,GY,,
+70046,Les Aynans,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Aynans (Les),AYNANS (LES),Lure,LURE,Lure,LURE,Aynans (Les),AYNANS (LES)
+70047,Baignes,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Combes (Les),RAZE (Les Combes)
+70048,Bard-lès-Pesmes,Valay,VALAY,Valay,VALAY,Valay,VALAY,,THERVAY (39),,THERVAY (39),Pesmes,PESMES
+70049,Barges,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,CEMBOING
+70050,La Barre,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Beaumotte Cirey,BEAUMOTTE,,MONTCEY (25),,MONTCEY (25),Beaumotte Cirey,CIREY
+70051,La Basse-Vaivre,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SuR SEMOuSE,,
+70052,Bassigney,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Conflans sur Lanterne,CONFLANS
+70053,Les Bâties,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Gy,GY,Gy,GY,,
+70054,Battrans,Gray,GRAY,Gray,GRAY,Gray,GRAY,Valay,VALAY,Valay,VALAY,,
+70055,Baudoncourt,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Lure,LURE,Lure,LURE,,
+70056,Baulay,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Amance,AMANCE
+70057,Bay,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Valay,VALAY,Valay,VALAY,,
+70058,Beaujeu-Saint-Vallier-Pierrejux-et-Quitteur,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Beaujeu,BEAUJEU,Gray,GRAY,Gray,GRAY,Beaujeu,BEAUJEU
+70059,Beaumotte-Aubertans,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Beaumotte Cirey,BEAUMOTTE,Rioz,RiOZ,Rioz,RIOZ,Beaumotte Cirey,BEAUMOTTE
+70060,Beaumotte-lès-Pin,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Gy,GY,Gy,GY,Pin,PIN
+70061,Belfahy,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Plancher les Mines,PLANCHER LES MINES
+70062,Belmont,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70063,Belonchamp,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Melisey,MELISEY,Lure,LURE,Melisey,MELISEY
+70064,Belverne,Héricourt,HERICOURT,Héricourt,HERICOURT,Etobon Belverne,ETOBON-BELVERNE,Lure,LURE,Lure,LURE,Etobon Belverne,ETOBON-BELVERNE
+70065,Besnans,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,,ROUGEMONT (25),,ROU GEMONT (25),,
+70066,Betaucourt,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,
+70067,Betoncourt-lès-Brotte,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Vesoul,VESOUL,Vesoul,VESOUL,,
+70069,Betoncourt-Saint-Pancras,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Vauvillers,VAUVILLERS
+70070,Betoncourt-sur-Mance,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,CEMBOING
+70071,Beulotte-Saint-Laurent,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,,
+70072,Beveuge,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,,
+70074,Blondefontaine,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,CEMBOING
+70075,Bonboillon,Valay,VALAY,Valay,VALAY,Valay,VALAY,Marnay,MARNAY,Marnay,MARNAY,,
+70076,Bonnevent-Velloreille,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Gy,GY,Gy,GY,Oiselay,QISELAY
+70077,Borey,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Borey,BOREY,Vesoul,VESOUL,Vesoul,VESOUL,Borey,BOREY
+70078,Bougey,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70079,Bougnon,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70080,Bouhans-et-Feurg,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Gray,GRAY,Gray,GRAY,,
+70081,Bouhans-lès-Lure,Lure,LURE,Lure,LURE,Lure,LURE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70082,Bouhans-lès-Montbozon,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,,ROUGEMONT (25),,ROU GEMONT (25),,
+70083,Bouligney,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70084,Boulot,Rioz,RIOZ,Rioz,RiOZ,Rive de l'Ognon (La),ETUZ (Les Rives de I Ognon),Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Rive de l'Ognon (La),(Les Rives de I Ognon) ETUZ
+70085,Boult,Rioz,RIOZ,Rioz,RiOZ,Chenalot (Le),BOULT (Le Chenalot),Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Chenalot (Le),BOULT (Le Chenalot)
+70086,Bourbévelle,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Jussey,JUSSEY,Jussey,JUSSEY,Corre,CORRE
+70087,Bourguignon-lès-Conflans,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Conflans sur Lanterne,CONFLANS
+70088,Bourguignon-lès-la-Charité,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Vesoul,VESOUL,Vesoul,VESOUL,,
+70089,Bourguignon-lès-Morey,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,,
+70090,Boursières,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Combes (Les),RAZE (Les Combes)
+70091,Bousseraucourt,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,MONTUREUXISAONE (88),,MONTUREUX/SAONE (88),,
+70092,Bresilley,Valay,VALAY,Valay,VALAY,Valay,VALAY,,THERVAY (39),,THERVAY (39),Pesmes,PESMES
+70093,Breuches,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70094,Breuchotte,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Raddon Breuchotte,RADDON-BREUCHOTE,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Raddon Breuchotte,RADDON-BREUCHOTE
+70095,Breurey-lès-Faverney,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Lanterne (La),FAVERNEY (La Lanterne),Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Lanterne (La),FAVERNEY (La Lanteme)
+70096,Brevilliers,Héricourt,HERICQURT,Héricourt,HERICOURT,Héricourt,HERICQURT,,BETHONCOURT (25),,BETHONCOURT (25),,
+70097,Briaucourt,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LQUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Conflans sur Lanterne,CONFLANS
+70098,Brotte-lès-Luxeuil,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Vesoul,VESOUL,Vesoul,VESOUL,,
+70099,Brotte-lès-Ray,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70100,Broye-les-Loups-et-Verfontaine,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,,,FONTAINE FRANCAISE (21),,
+70101,Broye-Aubigney-Montseugny,Valay,VALAY,Valay,VALAY,Valay,VALAY,,PONTALLIER/SAONE (21),,PONTALLIER/SAONE (21),Pesmes,PESMES
+70102,Brussey,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Valay,VALAY,Valay,VALAY,,
+70103,La Bruyère,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Raddon Breuchotte,RADDON-BREUCHOTE
+70104,Bucey-lès-Gy,Gy,GY,Gy,GY,Bucey les Gy,BUCEY LES GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Bucey les Gy,BUCEY LES GY
+70105,Bucey-lès-Traves,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Traves,TRAVES
+70106,Buffignécourt,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Jussey,JUSSEY,Jussey,JUSSEY,,SENONCOURT
+70107,Bussières,Rioz,RIOZ,Rioz,RIOZ,Rive de l'Ognon (La),ETUZ (Les Rives de I Ognon),Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Rive de l'Ognon (La),ETUZ (Les Rives de I Ognon)
+70109,Buthiers,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,,BESANCON (25),,BESANCON (25),Voray sur l'Ognon,VORAY SUR L OGNON
+70111,Calmoutier,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Lure,LURE,Lure,LURE,,
+70112,Cemboing,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70113,Cenans,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Loulans Verchamp,LOULANS,Rioz,RIOZ,,,Loulans Verchamp,LOULANS
+70114,Cendrecourt,Jussey,JUSSEY,Jussey,JUSSEY,,,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70115,Cerre-lès-Noroy,Vesoul,VESOUL,Vesoul,VESOUL,Grands Bois (Les),NOROY LE BOURG (Les Grands Bois),Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Grands Bois (Les),NOROY LE BOURG (Les Grands Bois)
+70116,Chagey,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,,
+70117,Châlonvillars,,BELFORT-NORD (90),,BELFORT-NORD (90),Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,,
+70118,Chambornay-lès-Bellevaux,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,,MONTCEY (25),,MONTCEY (25),,
+70119,Chambornay-lès-Pin,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Gy,GY,Gy,GY,Rive de l'Ognon (La),(Les Rives de I Ognon) ETUZ
+70120,Champagney,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,,
+70121,Champey,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,Cne sans CPI
+70122,Champlitte,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,
+70124,Champtonnay,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70125,Champvans,Gray,GRAY,Gray,GRAY,Gray,GRAY,Valay,VALAY,Valay,VALAY,Apremont,APREMONT
+70126,Chancey,Valay,VALAY,Valay,VALAY,Valay,VALAY,Marnay,MARNAY,Marnay,MARNAY,,
+70127,Chantes,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70128,La Chapelle-lès-Luxeuil,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Lure,LURE,Lure,LURE,,
+70129,La Chapelle-Saint-Quillain,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70130,Charcenne,Gy,GY,Gy,GY,Gy,GY,Marnay,MARNAY,Marnay,MARNAY,,
+70132,Chargey-lès-Gray,Gray,GRAY,Gray,GRAY,Gray,GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,
+70133,Chargey-lès-Port,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70134,Chariez,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70135,Charmes-Saint-Valbert,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,,
+70136,Charmoille,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70137,Chassey-lès-Montbozon,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,,ROUGEMONT (25),,ROUGEMONT (25),Esprels,ESPRELS
+70138,Chassey-lès-Scey,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70140,Châteney,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Lure,LURE,Lure,LURE,Saulx,SAULX
+70141,Châtenois,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Lure,LURE,Lure,LURE,Saulx,SAULX
+70142,Chaumercenne,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70143,Chauvirey-le-Châtel,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70144,Chauvirey-le-Vieil,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70145,Chaux-la-Lotière,Rioz,RIOZ,Rioz,RIOZ,Chenalot (Le),BOULT (Le Chenalot),Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Chenalot (Le),BOULT (Le Chenalot)
+70146,Chaux-lès-Port,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70147,Chavanne,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,Villersexel,VILLER SEXEL,Villersexel,VILLERSEXEL,Saulnot,SAULNOT
+70148,Chemilly,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,,
+70149,Chenebier,Héricourt,HERICOURT,Héricourt,HERICOURT,Chenebier,CHENEBIER,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Chenebier,CHENEBIER
+70150,Chenevrey-et-Morogne,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Valay,VALAY,Valay,VALAY,,
+70151,Chevigney,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70153,Cintrey,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70154,Cirey,Rioz,RIOZ,Rioz,RIOZ,Beaumotte Cirey,BEAUMOTTE,,MONTCEY (25),,MONTCEY (25),Beaumotte Cirey,BEAUMOTTE
+70155,Citers,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Cinq Villages (Les),CITERS-DAMBENOIT,Lure,LURE,Lure,LURE,Cinq Villages (Les),CITERS-DAMBENOIT
+70156,Citey,Gy,GY,Gy,GY,Gy,GY,Gray,GRAY,Gray,GRAY,,
+70157,Clairegoutte,Ronchamp,RONCHAMP,Ronchamp,RONCHAMP,Clairegoutte,CLAIREGOUTTE,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Clairegoutte,CLAIREGOUTTE
+70158,Clans,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Combes (Les),RAZE (Les Combes)
+70159,Cognières,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,,ROUGEMONT (25),,ROUGEMONT (25),,
+70160,Coisevaux,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,,BETHONCOURT (25),,BETHONCOURT (25),,
+70162,Colombe-lès-Vesoul,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70163,Colombier,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70164,Colombotte,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Lure,LURE,Lure,LURE,Saulx,SAULX
+70165,Combeaufontaine,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70166,Comberjon,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70167,Conflandey,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70168,Conflans-sur-Lanterne,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Conflans sur Lanterne,CONFLANS,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Conflans sur Lanterne,CONFLANS
+70169,Confracourt,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,,
+70170,Contréglise,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Jussey,JUSSEY,Jussey,JUSSEY,,SENONCOURT
+70171,Corbenay,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Corbenay,CORBENAY,Fougerolles,FOUGEROLLES,Fougerolles,FQUGEROLLES,Corbenay,CORBENAY
+70172,La Corbière,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70174,Cordonnet,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Oiselay,QISELAY
+70175,Cornot,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,,
+70176,Corravillers,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70177,Corre,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Corre,CORRE,Jussey,JUSSEY,Jussey,JUSSEY,Corre,CORRE
+70178,La Côte,Lure,LURE,Lure,LURE,Cote (La),COTE (LA),Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,Cote (La),COTE (LA)
+70179,Coulevon,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70181,Courcuire,Gy,GY,Gy,GY,Gy,GY,Marnay,MARNAY,Marnay,MARNAY,Pin,PIN
+70182,Courmont,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,Lure,LURE,Lure,LURE,Saulnot,SAULNOT
+70183,Courtesoult-et-Gatey,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70184,Couthenans,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,,BETHONCOURT (25),,BETHONCOURT (25),,
+70185,Cresancey,Gray,GRAY,Gray,GRAY,Gray,GRAY,Valay,VALAY,Valay,VALAY,,
+70186,La Creuse,Lure,LURE,Lure,LURE,Lure,LURE,Vesoul,VESOUL,Vesoul,VESOUL,Saulx,SAULX
+70187,Crevans-et-la-Chapelle-lès-Granges,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Héricourt,HERICOURT,Héricourt,HERICOURT,Saulnot,SAULNOT
+70188,Creveney,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saulx,SAULX
+70189,Cromary,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,,MONTCEY (25),,MONTCEY (25),,
+70190,Cubry-lès-Faverney,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70192,Cugney,,,Gy,GY,Gy,GY,Valay,VALAY,Valay,VALAY,,
+70193,Cult,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Valay,VALAY,Valay,VALAY,,
+70194,Cuve,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70195,Dambenoît-lès-Colombe,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Cinq Villages (Les),CITERS-DAMBENOIT,Lure,LURE,Lure,LURE,Cinq Villages (Les),CITERS-DAMBENQIT
+70196,Dampierre-lès-Conflans,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70197,Dampierre-sur-Linotte,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Dampierre sur Linotte,DAMPIERRE/LINOTTE,Vesoul,VESOUL,Vesoul,VESOUL,Dampierre sur Linotte,DAMPIERRE/LINOTTE
+70198,Dampierre-sur-Salon,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Gray,GRAY,Gray,GRAY,,
+70199,Dampvalley-lès-Colombe,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Lure,LURE,Lure,LURE,,
+70200,Dampvalley-Saint-Pancras,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,
+70201,Delain,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,,
+70202,Demangevelle,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70203,La Demie,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,
+70204,Denèvre,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,,
+70205,Échavanne,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Héricourt,HERICOURT,Héricourt,HERICOURT,Chenebier,CHENEBIER
+70206,Échenans-sous-Mont-Vaudois,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,,
+70207,Échenoz-la-Méline,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70208,Échenoz-le-Sec,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Rioz,RIOZ,Rioz,RIOZ,,
+70210,Écromagny,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Melisey,MELISEY
+70211,Écuelle,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Vars Ecuelle,VARS,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Vars Ecuelle,VARS
+70213,Éhuns,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Vesoul,VESOUL,Vesoul,VESOUL,,
+70214,Équevilley,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Lanterne (La),FAVERNEY (La Lanteme)
+70215,Errevet,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Ronchamp,RONCHAMP,Héricourt,HERICOURT,Plancher Bas,PLANCHER BAS
+70216,Esboz-Brest,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,,
+70217,Esmoulières,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70218,Esmoulins,Gray,GRAY,Gray,GRAY,Gray,GRAY,Valay,VALAY,Valay,VALAY,Apremont,APREMONT
+70219,Esprels,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Esprels,ESPRELS,,ROUGEMONT (25),,ROUGEMONT (25),Esprels,ESPRELS
+70220,Essertenne-et-Cecey,Gray,GRAY,Gray,GRAY,Gray,GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,
+70221,Étobon,Héricourt,HERICOURT,Héricourt,HERICOURT,Etobon Belverne,ETOBON-BELVERNE,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Etobon Belverne,ETOBON-BELVERNE
+70222,Étrelles-et-la-Montbleuse,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Frasne le Château,FRASNE LE CHATEAU
+70224,Étuz,Rioz,RIOZ,Rioz,RIOZ,Rive de l'Ognon (La),ETUZ (Les Rives de I Ognon),Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Rive de l'Ognon (La),(Les Rives de I Ognon) ETUZ
+70225,Fahy-lès-Autrey,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Gray,GRAY,Gray,GRAY,,
+70226,Fallon,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Fallon,FALLON,,ROUGEMONT (25),,ROUGEMONT (25),Fallon,FALLON
+70227,Faucogney-et-la-Mer,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70228,Faverney,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Lanterne (La),FAVERNEY (La Lanterne),Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Lanterne (La),FAVERNEY (La Lanteme)
+70229,Faymont,Lure,LURE,Lure,LURE,Lure,LURE,Villersexel,VILLER SEXEL,Villersexel,VILLERSEXEL,Moffans,MOFFANS
+70230,Fédry,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Soing,SOING
+70231,Ferrières-lès-Ray,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Vellexon,VELLEXON
+70232,Ferrières-lès-Scey,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,,
+70233,Les Fessey,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70234,Filain,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Vesoul,VESOUL,Vesoul,VESOUL,Dampierre sur Linotte,DAMPIERRE/LINOTTE
+70235,Flagy,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70236,Fleurey-lès-Faverney,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Fleurey les Faverney,FLEUREY LES FAVERNEY,Vesoul,VESOUL,Vesoul,VESOUL,Fleurey les Faverney,FLEUREY LES FAVERNEY
+70237,Fleurey-lès-Lavoncourt,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70238,Fleurey-lès-Saint-Loup,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70239,Fondremand,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIQZ,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70240,Fontaine-lès-Luxeuil,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Fontaine les Luxeuil,FONTAINE LES LUXEUIL,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Fontaine les Luxeuil,FONTAINE LES LUXEUIL
+70242,Fontenois-la-Ville,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,
+70243,Fontenois-lès-Montbozon,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Rioz,RIOZ,Rioz,RIOZ,,
+70244,Fouchécourt,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70245,Fougerolles-Saint-Valbert,Fougerolles,FOUGEROLLES,Fougerolles,FOUGEROLLES,Fougerolles,FOUGEROLLES,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Fougerolles,FOUGE ROLLES
+70247,Fouvent-Saint-Andoche,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Fouvent,FOUVENT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Fouvent,FQUVENT
+70248,Frahier-et-Chatebier,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Héricourt,HERICOURT,Héricourt,HERICOURT,Chenebier,CHENEBIER
+70249,Francalmont,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70250,Franchevelle,Lure,LURE,Lure,LURE,Cinq Villages (Les),CITERS-DAMBENOIT,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Cinq Villages (Les),CITERS-DAMBENOIT
+70251,Francourt,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70252,Framont,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Framont,FRAMONT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Framont,FRAMONT
+70253,Frasne-le-Château,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Frasne le Château,FRASNE LE CHATEAU,Gy,GY,Gy,GY,Frasne le Château,FRASNE LE CHATEAU
+70254,Frédéric-Fontaine,Ronchamp,RONCHAMP,Ronchamp,R ONCHAMP,Ronchamp,RONCHAMP,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Clairegoutte,CLAIREGOUTTE
+70255,Fresne-Saint-Mamès,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fresne Saint Mames,FRESNE SAINT MAMES,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Fresne Saint Mames,FRESNE SAINT MAMES
+70256,Fresse,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Fresse,FRESSE,Melisey,MELISEY,Champagney,CHAMPAGNEY,Fresse,FRESSE
+70257,Fretigney-et-Velloreille,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Gy,GY,Gy,GY,,
+70258,Froideconche,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Froideconche,FROIDECONCHE,Fougerolles,FOUGEROLLES,Fougerolles,FOUGEROLLES,Froideconche,FROIDECONCHE
+70259,Froideterre,Lure,LURE,Lure,LURE,Lure,LURE,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,,
+70260,Frotey-lès-Lure,Lure,LURE,Lure,LURE,Lure,LURE,Ronchamp,RONCHAMP,Ronchamp,RONCHAMP,,
+70261,Frotey-lès-Vesoul,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70262,Genevreuille,Lure,LURE,Lure,LURE,Lure,LURE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70263,Genevrey,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Vesoul,VESOUL,Vesoul,VESOUL,Saulx,SAULX
+70265,Germigney,Gray,GRAY,Gray,GRAY,Gray,GRAY,Valay,VALAY,Valay,VALAY,Apremont,APREMONT
+70267,Gevigney-et-Mercey,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70268,Gézier-et-Fontenelay,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Rive de l'Ognon (La),ETUZ (Les Rives de I'Ognon)
+70269,Girefontaine,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,
+70271,Gouhenans,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,Aynans (Les),AYNANS (LES)
+70272,Gourgeon,Combeaufontaine,COMB EAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70273,Grammont,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,ROUGEMONT (25),,ROU GEMONT (25),Fallon,FALLON
+70274,Grandecourt,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Vauconcourt,VAUCONCOURT
+70275,Grandvelle-et-le-Perrenot,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Vesoul,VESOUL,Vesoul,VESQUL,,
+70276,Granges-la-Ville,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Héricourt,HERICOURT,Héricourt,HERICOURT,Saulnot,SAULNOT
+70277,Granges-le-Bourg,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Héricourt,HERICOURT,Héricourt,HERICOURT,Saulnot,SAULNOT
+70278,Grattery,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70279,Gray,Gray,GRAY,Gray,GRAY,Gray,GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,
+70280,Gray-la-Ville,Gray,GRAY,Gray,GRAY,Gray,GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,
+70282,Gy,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70283,Haut-du-Them-Château-Lambert,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,,LE THILLOT (88),,LE THILLOT (88),,
+70284,Hautevelle,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70285,Héricourt,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,,BETHONCOURT (25),,BETHONCOURT (25),,
+70286,Hugier,Valay,VALAY,Valay,VALAY,Valay,VALAY,Marnay,MARNAY,Marnay,MARNAY,,
+70287,Hurecourt,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Polaincourt,POLAINCOURT
+70288,Hyet,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70289,Igny,Gy,GY,Gy,GY,Gy,GY,Gray,GRAY,Gray,GRAY,,
+70290,Jasney,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70291,Jonvelle,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,BOURBONNE (52),,BOURBONNE (52),,
+70292,Jussey,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70293,Lambrey,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70294,Lantenot,Lure,LURE,Lure,LURE,Lure,LURE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70295,La Lanterne-et-les-Armonts,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Melisey,MELISEY
+70296,Larians-et-Munans,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Rioz,RIOZ,Rioz,RioZ,Loulans Verchamp,LOULANS
+70297,Larret,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Fouvent,FOUVENT
+70298,Lavigney,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,,
+70299,Lavoncourt,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70301,Lieffrans,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Vesoul,VESOUL,Vesoul,VESOUL,,
+70302,Lieucourt,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70303,Liévans,Vesoul,VESOUL,Vesoul,VESOUL,Grands Bois (Les),(Les Grands Bois) NOROY LE BOURG,Villersexel,VILLER SEXEL,Villersexel,VILLERSEXEL,Grands Bois (Les),NOROY LE BOURG (Les Grands Bois)
+70304,Linexert,Lure,LURE,Lure,LURE,Lure,LURE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70305,Lœuilley,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,,,FONTAINE FRANCAISE (21),,
+70306,Lomont,Lure,LURE,Lure,LURE,Lure,LURE,Héricourt,HERICOURT,Héricourt,HERICOURT,Moffans,MOFFANS
+70307,Longevelle,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,Aynans (Les),AYNANS (LES)
+70308,La Longine,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70309,Loulans-Verchamp,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Loulans Verchamp,LOULANS,Rioz,RIOZ,Rioz,RIOZ,Loulans Verchamp,LOULANS
+70310,Lure,Lure,LURE,Lure,LURE,Lure,LURE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70311,Luxeuil-les-Bains,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Fougerolles,FOUGEROLLES,Fougerolles,FOUGEROLLES,,
+70312,Luze,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,,
+70313,Lyoffans,Lure,LURE,Lure,LURE,Lyoffans,LYOFFANS,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,Lyoffans,LYOFFANS
+70314,Magnivray,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Lure,LURE,Lure,LURE,,
+70315,Magnoncourt,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70316,Le Magnoray,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Rioz,RIOZ,Rioz,RIOZ,Mailley,MAILLEY
+70317,Les Magny,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,ROUGEMONT (25),,ROUGEMONT (25),,
+70318,Magny-Danigon,Ronchamp,RONCHAMP,Ronchamp,RONCHAMP,Ronchamp,RONCHAMP,Lure,LURE,Lure,LURE,Clairegoutte,CLAIREGOUTTE
+70319,Magny-Jobert,Lure,LURE,Lure,LURE,Lyoffans,LYOFFANS,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,Lyoffans,LYOFFANS
+70320,Magny-lès-Jussey,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70321,Magny-Vernois,Lure,LURE,Lure,LURE,Lure,LURE,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,
+70322,Mailleroncourt-Charette,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saulx,SAULX
+70323,Mailleroncourt-Saint-Pancras,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Vauvillers,VAUVILLERS
+70324,Mailley-et-Chazelot,Vesoul,VESOUL,Vesoul,VESOUL,Mailley,MAILLEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Mailley,MAILLEY
+70325,Maizières,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Rioz,RIOZ,Rioz,RIOZ,,
+70326,La Malachère,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70327,Malans,Valay,VALAY,Valay,VALAY,Valay,VALAY,,THERVAY (39),,THERVAY (39),Pesmes,PESMES
+70328,Malbouhans,Ronchamp,RONCHAMP,Ronchamp,RONCHAMP,Ronchamp,RONCHAMP,Lure,LURE,Lure,LURE,Cote (La),COTE (LA)
+70329,Malvillers,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70330,Mandrevillars,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,,
+70331,Mantoche,Gray,GRAY,Gray,GRAY,Gray,GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Apremont,APREMONT
+70332,Marast,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,ROUGEMONT (25),,ROUGEMONT (25),Esprels,ESPRELS
+70334,Marnay,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Valay,VALAY,Valay,VALAY,,
+70335,Maussans,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,,ROUGEMONT (25),,ROUGEMONT (25),,
+70336,Mélecey,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,ROUGEMONT (25),,ROU GEMONT (25),Fallon,FALLON
+70337,Melin,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70338,Melincourt,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Polaincourt,POLAINCOURT
+70339,Mélisey,Melisey,MELIS EY,Lure,LURE,Melisey,MELISEY,Lure,LURE,Servance-Miellin,SERVANCE,Melisey,MELISEY
+70340,Membrey,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70341,Menoux,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Jussey,JUSSEY,Jussey,JUSSEY,,
+70342,Mercey-sur-Saône,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Gray,GRAY,Gray,GRAY,Seveux,SEVEUX
+70343,Mersuay,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Lanterne (La),FAVERNEY (La Lanterne),Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Lanterne (La),FAVERNEY (La Lanteme)
+70344,Meurcourt,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70347,Mignavillers,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,,
+70348,Moffans-et-Vacheresse,Lure,LURE,Lure,LURE,Moffans,MOFFANS,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Moffans,MOFFANS
+70349,Moimay,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,ROUGEMONT (25),,ROUGEMONT (25),,
+70350,Molay,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,,
+70351,Mollans,Lure,LURE,Lure,LURE,Lure,LURE,Vesoul,VESOUL,Vesoul,VESOUL,Grands Bois (Les),NOROY LE BOURG (Les Grands Bois)
+70352,La Montagne,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70353,Montagney,Valay,VALAY,Valay,VALAY,Valay,VALAY,Marnay,MARNAY,Marnay,MARNAY,,
+70355,Montarlot-lès-Rioz,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Chenalot (Le),BOULT (Le Chenalot)
+70356,Montboillon,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Gy,GY,Gy,GY,Rive de l'Ognon (La),ETUZ (Les Rives de I Ognon)
+70357,Montbozon,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Rioz,RIOZ,Rioz,RIOZ,,
+70358,Montcey,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Lure,LURE,Lure,LURE,,
+70359,Montcourt,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Jussey,JUSSEY,Jussey,JUSSEY,Corre,CORRE
+70360,Montdoré,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Vauvillers,VAUVILLERS
+70361,Montessaux,Melisey,MELIS EY,Lure,LURE,Melisey,MELISEY,Lure,LURE,Servance-Miellin,SERVANCE,Melisey,MELISEY
+70362,Montigny-lès-Cherlieu,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70363,Montigny-lès-Vesoul,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70364,Montjustin-et-Velotte,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Vesoul,VESOUL,Vesoul,VESOUL,Borey,BOREY
+70366,Villers-Chemin-et-Mont-lès-Étrelles,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Frasne le Château,FRASNE LE CHATEAU
+70367,Mont-le-Vernois,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Combes (Les),RAZE (Les Combes)
+70368,Montot,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Framont,FRAMONT
+70369,Mont-Saint-Léger,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70371,Montureux-et-Prantigny,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Montureux,MONTUREUX,Gray,GRAY,Gray,GRAY,,
+70372,Montureux-lès-Baulay,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70373,La Roche-Morey,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Vauconcourt,VAUCONCOURT
+70374,Motey-Besuche,Valay,VALAY,Valay,VALAY,Valay,VALAY,Marnay,MARNAY,Marnay,MARNAY,,
+70376,Nantilly,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Nantilly,NANTILLY,Gray,GRAY,Gray,GRAY,,
+70378,Navenne,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70380,Neurey-en-Vaux,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70381,Neurey-lès-la-Demie,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,
+70383,Neuvelle-lès-Cromary,Rioz,RIOZ,Rioz,RiOz,Rioz,RIOZ,,MONTCEY (25),,MONTCEY (25),,
+70384,Neuvelle-lès-la-Charité,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Vesoul,VESOUL,Vesoul,VESOUL,,
+70385,La Neuvelle-lès-Lure,Lure,LURE,Lure,LURE,Lure,LURE,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,,
+70386,La Neuvelle-lès-Scey,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,,
+70387,Noidans-le-Ferroux,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Combes (Les),RAZE (Les Combes),Vesoul,VESOUL,Vesoul,VESOUL,Combes (Les),RAZE (Les Combes)
+70388,Noidans-lès-Vesoul,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70389,Noiron,Gray,GRAY,Gray,GRAY,Gray,GRAY,Valay,VALAY,Valay,VALAY,,
+70390,Noroy-le-Bourg,Vesoul,VESOUL,Vesoul,VESOUL,Grands Bois (Les),NOROY LE BOURG (Les Grands Bois),Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Grands Bois (Les),NOROY LE BOURG (Les Grands Bois)
+70392,Oigney,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70393,Oiselay-et-Grachaux,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Oiselay,QISELAY,Gy,GY,Gy,GY,Oiselay,QISELAY
+70394,Onay,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,Velesmes,VELESMES
+70395,Oppenans,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,Borey,BOREY
+70396,Oricourt,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,Borey,BOREY
+70397,Ormenans,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Loulans Verchamp,LOULANS,Rioz,RIOZ,Rioz,RIOZ,Loulans Verchamp,LOULANS
+70398,Ormoiche,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70399,Ormoy,Jussey,JUSSEY,Jussey,JUSSEY,Ormoy,ORMOY,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Corre,CORRE
+70400,Ouge,,FAYL-BILLOT (52),,FAYL-BILLOT (52),Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,,
+70401,Ovanches,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Traves,TRAVES
+70402,Oyrières,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Vars Ecuelle,VARS,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Vars Ecuelle,VARS
+70403,Palante,Lure,LURE,Lure,LURE,Lyoffans,LYOFFANS,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,Lyoffans,LYOFFANS
+70404,Passavant-la-Rochère,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,MONTUREUX/SAONE (88),,MONTUREUX/SAONE (88),,
+70405,Pennesières,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,Vesoul,VESOUL,Vesoul,VESOUL,,
+70406,Percey-le-Grand,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,,,,FONTAINE FRANCAISE (21)|FONTAINE FRANCAISE (21),,
+70407,Perrouse,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,,MONTCEY (25),,MONTCEY (25),Voray sur l'Ognon,VORAY SUR L OGNON
+70408,Pesmes,Valay,VALAY,Valay,VALAY,Pesmes,PESMES,Gray,GRAY,Gray,GRAY,Pesmes,PESMES
+70409,Pierrecourt,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70410,Pin,Marnay,MARNAY,Marnay,MARNAY,Pin,PIN,Gy,GY,Gy,GY,Pin,PIN
+70411,La Pisseure,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70412,Plainemont,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70413,Plancher-Bas,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,Plancher Bas,PLANCHER BAS,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,Plancher Bas,PLANCHER BAS
+70414,Plancher-les-Mines,Plancher les Mines,PLANCHER LES MINES,Champagney,CHAMPAGNEY,Plancher les Mines,PLANCHER LES MINES,Champagney,CHAMPAGNEY,Ronchamp,RONCHAMP,Plancher les Mines,PLANCHER LES MINES
+70415,Polaincourt-et-Clairefontaine,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Polaincourt,POLAINCOURT,Passavant-la-Rochère,PASSAVANT LAROCHERE,Passavant-la-Rochère,PASSAVANTLA ROCHERE,Polaincourt,POLAINCOURT
+70416,Pomoy,Lure,LURE,Lure,LURE,Lure,LURE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70417,Pontcey,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,,
+70418,La Romaine,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Fresne Saint Mames,FRESNE SAINT MAMES
+70419,Pont-du-Bois,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70420,Pont-sur-l'Ognon,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,ROUGEMONT (25),,ROUGEMONT (25),Esprels,ESPRELS
+70421,Port-sur-Saône,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70422,Poyans,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Gray,GRAY,Gray,GRAY,,
+70423,Preigney,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70426,Provenchère,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,Fleurey les Faverney,FLEUREY LES FAVERNEY
+70427,Purgerot,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70428,Pusey,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70429,Pusy-et-Épenoux,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70430,La Quarte,,FAYL-BILLOT (52),,FAYL-BILLOT (52),Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70431,Quenoche,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,,,Montbozon,MONTBOZON,,
+70432,Quers,Lure,LURE,Lure,LURE,Cinq Villages (Les),CITERS-DAMBENOIT,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Cinq Villages (Les),CITERS-DAMBENOIT
+70433,Quincey,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70435,Raddon-et-Chapendu,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Raddon Breuchotte,RADDON-BREUCHOTE,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Raddon Breuchotte,RADDON-BREUCHOTE
+70436,Raincourt,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,
+70437,Ranzevelle,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Jussey,JUSSEY,Jussey,JUSSEY,Corre,CORRE
+70438,Ray-sur-Saône,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Vellexon,VELLEXON
+70439,Raze,Vesoul,VESOUL,Vesoul,VESOUL,Combes (Les),RAZE (Les Combes),Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Combes (Les),RAZE (Les Combes)
+70440,Recologne,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70441,Recologne-lès-Rioz,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Rioz,RIOZ,Rioz,RIOZ,,
+70442,Renaucourt,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70443,La Grande-Résie,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70444,La Résie-Saint-Martin,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70445,Rignovelle,Lure,LURE,Lure,LURE,Lure,LURE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Cinq Villages (Les),CITERS-DAMBENOIT
+70446,Rigny,Gray,GRAY,Gray,GRAY,Gray,GRAY,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70447,Rioz,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,Montbozon,MONTBOZON,Montbozon,MONTBOZON,,
+70448,Roche-et-Raucourt,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Fouvent,FOUVENT
+70449,Roche-sur-Linotte-et-Sorans-les-Cordiers,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Loulans Verchamp,LOULANS,Rioz,RIOZ,Rioz,RIOZ,Loulans Verchamp,LOULANS
+70450,La Rochelle,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,,
+70451,Ronchamp,Ronchamp,RONCHAMP,Ronchamp,RONCHAMP,Ronchamp,RONCHAMP,Champagney,CHAMPAGNEY,Champagney,CHAMPAGNEY,,
+70452,Rosey,Vesoul,VESOUL,Vesoul,VESOUL,Combes (Les),RAZE (Les Combes),Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Combes (Les),RAZE (Les Combes)
+70453,La Rosière,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70454,Rosières-sur-Mance,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,CEMBOING
+70455,Roye,Lure,LURE,Lure,LURE,Lure,LURE,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,,
+70456,Ruhans,Rioz,RIOZ,Rioz,RioZ,Rioz,RIZ,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Loulans Verchamp,LOULANS
+70457,Rupt-sur-Saône,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70459,Saint-Barthélemy,Melisey,MELIS EY,Ronchamp,RONCHAMP,Melisey,MELISEY,Ronchamp,RONCHAMP,Lure,LURE,Melisey,MELISEY
+70460,Saint-Bresson,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Raddon Breuchotte,RADDON-BREUCHOTE
+70461,Saint-Broing,Gray,GRAY,Gray,GRAY,Gray,GRAY,Gy,GY,Gy,GY,Velesmes,VELESMES
+70462,Saint-Ferjeux,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,,
+70463,Saint-Gand,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Gy,GY,Gy,GY,Fresne Saint Mames,FRESNE SAINT MAMES
+70464,Saint-Germain,Lure,LURE,Lure,LURE,Lure,LURE,Ronchamp,RONCHAMP,Ronchamp,RON CHAMP,,
+70466,Saint-Loup-Nantouard,Gray,GRAY,Gray,GRAY,Gray,GRAY,Gy,GY,Gy,GY,Velesmes,VELESMES
+70467,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70468,Saint-Marcel,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,CEMBOING
+70469,Sainte-Marie-en-Chanois,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Raddon Breuchotte,RADDON-BREUCHOTE
+70470,Sainte-Marie-en-Chaux,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70471,Sainte-Reine,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70472,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Jussey,JUSSEY,Jussey,JUSSEY,,
+70473,Saint-Sauveur,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Lure,LURE,Lure,LURE,,
+70474,Saint-Sulpice,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,,
+70476,Saponcourt,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Jussey,JUSSEY,Jussey,JUSSEY,Polaincourt,POLAINCOURT
+70477,Saulnot,Héricourt,HERICOURT,Héricourt,HERICOURT,Saulnot,SAULNOT,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Saulnot,SAULNOT
+70478,Saulx,Vesoul,VESOUL,Vesoul,VESOUL,Saulx,SAULX,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saulx,SAULX
+70479,Sauvigney-lès-Gray,Gy,GY,Gy,GY,,,Gray,GRAY,Gray,GRAY,Velesmes,VELESMES
+70480,Sauvigney-lès-Pesmes,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,Pesmes,PESMES
+70481,Savoyeux,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Seveux,SEVEUX
+70482,Scey-sur-Saône-et-Saint-Albin,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70483,Scye,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70484,Secenans,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Héricourt,HERICOURT,Héricourt,HERICOURT,Saulnot,SAULNOT
+70485,Selles,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70486,Semmadon,Combeaufontaine,COMB EAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Jussey,JUSSEY,Jussey,JUSSEY,,
+70487,Senargent-Mignafans,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,,
+70488,Senoncourt,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,Jussey,JUSSEY,Jussey,JUSSEY,,
+70489,Servance-Miellin,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Melisey,MELISEY,Lure,LURE,,
+70490,Servigney,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Vesoul,VESOUL,Vesoul,VESOUL,Saulx,SAULX
+70491,Seveux-Motey,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Gray,GRAY,Gray,GRAY,Seveux,SEVEUX
+70492,Soing-Cubry-Charentenay,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Soing,SOING,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Soing,SOING
+70493,Sorans-lès-Breurey,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70494,Sornay,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Valay,VALAY,Valay,VALAY,,
+70496,Tartécourt,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70498,Ternuay-Melay-et-Saint-Hilaire,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Servance-Miellin,SERVANCE,Melisey,MELISEY,Lure,LURE,,
+70499,Theuley,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70500,Thieffrans,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,,ROUGEMONT (25),,ROU GEMONT (25),,
+70501,Thiénans,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,,ROUGEMONT (25),,ROU GEMONT (25),,
+70502,Tincey-et-Pontrebeau,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70503,Traitiéfontaine,Rioz,RIOZ,Rioz,RiOZ,Rioz,RIOZ,Montbozon,MONTBOZON,Montbozon,MONTBOZON,,
+70504,Traves,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Traves,TRAVES,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Traves,TRAVES
+70505,Le Tremblois,Gray,GRAY,Gray,GRAY,Gray,GRAY,Valay,VALAY,Valay,VALAY,Apremont,APREMONT
+70506,Trémoins,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,,BETHONCOURT (25),,BETHONCOURT (25),,
+70507,Trésilley,Rioz,RIOZ,Rioz,RiOZ,Rioz,RIOZ,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70509,Tromarey,Valay,VALAY,Valay,VALAY,Valay,VALAY,Marnay,MARNAY,Marnay,MARNAY,,
+70510,Vadans,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70511,Vaite,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,,
+70512,La Vaivre,Fougerolles,FOUGEROLLES,Fougerolles,FOUGEROLLES,Fougerolles,FOUGEROLLES,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Aillevillers,AILLEVILLERS
+70513,Vaivre-et-Montoille,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70514,Valay,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70515,Le Val-de-Gouhenans,Lure,LURE,Lure,LURE,Lure,LURE,Villersexel,VILLER SEXEL,Villersexel,VILLERSEXEL,Aynans (Les),AYNANS (LES)
+70516,Vallerois-le-Bois,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Dampierre sur Linotte,DAMPIERRE/LINOTTE
+70517,Vallerois-Lorioz,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Rioz,Rioz,Rioz,Rioz,,
+70518,Le Val-Saint-Éloi,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70519,Vandelans,Rioz,RIOZ,Rioz,RIOZ,Beaumotte Cirey,BEAUMOTTE,,MONTCEY (25),,MONTCEY (25),Beaumotte Cirey,BEAUMOTTE
+70520,Vanne,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Soing,SOING
+70521,Vantoux-et-Longevelle,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70522,Varogne,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70523,Vars,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Vars Ecuelle,VARS,Champlitte,CHAMPLITTE,Champlitte,CHAMPLITTE,Vars Ecuelle,VARS
+70524,Vauchoux,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70525,Vauconcourt-Nervezain,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Vauconcourt,VAUCONCOURT,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Vauconcourt,VAUCONCOURT
+70526,Vauvillers,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Vauvillers,VAUVILLERS,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Vauvillers,VAUVILLERS
+70527,Vaux-le-Moncelot,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Gy,GY,Gy,GY,Frasne le Château,FRASNE LE CHATEAU
+70528,Velesmes-Échevanne,Gray,GRAY,Gray,GRAY,Velesmes,VELESMES,Gy,GY,Gy,GY,Velesmes,VELESMES
+70529,Velet,Gray,GRAY,Gray,GRAY,Gray,GRAY,Autrey-lès-Gray,AUTREY LES GRAY,Autrey-lès-Gray,AUTREY LES GRAY,,
+70531,Velleclaire,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70532,Vellefaux,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Rioz,RioZ,Rioz,RIOZ,,
+70533,Vellefrey-et-Vellefrange,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70534,Vellefrie,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Saulx,SAULX
+70535,Velleguindry-et-Levrecey,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Mailley,MAILLEY
+70536,Velle-le-Châtel,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Combes (Les),RAZE (Les Combes)
+70537,Velleminfroy,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Lure,LURE,Lure,LURE,Saulx,SAULX
+70538,Vellemoz,Gy,GY,Gy,GY,Gy,GY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70539,Vellexon-Queutrey-et-Vaudey,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Vellexon,VELLEXON,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Vellexon,VELLEXON
+70540,Velloreille-lès-Choye,Gy,GY,Gy,GY,Gy,GY,Gray,GRAY,Gray,GRAY,,
+70541,Velorcey,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70542,Venère,Valay,VALAY,Valay,VALAY,Valay,VALAY,Gray,GRAY,Gray,GRAY,,
+70544,La Vergenne,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,Moffans,MOFFANS
+70545,Venisey,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Saint-Rémy-en-Comté,SAINT REMY,Saint-Rémy-en-Comté,SAINT REMY,,
+70546,Vereux,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Gray,GRAY,Gray,GRAY,,
+70547,Verlans,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,,BETHONCOURT (25),,BETHONCOURT (25),,
+70548,Vernois-sur-Mance,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,CEMBOING
+70549,La Vernotte,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Gy,GY,Gy,GY,,
+70550,Vesoul,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70552,Villafans,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,,
+70553,Villargent,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,,
+70554,Villars-le-Pautel,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Passavant-la-Rochère,PASSAVANT LA ROCHERE,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,
+70555,La Villedieu-en-Fontenette,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Conflans sur Lanterne,CONFLANS
+70558,La Villeneuve-Bellenoye-et-la-Maize,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saulx,SAULX
+70559,Villeparois,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,,
+70560,Villers-Bouton,Rioz,RIOZ,Rioz,RIOZ,Rioz,RIOZ,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,,
+70561,Villersexel,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,ROUGEMONT (25),,ROUGEMONT (25),,
+70562,Villers-la-Ville,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Lure,LURE,Lure,LURE,,
+70563,Villers-le-Sec,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,,
+70564,Villers-lès-Luxeuil,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,Saint-Loup-sur-Semouse,ST LOUP SUR SEMOUSE,,
+70565,Villers-Pater,Montbozon,MONT BOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Rioz,RiOZ,Rioz,RiOZ,Loulans Verchamp,LOULANS
+70566,Villers-sur-Port,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Port-sur-Saône,PORT SUR SAONE,Vesoul,VESOUL,Vesoul,VESOUL,,
+70567,Villers-sur-Saulnot,Héricourt,HERICOURT,Héricourt,HERICOURT,Villers sur Saulnot,VILLERS SUR SAULNOT,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Villers sur Saulnot,VILLERS SUR SAULNOT
+70568,Villers-Vaudey,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70569,Vilory,Vesoul,VESOUL,Vesoul,VESOUL,Vesoul,VESOUL,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Saulx,SAULX
+70571,Visoncourt,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,Vesoul,VESOUL,Vesoul,VESOUL,,
+70572,Vitrey-sur-Mance,Jussey,JUSSEY,Jussey,JUSSEY,Jussey,JUSSEY,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,,
+70573,La Voivre,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Faucogney-et-la-Mer,FAUCOGNEY,Luxeuil-les-Bains,LUXEUIL LES BAINS,Luxeuil-les-Bains,LUXEUIL LES BAINS,,
+70574,Volon,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Lavoncourt,LAVONCOURT,Dampierre-sur-Salon,DAMPIERRE SUR SALON,Dampierre-sur-Salon,DAMPIERRE SUR SALON,,
+70575,Voray-sur-l'Ognon,Rioz,RIOZ,Rioz,RIOZ,Voray sur l'Ognon,VORAY SUR L OGNON,,BESANCON (25),,BESANCON (25),Voray sur l'Ognon,VORAY SUR L OGNON
+70576,Vougécourt,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,ROCHERE PASSAVANT LA,Passavant-la-Rochère,PASSAVANT LA ROCHERE,,MONTUREUX/SAONE (88),,MONTUREUX/SAONE (88),,
+70577,Vouhenans,Lure,LURE,Lure,LURE,Lure,LURE,Villersexel,VILLER SEXEL,Villersexel,VILLERSEXEL,Aynans (Les),AYNANS (LES)
+70578,Vregille,Marnay,MARNAY,Marnay,MARNAY,Marnay,MARNAY,Gy,GY,Gy,GY,Pin,PIN
+70579,Vyans-le-Val,Héricourt,HERICOURT,Héricourt,HERICOURT,Héricourt,HERICOURT,,BETHONCOURT (25),,BETHONCOURT (25),,
+70580,Vy-le-Ferroux,Fretigney,FRETIGNEY,Fretigney,FRETIGNEY,Combes (Les),RAZE (Les Combes),Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,Combes (Les),RAZE (Les Combes)
+70581,Vy-lès-Lure,Lure,LURE,Lure,LURE,Lure,LURE,Villersexel,VILLERSEXEL,Villersexel,VILLERSEXEL,Aynans (Les),AYNANS (LES)
+70582,Vy-lès-Rupt,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Combeaufontaine,COMBEAUFONTAINE,Scey-sur-Saône,SCEY SUR SAONE,Scey-sur-Saône,SCEY SUR SAONE,,
+70583,Vy-lès-Filain,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Montbozon,MONTBOZON,Vesoul,VESOUL,Vesoul,VESOUL,Dampierre sur Linotte,DAMPIERRE/LINOTTE

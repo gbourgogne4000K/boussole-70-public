@@ -1,0 +1,113 @@
+/* Thème commun à toutes les zones de Boussole. Couleurs en rôles, clair et sombre. */
+:root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --surface-2: #f0efec;
+  --encre: #0b0b0b;
+  --encre-2: #52514e;
+  --encre-muette: #6b6a65;
+  --trait: #e1e0d9;
+  --bordure: rgba(11, 11, 11, 0.12);
+  --accent: #256abf;
+  --accent-encre: #ffffff;
+  --alerte-fond: #fff4dc;
+  --alerte-encre: #6b4700;
+  --simule-fond: #fde7e7;
+  --simule-encre: #8a1f1f;
+  /* Échelle divergente de la carte : rouge sous l'objectif, gris autour, bleu au-dessus. */
+  --div-1: #9e2a2a;
+  --div-2: #e34948;
+  --div-3: #f2a3a2;
+  --div-0: #a9a8a0; /* gris moyen : doit rester visible sur le fond de carte clair */
+  --div-4: #b7d3f6;
+  --div-5: #6da7ec;
+  --div-6: #256abf;
+  --serie-1: #2a78d6;
+  --serie-2: #eb6834;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --page: #0d0d0d;
+    --surface: #1a1a19;
+    --surface-2: #262624;
+    --encre: #f0efec;
+    --encre-2: #c3c2b7;
+    --encre-muette: #9a9890;
+    --trait: #2c2c2a;
+    --bordure: rgba(255, 255, 255, 0.12);
+    --accent: #3987e5;
+    --alerte-fond: #3a2e10;
+    --alerte-encre: #f6d58a;
+    --simule-fond: #3a1616;
+    --simule-encre: #f3b4b4;
+    --div-0: #8a8983;
+    --serie-1: #3987e5;
+    --serie-2: #d95926;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d;
+  --surface: #1a1a19;
+  --surface-2: #262624;
+  --encre: #f0efec;
+  --encre-2: #c3c2b7;
+  --encre-muette: #9a9890;
+  --trait: #2c2c2a;
+  --bordure: rgba(255, 255, 255, 0.12);
+  --accent: #3987e5;
+  --alerte-fond: #3a2e10;
+  --alerte-encre: #f6d58a;
+  --simule-fond: #3a1616;
+  --simule-encre: #f3b4b4;
+  --div-0: #8a8983;
+  --serie-1: #3987e5;
+  --serie-2: #d95926;
+}
+
+* { box-sizing: border-box; }
+/* L'attribut hidden doit toujours masquer, même un élément mis en display: flex par une autre règle. */
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--page); color: var(--encre); font-size: 15px; line-height: 1.45; }
+button, select, input { font: inherit; color: inherit; }
+.bouton {
+  background: var(--accent); color: var(--accent-encre); border: 0; border-radius: 6px;
+  padding: 8px 14px; cursor: pointer;
+}
+.lien { background: none; border: 0; color: var(--accent); cursor: pointer; text-decoration: underline; padding: 4px; }
+.modale { border: 1px solid var(--bordure); border-radius: 10px; background: var(--surface); color: var(--encre);
+  max-width: min(760px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; }
+.modale::backdrop { background: rgba(0, 0, 0, 0.45); }
+.modale-corps { padding: 20px 24px; overflow: auto; }
+.modale { position: fixed; overflow: auto; }
+.fermer-modale { position: sticky; float: right; top: 8px; margin: 8px 8px 0 0; z-index: 2; width: 36px; height: 36px; border-radius: 50%;
+  border: 1px solid var(--bordure); background: var(--surface); color: var(--encre); font-size: 22px; line-height: 1; cursor: pointer; }
+.modale-grande { width: min(900px, calc(100vw - 16px)); height: calc(100vh - 32px); max-height: none; padding: 0; overflow: hidden; }
+.modale-grande .fermer-modale { position: absolute; top: 8px; right: 8px; float: none; margin: 0; }
+.modale-grande iframe { width: 100%; height: 100%; border: 0; display: block; }
+.modale h2 { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--trait); vertical-align: top; }
+th { color: var(--encre-2); font-weight: 600; }
+.chiffres { font-variant-numeric: tabular-nums; }
+
+/* Barre des outils, en haut de chaque page sauf la carte (qui l'a en tête de son menu). */
+.barre-outils { display: flex; align-items: center; gap: 4px; padding: 8px 16px; background: var(--surface);
+  border-bottom: 1px solid var(--bordure); overflow-x: auto; white-space: nowrap; font-size: 15px; }
+.barre-outils a { color: var(--encre); text-decoration: none; padding: 8px 14px; border-radius: 8px; font-weight: 600; }
+.barre-outils a:hover { background: var(--surface-2); }
+.barre-outils a[aria-current="page"] { background: var(--accent); color: var(--accent-encre); }
+.barre-outils .marque { font-weight: 800; margin-right: 8px; padding-left: 0; }
+.barre-outils .marque:hover { background: none; text-decoration: underline; }
+.barre-outils .secondaire { margin-left: auto; font-weight: 500; color: var(--encre-2); }
+.barre-outils .secondaire + .secondaire { margin-left: 0; }
+.barre-outils .secondaire[aria-current="page"] { color: var(--accent-encre); }
+@media (max-width: 760px) {
+  .barre-outils { padding: 6px 8px; font-size: 14px; }
+  .barre-outils a { padding: 7px 10px; }
+  .barre-outils .secondaire { margin-left: 0; }
+}

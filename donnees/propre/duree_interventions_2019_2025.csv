@@ -1,0 +1,67 @@
+type_mission,annee,duree_moyenne,unite,page_source
+SSUAP,2019,94,minutes,69
+SSUAP,2021,98,minutes,69
+SSUAP,2022,98,minutes,69
+SSUAP,2023,104,minutes,69
+SSUAP,2024,109,minutes,69
+SSUAP,2025,102,minutes,69
+ITSP,2019,92,minutes,69
+ITSP,2021,104,minutes,69
+ITSP,2022,101,minutes,69
+ITSP,2023,106,minutes,69
+ITSP,2024,107,minutes,69
+ITSP,2025,101,minutes,69
+Aides à la personne,2019,51,minutes,69
+Aides à la personne,2021,58,minutes,69
+Aides à la personne,2022,60,minutes,69
+Aides à la personne,2023,58,minutes,69
+Aides à la personne,2024,60,minutes,69
+Aides à la personne,2025,57,minutes,69
+Accident sur la voie publique,2019,98,minutes,69
+Accident sur la voie publique,2021,110,minutes,69
+Accident sur la voie publique,2022,111,minutes,69
+Accident sur la voie publique,2023,107,minutes,69
+Accident sur la voie publique,2024,113,minutes,69
+Accident sur la voie publique,2025,109,minutes,69
+Bâtiment,2019,166,minutes,69
+Bâtiment,2021,278,minutes,69
+Bâtiment,2022,252,minutes,69
+Bâtiment,2023,256,minutes,69
+Bâtiment,2024,193,minutes,69
+Bâtiment,2025,193,minutes,69
+Cheminée,2019,97,minutes,69
+Cheminée,2021,109,minutes,69
+Cheminée,2022,111,minutes,69
+Cheminée,2023,114,minutes,69
+Cheminée,2024,105,minutes,69
+Cheminée,2025,113,minutes,69
+Véhicules/Poubelles,2019,69,minutes,69
+Véhicules/Poubelles,2021,74,minutes,69
+Véhicules/Poubelles,2022,77,minutes,69
+Véhicules/Poubelles,2023,70,minutes,69
+Véhicules/Poubelles,2024,75,minutes,69
+Véhicules/Poubelles,2025,81,minutes,69
+Végétaux,2019,80,minutes,69
+Végétaux,2021,77,minutes,69
+Végétaux,2022,123,minutes,69
+Végétaux,2023,100,minutes,69
+Végétaux,2024,81,minutes,69
+Végétaux,2025,98,minutes,69
+Autres,2019,86,minutes,69
+Autres,2021,60,minutes,69
+Autres,2022,83,minutes,69
+Autres,2023,80,minutes,69
+Autres,2024,64,minutes,69
+Autres,2025,75,minutes,69
+Opérations diverses,2019,61,minutes,69
+Opérations diverses,2021,75,minutes,69
+Opérations diverses,2022,68,minutes,69
+Opérations diverses,2023,72,minutes,69
+Opérations diverses,2024,86,minutes,69
+Opérations diverses,2025,69,minutes,69
+Toutes interventions,2019,85,minutes,69
+Toutes interventions,2021,101,minutes,69
+Toutes interventions,2022,100,minutes,69
+Toutes interventions,2023,103,minutes,69
+Toutes interventions,2024,105,minutes,69
+Toutes interventions,2025,99,minutes,69

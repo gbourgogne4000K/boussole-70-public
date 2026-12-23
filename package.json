@@ -1,0 +1,29 @@
+{
+  "name": "boussole-70",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Outils d'aide à la décision pour le SDIS 70 : carte de couverture, indicateurs, guichet CPI",
+  "license": "EUPL-1.2",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config web/vite.config.ts",
+    "build": "vite build --config web/vite.config.ts",
+    "typecheck": "tsc --noEmit -p web",
+    "test": "vitest run",
+    "e2e": "node tests/e2e/carte.mjs && node tests/e2e/formats.mjs && node tests/e2e/cpi.mjs && node tests/e2e/indicateurs.mjs",
+    "verifier": "npm run typecheck && npm test && npm run test:py && .venv/bin/python calcul/verite.py",
+    "donnees:cpi": ".venv/bin/python calcul/cpi_demo.py",
+    "indicateurs": ".venv/bin/python calcul/jeu_simule_obsis.py && .venv/bin/python -m ingestion calcul/sortie/obsis_simule && .venv/bin/python calcul/indicateurs.py",
+    "test:py": ".venv/bin/python -m pytest -q ingestion/tests calcul/tests",
+    "demarche": ".venv/bin/python scripts/demarche_page.py"
+  },
+  "dependencies": {
+    "maplibre-gl": "^6.14.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.64.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.4",
+    "vitest": "^5.0.4"
+  }
+}

@@ -1,0 +1,533 @@
+code_insee,commune,population,premier_appel_officiel,deduit_proximite,deduit_delai_reel_14h,verdict
+70001,Abelcourt,333,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70002,Aboncourt-Gesincourt,216,Jussey,Jussey,Jussey,accord des deux méthodes
+70003,Achey,71,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70004,Adelans-et-le-Val-de-Bithaine,311,Lure,Lure,Lure,accord des deux méthodes
+70005,Aillevans,131,Villersexel,Villersexel,Lure,accord proximité seulement
+70006,Aillevillers-et-Lyaumont,1426,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70007,Ailloncourt,305,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70008,Ainvelle,149,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70009,Aisey-et-Richecourt,100,Jussey,Jussey,Jussey,accord des deux méthodes
+70010,Alaincourt,97,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70011,Amage,304,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Luxeuil-les-Bains,accord proximité seulement
+70012,Amance,669,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70013,Ambiévillers,80,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70014,Amblans-et-Velotte,386,Lure,Lure,Lure,accord des deux méthodes
+70015,Amoncourt,270,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70016,Amont-et-Effreney,168,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Faucogney-et-la-Mer,accord des deux méthodes
+70017,Anchenoncourt-et-Chazel,224,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70018,Ancier,523,Gray,Gray,Gray,accord des deux méthodes
+70019,Andelarre,153,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70020,Andelarrot,246,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70021,Andornay,175,Lure,Ronchamp,Lure,accord délai réel seulement
+70022,Angirey,152,Gy,Gy,Gray,accord proximité seulement
+70023,Anjeux,148,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70024,Apremont,437,Gray,Gray,Gray,accord des deux méthodes
+70025,Arbecey,228,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70026,Arc-lès-Gray,2393,Gray,Gray,Gray,accord des deux méthodes
+70027,Argillières,72,Champlitte,Champlitte,Champlitte,accord des deux méthodes
+70028,Aroz,144,Vesoul,Scey-sur-Saône,Vesoul,accord délai réel seulement
+70029,Arpenans,245,Villersexel,Villersexel,Lure,accord proximité seulement
+70030,Arsans,42,Valay,Valay,Gray,accord proximité seulement
+70031,Athesans-Étroitefontaine,631,Villersexel,Villersexel,Lure,accord proximité seulement
+70032,Attricourt,47,Autrey-lès-Gray,Autrey-lès-Gray,Autrey-lès-Gray,accord des deux méthodes
+70035,Augicourt,175,Combeaufontaine,Jussey,Jussey,désaccord
+70036,Aulx-lès-Cromary,160,Rioz,Rioz,Rioz,accord des deux méthodes
+70037,Autet,269,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70038,Authoison,314,Montbozon,Rioz,Vesoul,désaccord
+70039,Autoreille,394,Gy,Gy,Gy,accord des deux méthodes
+70040,Autrey-lès-Cerre,240,Villersexel,Villersexel,Vesoul,accord proximité seulement
+70041,Autrey-lès-Gray,398,Autrey-lès-Gray,Autrey-lès-Gray,Autrey-lès-Gray,accord des deux méthodes
+70042,Autrey-le-Vay,93,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70043,Auvet-et-la-Chapelotte,237,Autrey-lès-Gray,Autrey-lès-Gray,Autrey-lès-Gray,accord des deux méthodes
+70044,Auxon,398,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70045,Avrigney-Virey,428,Marnay,Marnay,Marnay,accord des deux méthodes
+70046,Les Aynans,356,Villersexel,Lure,Lure,désaccord
+70047,Baignes,99,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70048,Bard-lès-Pesmes,136,Valay,Valay,Valay,accord des deux méthodes
+70049,Barges,68,Jussey,Jussey,Jussey,accord des deux méthodes
+70050,La Barre,95,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70051,La Basse-Vaivre,49,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70052,Bassigney,123,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70053,Les Bâties,75,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70054,Battrans,196,Gray,Gray,Gray,accord des deux méthodes
+70055,Baudoncourt,482,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70056,Baulay,322,Jussey,Jussey,Jussey,accord des deux méthodes
+70057,Bay,161,Marnay,Marnay,Marnay,accord des deux méthodes
+70058,Beaujeu-Saint-Vallier-Pierrejux-et-Quitteur,921,Dampierre-sur-Salon,Dampierre-sur-Salon,Gray,accord proximité seulement
+70059,Beaumotte-Aubertans,475,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70060,Beaumotte-lès-Pin,281,Marnay,Marnay,Marnay,accord des deux méthodes
+70061,Belfahy,83,Servance-Miellin,Servance-Miellin,Servance-Miellin,accord des deux méthodes
+70062,Belmont,140,Faucogney-et-la-Mer,Luxeuil-les-Bains,Luxeuil-les-Bains,désaccord
+70063,Belonchamp,207,Servance-Miellin,Servance-Miellin,Lure,accord proximité seulement
+70064,Belverne,134,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70065,Besnans,75,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70066,Betaucourt,181,Jussey,Jussey,Jussey,accord des deux méthodes
+70067,Betoncourt-lès-Brotte,113,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70069,Betoncourt-Saint-Pancras,40,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70070,Betoncourt-sur-Mance,25,Jussey,Jussey,Jussey,accord des deux méthodes
+70071,Beulotte-Saint-Laurent,62,Faucogney-et-la-Mer,Servance-Miellin,Servance-Miellin,désaccord
+70072,Beveuge,87,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70074,Blondefontaine,238,Jussey,Jussey,Jussey,accord des deux méthodes
+70075,Bonboillon,195,Valay,Valay,Gray,accord proximité seulement
+70076,Bonnevent-Velloreille,425,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70077,Borey,223,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70078,Bougey,103,Jussey,Jussey,Jussey,accord des deux méthodes
+70079,Bougnon,495,Port-sur-Saône,Port-sur-Saône,Vesoul,accord proximité seulement
+70080,Bouhans-et-Feurg,242,Autrey-lès-Gray,Autrey-lès-Gray,Autrey-lès-Gray,accord des deux méthodes
+70081,Bouhans-lès-Lure,267,Lure,Lure,Lure,accord des deux méthodes
+70082,Bouhans-lès-Montbozon,124,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70083,Bouligney,401,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70084,Boulot,645,Rioz,Rioz,Rioz,accord des deux méthodes
+70085,Boult,703,Rioz,Rioz,Rioz,accord des deux méthodes
+70086,Bourbévelle,75,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70087,Bourguignon-lès-Conflans,129,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70088,Bourguignon-lès-la-Charité,99,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70089,Bourguignon-lès-Morey,43,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70090,Boursières,58,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70091,Bousseraucourt,46,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70092,Bresilley,189,Valay,Valay,Valay,accord des deux méthodes
+70093,Breuches,657,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70094,Breuchotte,299,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70095,Breurey-lès-Faverney,588,Port-sur-Saône,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,désaccord
+70096,Brevilliers,626,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70097,Briaucourt,256,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Luxeuil-les-Bains,accord proximité seulement
+70098,Brotte-lès-Luxeuil,194,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70099,Brotte-lès-Ray,61,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70100,Broye-les-Loups-et-Verfontaine,112,Autrey-lès-Gray,Autrey-lès-Gray,Autrey-lès-Gray,accord des deux méthodes
+70101,Broye-Aubigney-Montseugny,512,Valay,Valay,Gray,accord proximité seulement
+70102,Brussey,296,Marnay,Marnay,Marnay,accord des deux méthodes
+70103,La Bruyère,163,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70104,Bucey-lès-Gy,575,Gy,Gy,Gy,accord des deux méthodes
+70105,Bucey-lès-Traves,144,Scey-sur-Saône,Scey-sur-Saône,Scey-sur-Saône,accord des deux méthodes
+70106,Buffignécourt,135,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70107,Bussières,427,Rioz,Rioz,Rioz,accord des deux méthodes
+70109,Buthiers,336,Rioz,Rioz,Rioz,accord des deux méthodes
+70111,Calmoutier,263,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70112,Cemboing,166,Jussey,Jussey,Jussey,accord des deux méthodes
+70113,Cenans,133,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70114,Cendrecourt,200,Jussey,Jussey,Jussey,accord des deux méthodes
+70115,Cerre-lès-Noroy,238,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70116,Chagey,596,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70117,Châlonvillars,1264,BELFORT-NORD (90),Héricourt,Héricourt,1er appel hors CIS (CPI ou autre département)
+70118,Chambornay-lès-Bellevaux,180,Rioz,Rioz,Rioz,accord des deux méthodes
+70119,Chambornay-lès-Pin,393,Marnay,Marnay,Marnay,accord des deux méthodes
+70120,Champagney,3647,Champagney,Champagney,Champagney,accord des deux méthodes
+70121,Champey,790,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70122,Champlitte,1585,Champlitte,Champlitte,Champlitte,accord des deux méthodes
+70124,Champtonnay,79,Valay,Valay,Gray,accord proximité seulement
+70125,Champvans,171,Gray,Gray,Gray,accord des deux méthodes
+70126,Chancey,206,Valay,Valay,Valay,accord des deux méthodes
+70127,Chantes,108,Scey-sur-Saône,Scey-sur-Saône,Scey-sur-Saône,accord des deux méthodes
+70128,La Chapelle-lès-Luxeuil,380,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70129,La Chapelle-Saint-Quillain,142,Gy,Gy,Gy,accord des deux méthodes
+70130,Charcenne,295,Gy,Gy,Gy,accord des deux méthodes
+70132,Chargey-lès-Gray,667,Gray,Gray,Gray,accord des deux méthodes
+70133,Chargey-lès-Port,238,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70134,Chariez,227,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70135,Charmes-Saint-Valbert,32,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70136,Charmoille,473,Vesoul,Port-sur-Saône,Vesoul,accord délai réel seulement
+70137,Chassey-lès-Montbozon,230,Montbozon,Villersexel,Villersexel,désaccord
+70138,Chassey-lès-Scey,121,Scey-sur-Saône,Scey-sur-Saône,Scey-sur-Saône,accord des deux méthodes
+70140,Châteney,60,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70141,Châtenois,116,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70142,Chaumercenne,194,Valay,Valay,Valay,accord des deux méthodes
+70143,Chauvirey-le-Châtel,109,Jussey,Combeaufontaine,Combeaufontaine,désaccord
+70144,Chauvirey-le-Vieil,24,Jussey,Combeaufontaine,Combeaufontaine,désaccord
+70145,Chaux-la-Lotière,536,Rioz,Rioz,Rioz,accord des deux méthodes
+70146,Chaux-lès-Port,158,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70147,Chavanne,213,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70148,Chemilly,111,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70149,Chenebier,701,Héricourt,Ronchamp,Héricourt,accord délai réel seulement
+70150,Chenevrey-et-Morogne,305,Marnay,Marnay,Marnay,accord des deux méthodes
+70151,Chevigney,38,Valay,Valay,Gray,accord proximité seulement
+70153,Cintrey,96,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70154,Cirey,372,Rioz,Rioz,Rioz,accord des deux méthodes
+70155,Citers,765,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70156,Citey,100,Gy,Gy,Gy,accord des deux méthodes
+70157,Clairegoutte,347,Ronchamp,Ronchamp,Lure,accord proximité seulement
+70158,Clans,109,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70159,Cognières,107,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70160,Coisevaux,298,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70162,Colombe-lès-Vesoul,492,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70163,Colombier,434,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70164,Colombotte,66,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70165,Combeaufontaine,571,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70166,Comberjon,141,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70167,Conflandey,360,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70168,Conflans-sur-Lanterne,564,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70169,Confracourt,201,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70170,Contréglise,111,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70171,Corbenay,1248,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Luxeuil-les-Bains,accord proximité seulement
+70172,La Corbière,112,Faucogney-et-la-Mer,Luxeuil-les-Bains,Luxeuil-les-Bains,désaccord
+70174,Cordonnet,150,Rioz,Fretigney,Fretigney,désaccord
+70175,Cornot,132,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70176,Corravillers,161,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Faucogney-et-la-Mer,accord des deux méthodes
+70177,Corre,596,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70178,La Côte,549,Lure,Ronchamp,Lure,accord délai réel seulement
+70179,Coulevon,176,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70181,Courcuire,138,Gy,Marnay,Marnay,désaccord
+70182,Courmont,119,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70183,Courtesoult-et-Gatey,58,Champlitte,Champlitte,Champlitte,accord des deux méthodes
+70184,Couthenans,716,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70185,Cresancey,181,Gray,Gray,Gray,accord des deux méthodes
+70186,La Creuse,73,Lure,Lure,Lure,accord des deux méthodes
+70187,Crevans-et-la-Chapelle-lès-Granges,248,Villersexel,Villersexel,Héricourt,accord proximité seulement
+70188,Creveney,44,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70189,Cromary,246,Rioz,Rioz,Rioz,accord des deux méthodes
+70190,Cubry-lès-Faverney,186,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70193,Cult,229,Marnay,Marnay,Marnay,accord des deux méthodes
+70194,Cuve,128,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70195,Dambenoît-lès-Colombe,272,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70196,Dampierre-lès-Conflans,264,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70197,Dampierre-sur-Linotte,753,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70198,Dampierre-sur-Salon,1234,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70199,Dampvalley-lès-Colombe,118,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70200,Dampvalley-Saint-Pancras,44,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70201,Delain,186,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70202,Demangevelle,256,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70203,La Demie,161,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70204,Denèvre,145,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70205,Échavanne,199,Champagney,Ronchamp,Héricourt,désaccord
+70206,Échenans-sous-Mont-Vaudois,567,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70207,Échenoz-la-Méline,3158,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70208,Échenoz-le-Sec,277,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70210,Écromagny,149,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Faucogney-et-la-Mer,accord des deux méthodes
+70211,Écuelle,72,Autrey-lès-Gray,Champlitte,Champlitte,désaccord
+70213,Éhuns,223,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70214,Équevilley,121,Saint-Loup-sur-Semouse,Saint-Rémy-en-Comté,Luxeuil-les-Bains,désaccord
+70215,Errevet,271,Champagney,Champagney,Champagney,accord des deux méthodes
+70216,Esboz-Brest,447,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70217,Esmoulières,95,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Faucogney-et-la-Mer,accord des deux méthodes
+70218,Esmoulins,127,Gray,Gray,Gray,accord des deux méthodes
+70219,Esprels,699,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70220,Essertenne-et-Cecey,427,Gray,Autrey-lès-Gray,Gray,accord délai réel seulement
+70221,Étobon,273,Héricourt,Ronchamp,Héricourt,accord délai réel seulement
+70222,Étrelles-et-la-Montbleuse,105,Gy,Gy,Gy,accord des deux méthodes
+70224,Étuz,713,Rioz,Marnay,Marnay,désaccord
+70225,Fahy-lès-Autrey,97,Autrey-lès-Gray,Autrey-lès-Gray,Autrey-lès-Gray,accord des deux méthodes
+70226,Fallon,306,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70227,Faucogney-et-la-Mer,454,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Faucogney-et-la-Mer,accord des deux méthodes
+70228,Faverney,980,Port-sur-Saône,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,désaccord
+70229,Faymont,253,Lure,Ronchamp,Lure,accord délai réel seulement
+70230,Fédry,92,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70231,Ferrières-lès-Ray,41,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70232,Ferrières-lès-Scey,132,Port-sur-Saône,Scey-sur-Saône,Scey-sur-Saône,désaccord
+70233,Les Fessey,126,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Luxeuil-les-Bains,accord proximité seulement
+70234,Filain,217,Montbozon,Montbozon,Vesoul,accord proximité seulement
+70235,Flagy,136,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70236,Fleurey-lès-Faverney,452,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70237,Fleurey-lès-Lavoncourt,110,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70238,Fleurey-lès-Saint-Loup,127,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70239,Fondremand,205,Rioz,Rioz,Rioz,accord des deux méthodes
+70240,Fontaine-lès-Luxeuil,1327,Luxeuil-les-Bains,Fougerolles,Luxeuil-les-Bains,accord délai réel seulement
+70242,Fontenois-la-Ville,142,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70243,Fontenois-lès-Montbozon,305,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70244,Fouchécourt,120,Jussey,Jussey,Jussey,accord des deux méthodes
+70245,Fougerolles-Saint-Valbert,3764,Fougerolles,Fougerolles,Luxeuil-les-Bains,accord proximité seulement
+70247,Fouvent-Saint-Andoche,197,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70248,Frahier-et-Chatebier,1378,Champagney,Ronchamp,Héricourt,désaccord
+70249,Francalmont,121,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70250,Franchevelle,491,Lure,Lure,Lure,accord des deux méthodes
+70251,Francourt,100,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70252,Framont,176,Champlitte,Champlitte,Champlitte,accord des deux méthodes
+70253,Frasne-le-Château,294,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70254,Frédéric-Fontaine,278,Ronchamp,Ronchamp,Lure,accord proximité seulement
+70255,Fresne-Saint-Mamès,491,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70256,Fresse,687,Servance-Miellin,Servance-Miellin,Lure,accord proximité seulement
+70257,Fretigney-et-Velloreille,764,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70258,Froideconche,1960,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70259,Froideterre,359,Lure,Lure,Lure,accord des deux méthodes
+70260,Frotey-lès-Lure,689,Lure,Lure,Lure,accord des deux méthodes
+70261,Frotey-lès-Vesoul,1354,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70262,Genevreuille,148,Lure,Lure,Lure,accord des deux méthodes
+70263,Genevrey,247,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70265,Germigney,145,Gray,Gray,Gray,accord des deux méthodes
+70267,Gevigney-et-Mercey,532,Jussey,Jussey,Jussey,accord des deux méthodes
+70268,Gézier-et-Fontenelay,219,Gy,Gy,Gy,accord des deux méthodes
+70269,Girefontaine,30,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70271,Gouhenans,357,Villersexel,Villersexel,Lure,accord proximité seulement
+70272,Gourgeon,188,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70273,Grammont,67,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70274,Grandecourt,47,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70275,Grandvelle-et-le-Perrenot,383,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70276,Granges-la-Ville,181,Villersexel,Villersexel,Héricourt,accord proximité seulement
+70277,Granges-le-Bourg,379,Villersexel,Villersexel,Héricourt,accord proximité seulement
+70278,Grattery,217,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70279,Gray,5365,Gray,Gray,Gray,accord des deux méthodes
+70280,Gray-la-Ville,928,Gray,Gray,Gray,accord des deux méthodes
+70282,Gy,1049,Gy,Gy,Gy,accord des deux méthodes
+70283,Haut-du-Them-Château-Lambert,449,Servance-Miellin,Servance-Miellin,Servance-Miellin,accord des deux méthodes
+70284,Hautevelle,253,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70285,Héricourt,10621,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70286,Hugier,115,Valay,Marnay,Marnay,désaccord
+70287,Hurecourt,48,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70288,Hyet,118,Rioz,Rioz,Rioz,accord des deux méthodes
+70289,Igny,202,Gy,Gy,Gray,accord proximité seulement
+70290,Jasney,190,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70291,Jonvelle,100,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70292,Jussey,1558,Jussey,Jussey,Jussey,accord des deux méthodes
+70293,Lambrey,68,Combeaufontaine,Jussey,Jussey,désaccord
+70294,Lantenot,369,Lure,Lure,Lure,accord des deux méthodes
+70295,La Lanterne-et-les-Armonts,185,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Luxeuil-les-Bains,accord proximité seulement
+70296,Larians-et-Munans,291,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70297,Larret,63,Champlitte,Champlitte,Champlitte,accord des deux méthodes
+70298,Lavigney,129,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70299,Lavoncourt,331,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70301,Lieffrans,50,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70302,Lieucourt,71,Valay,Valay,Valay,accord des deux méthodes
+70303,Liévans,152,Vesoul,Lure,Lure,désaccord
+70304,Linexert,115,Lure,Lure,Lure,accord des deux méthodes
+70305,Lœuilley,93,Autrey-lès-Gray,Autrey-lès-Gray,Autrey-lès-Gray,accord des deux méthodes
+70306,Lomont,482,Lure,Lure,Lure,accord des deux méthodes
+70307,Longevelle,116,Villersexel,Villersexel,Lure,accord proximité seulement
+70308,La Longine,192,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Faucogney-et-la-Mer,accord des deux méthodes
+70309,Loulans-Verchamp,460,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70310,Lure,7877,Lure,Lure,Lure,accord des deux méthodes
+70311,Luxeuil-les-Bains,6663,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70312,Luze,836,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70313,Lyoffans,452,Lure,Lure,Lure,accord des deux méthodes
+70314,Magnivray,162,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70315,Magnoncourt,390,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70316,Le Magnoray,88,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70317,Les Magny,142,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70318,Magny-Danigon,450,Ronchamp,Ronchamp,Lure,accord proximité seulement
+70319,Magny-Jobert,137,Lure,Lure,Lure,accord des deux méthodes
+70320,Magny-lès-Jussey,94,Jussey,Jussey,Jussey,accord des deux méthodes
+70321,Magny-Vernois,1372,Lure,Lure,Lure,accord des deux méthodes
+70322,Mailleroncourt-Charette,277,Vesoul,Luxeuil-les-Bains,Luxeuil-les-Bains,désaccord
+70323,Mailleroncourt-Saint-Pancras,174,Saint-Loup-sur-Semouse,Passavant-la-Rochère,Passavant-la-Rochère,désaccord
+70324,Mailley-et-Chazelot,610,Vesoul,Fretigney,Vesoul,accord délai réel seulement
+70325,Maizières,317,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70326,La Malachère,297,Rioz,Rioz,Rioz,accord des deux méthodes
+70327,Malans,135,Valay,Valay,Valay,accord des deux méthodes
+70328,Malbouhans,337,Ronchamp,Ronchamp,Lure,accord proximité seulement
+70329,Malvillers,68,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70330,Mandrevillars,344,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70331,Mantoche,458,Gray,Gray,Gray,accord des deux méthodes
+70332,Marast,44,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70334,Marnay,1528,Marnay,Marnay,Marnay,accord des deux méthodes
+70335,Maussans,56,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70336,Mélecey,137,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70337,Melin,52,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70338,Melincourt,224,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70339,Mélisey,1625,Melisey,Lure,Lure,1er appel hors CIS (CPI ou autre département)
+70340,Membrey,208,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70341,Menoux,293,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70342,Mercey-sur-Saône,127,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70343,Mersuay,287,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70344,Meurcourt,345,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70347,Mignavillers,365,Villersexel,Villersexel,Lure,accord proximité seulement
+70348,Moffans-et-Vacheresse,609,Lure,Lure,Lure,accord des deux méthodes
+70349,Moimay,240,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70350,Molay,66,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70351,Mollans,244,Lure,Lure,Lure,accord des deux méthodes
+70352,La Montagne,37,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Faucogney-et-la-Mer,accord des deux méthodes
+70353,Montagney,488,Valay,Valay,Valay,accord des deux méthodes
+70355,Montarlot-lès-Rioz,313,Rioz,Rioz,Rioz,accord des deux méthodes
+70356,Montboillon,308,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70357,Montbozon,553,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70358,Montcey,264,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70359,Montcourt,52,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70360,Montdoré,69,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70361,Montessaux,178,Melisey,Lure,Lure,1er appel hors CIS (CPI ou autre département)
+70362,Montigny-lès-Cherlieu,118,Jussey,Jussey,Jussey,accord des deux méthodes
+70363,Montigny-lès-Vesoul,633,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70364,Montjustin-et-Velotte,122,Villersexel,Villersexel,Lure,accord proximité seulement
+70366,Villers-Chemin-et-Mont-lès-Étrelles,124,Gy,Gy,Gy,accord des deux méthodes
+70367,Mont-le-Vernois,185,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70368,Montot,139,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70369,Mont-Saint-Léger,49,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70371,Montureux-et-Prantigny,189,Dampierre-sur-Salon,Dampierre-sur-Salon,Gray,accord proximité seulement
+70372,Montureux-lès-Baulay,164,Jussey,Jussey,Jussey,accord des deux méthodes
+70373,La Roche-Morey,297,Combeaufontaine,Lavoncourt,Lavoncourt,désaccord
+70374,Motey-Besuche,95,Valay,Valay,Valay,accord des deux méthodes
+70376,Nantilly,443,Autrey-lès-Gray,Autrey-lès-Gray,Gray,accord proximité seulement
+70378,Navenne,1579,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70380,Neurey-en-Vaux,138,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70381,Neurey-lès-la-Demie,355,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70383,Neuvelle-lès-Cromary,443,Rioz,Rioz,Rioz,accord des deux méthodes
+70384,Neuvelle-lès-la-Charité,221,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70385,La Neuvelle-lès-Lure,302,Lure,Lure,Lure,accord des deux méthodes
+70386,La Neuvelle-lès-Scey,171,Combeaufontaine,Scey-sur-Saône,Scey-sur-Saône,désaccord
+70387,Noidans-le-Ferroux,646,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70388,Noidans-lès-Vesoul,1973,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70389,Noiron,58,Gray,Valay,Gray,accord délai réel seulement
+70390,Noroy-le-Bourg,506,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70392,Oigney,48,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70393,Oiselay-et-Grachaux,437,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70394,Onay,61,Valay,Valay,Gray,accord proximité seulement
+70395,Oppenans,65,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70396,Oricourt,31,Villersexel,Villersexel,Lure,accord proximité seulement
+70397,Ormenans,84,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70398,Ormoiche,69,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70399,Ormoy,205,Jussey,Jussey,Jussey,accord des deux méthodes
+70400,Ouge,106,FAYL-BILLOT (52),Jussey,Jussey,1er appel hors CIS (CPI ou autre département)
+70401,Ovanches,155,Scey-sur-Saône,Scey-sur-Saône,Scey-sur-Saône,accord des deux méthodes
+70402,Oyrières,365,Autrey-lès-Gray,Champlitte,Gray,désaccord
+70403,Palante,242,Lure,Lure,Lure,accord des deux méthodes
+70404,Passavant-la-Rochère,524,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70405,Pennesières,192,Rioz,Rioz,Rioz,accord des deux méthodes
+70406,Percey-le-Grand,84,Champlitte,Champlitte,Champlitte,accord des deux méthodes
+70407,Perrouse,277,Rioz,Rioz,Rioz,accord des deux méthodes
+70408,Pesmes,1083,Valay,Valay,Gray,accord proximité seulement
+70409,Pierrecourt,103,Champlitte,Champlitte,Champlitte,accord des deux méthodes
+70410,Pin,732,Marnay,Marnay,Marnay,accord des deux méthodes
+70411,La Pisseure,37,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70412,Plainemont,63,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70413,Plancher-Bas,1846,Champagney,Champagney,Champagney,accord des deux méthodes
+70414,Plancher-les-Mines,839,Plancher les Mines,Champagney,Champagney,1er appel hors CIS (CPI ou autre département)
+70415,Polaincourt-et-Clairefontaine,592,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70416,Pomoy,197,Lure,Lure,Lure,accord des deux méthodes
+70417,Pontcey,291,Vesoul,Scey-sur-Saône,Vesoul,accord délai réel seulement
+70418,La Romaine,520,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70419,Pont-du-Bois,115,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70420,Pont-sur-l'Ognon,62,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70421,Port-sur-Saône,2949,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70422,Poyans,143,Autrey-lès-Gray,Autrey-lès-Gray,Autrey-lès-Gray,accord des deux méthodes
+70423,Preigney,113,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70426,Provenchère,235,Port-sur-Saône,Port-sur-Saône,Vesoul,accord proximité seulement
+70427,Purgerot,327,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70428,Pusey,1432,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70429,Pusy-et-Épenoux,540,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70430,La Quarte,61,FAYL-BILLOT (52),Combeaufontaine,Combeaufontaine,1er appel hors CIS (CPI ou autre département)
+70431,Quenoche,231,Rioz,Rioz,Rioz,accord des deux méthodes
+70432,Quers,340,Lure,Lure,Lure,accord des deux méthodes
+70433,Quincey,1338,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70435,Raddon-et-Chapendu,849,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70436,Raincourt,110,Jussey,Jussey,Jussey,accord des deux méthodes
+70437,Ranzevelle,16,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70438,Ray-sur-Saône,209,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70439,Raze,381,Vesoul,Scey-sur-Saône,Vesoul,accord délai réel seulement
+70440,Recologne,30,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70441,Recologne-lès-Rioz,288,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70442,Renaucourt,116,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70443,La Grande-Résie,87,Valay,Valay,Gray,accord proximité seulement
+70444,La Résie-Saint-Martin,165,Valay,Valay,Valay,accord des deux méthodes
+70445,Rignovelle,122,Lure,Lure,Lure,accord des deux méthodes
+70446,Rigny,636,Gray,Gray,Gray,accord des deux méthodes
+70447,Rioz,2398,Rioz,Rioz,Rioz,accord des deux méthodes
+70448,Roche-et-Raucourt,153,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70449,Roche-sur-Linotte-et-Sorans-les-Cordiers,71,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70450,La Rochelle,40,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70451,Ronchamp,2737,Ronchamp,Ronchamp,Ronchamp,accord des deux méthodes
+70452,Rosey,249,Vesoul,Fretigney,Vesoul,accord délai réel seulement
+70453,La Rosière,80,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Faucogney-et-la-Mer,accord des deux méthodes
+70454,Rosières-sur-Mance,53,Jussey,Jussey,Jussey,accord des deux méthodes
+70455,Roye,1484,Lure,Lure,Lure,accord des deux méthodes
+70456,Ruhans,149,Rioz,Rioz,Rioz,accord des deux méthodes
+70457,Rupt-sur-Saône,106,Scey-sur-Saône,Scey-sur-Saône,Scey-sur-Saône,accord des deux méthodes
+70459,Saint-Barthélemy,1085,Melisey,Ronchamp,Lure,1er appel hors CIS (CPI ou autre département)
+70460,Saint-Bresson,417,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Luxeuil-les-Bains,accord proximité seulement
+70461,Saint-Broing,105,Gray,Gray,Gray,accord des deux méthodes
+70462,Saint-Ferjeux,78,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70463,Saint-Gand,138,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70464,Saint-Germain,1377,Lure,Lure,Lure,accord des deux méthodes
+70466,Saint-Loup-Nantouard,119,Gray,Gy,Gray,accord délai réel seulement
+70467,Saint-Loup-sur-Semouse,2814,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,accord des deux méthodes
+70468,Saint-Marcel,90,Jussey,Jussey,Jussey,accord des deux méthodes
+70469,Sainte-Marie-en-Chanois,208,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Luxeuil-les-Bains,accord proximité seulement
+70470,Sainte-Marie-en-Chaux,162,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70471,Sainte-Reine,23,Gy,Gy,Gy,accord des deux méthodes
+70472,Saint-Rémy-en-Comté,436,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70473,Saint-Sauveur,1920,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70474,Saint-Sulpice,119,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70476,Saponcourt,78,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70477,Saulnot,758,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70478,Saulx,874,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70479,Sauvigney-lès-Gray,100,Gy,Gy,Gray,accord proximité seulement
+70480,Sauvigney-lès-Pesmes,159,Valay,Valay,Gray,accord proximité seulement
+70481,Savoyeux,200,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70482,Scey-sur-Saône-et-Saint-Albin,1525,Scey-sur-Saône,Scey-sur-Saône,Scey-sur-Saône,accord des deux méthodes
+70483,Scye,131,Port-sur-Saône,Port-sur-Saône,Vesoul,accord proximité seulement
+70484,Secenans,183,Villersexel,Villersexel,Héricourt,accord proximité seulement
+70485,Selles,224,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70486,Semmadon,107,Combeaufontaine,Combeaufontaine,Combeaufontaine,accord des deux méthodes
+70487,Senargent-Mignafans,287,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70488,Senoncourt,181,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,Saint-Rémy-en-Comté,accord des deux méthodes
+70489,Servance-Miellin,759,Servance-Miellin,Servance-Miellin,Servance-Miellin,accord des deux méthodes
+70490,Servigney,122,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70491,Seveux-Motey,471,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70492,Soing-Cubry-Charentenay,555,Fretigney,Lavoncourt,Lavoncourt,désaccord
+70493,Sorans-lès-Breurey,419,Rioz,Rioz,Rioz,accord des deux méthodes
+70494,Sornay,357,Marnay,Marnay,Marnay,accord des deux méthodes
+70496,Tartécourt,31,Jussey,Jussey,Jussey,accord des deux méthodes
+70498,Ternuay-Melay-et-Saint-Hilaire,438,Servance-Miellin,Servance-Miellin,Servance-Miellin,accord des deux méthodes
+70499,Theuley,105,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70500,Thieffrans,170,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70501,Thiénans,112,Montbozon,Montbozon,Montbozon,accord des deux méthodes
+70502,Tincey-et-Pontrebeau,81,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70503,Traitiéfontaine,160,Rioz,Rioz,Rioz,accord des deux méthodes
+70504,Traves,345,Scey-sur-Saône,Scey-sur-Saône,Scey-sur-Saône,accord des deux méthodes
+70505,Le Tremblois,159,Gray,Gray,Gray,accord des deux méthodes
+70506,Trémoins,385,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70507,Trésilley,287,Rioz,Rioz,Rioz,accord des deux méthodes
+70509,Tromarey,118,Valay,Marnay,Marnay,désaccord
+70510,Vadans,138,Valay,Valay,Gray,accord proximité seulement
+70511,Vaite,224,Dampierre-sur-Salon,Lavoncourt,Lavoncourt,désaccord
+70512,La Vaivre,216,Fougerolles,Fougerolles,Fougerolles,accord des deux méthodes
+70513,Vaivre-et-Montoille,2422,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70514,Valay,638,Valay,Valay,Valay,accord des deux méthodes
+70515,Le Val-de-Gouhenans,63,Lure,Lure,Lure,accord des deux méthodes
+70516,Vallerois-le-Bois,226,Vesoul,Villersexel,Vesoul,accord délai réel seulement
+70517,Vallerois-Lorioz,452,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70518,Le Val-Saint-Éloi,94,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70519,Vandelans,113,Rioz,Rioz,Rioz,accord des deux méthodes
+70520,Vanne,123,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70521,Vantoux-et-Longevelle,176,Gy,Gy,Gy,accord des deux méthodes
+70522,Varogne,155,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70523,Vars,176,Autrey-lès-Gray,Autrey-lès-Gray,Gray,accord proximité seulement
+70524,Vauchoux,127,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70525,Vauconcourt-Nervezain,217,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70526,Vauvillers,602,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70527,Vaux-le-Moncelot,78,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70528,Velesmes-Échevanne,491,Gray,Gray,Gray,accord des deux méthodes
+70529,Velet,369,Gray,Gray,Gray,accord des deux méthodes
+70531,Velleclaire,100,Gy,Gy,Gy,accord des deux méthodes
+70532,Vellefaux,539,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70533,Vellefrey-et-Vellefrange,108,Gy,Gy,Gy,accord des deux méthodes
+70534,Vellefrie,122,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70535,Velleguindry-et-Levrecey,161,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70536,Velle-le-Châtel,125,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70537,Velleminfroy,294,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70538,Vellemoz,87,Gy,Gy,Gy,accord des deux méthodes
+70539,Vellexon-Queutrey-et-Vaudey,487,Dampierre-sur-Salon,Lavoncourt,Lavoncourt,désaccord
+70540,Velloreille-lès-Choye,78,Gy,Gy,Gy,accord des deux méthodes
+70541,Velorcey,206,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70542,Venère,215,Valay,Valay,Gray,accord proximité seulement
+70544,La Vergenne,110,Villersexel,Villersexel,Lure,accord proximité seulement
+70545,Venisey,135,Jussey,Jussey,Jussey,accord des deux méthodes
+70546,Vereux,208,Dampierre-sur-Salon,Dampierre-sur-Salon,Dampierre-sur-Salon,accord des deux méthodes
+70547,Verlans,166,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70548,Vernois-sur-Mance,134,Jussey,Jussey,Jussey,accord des deux méthodes
+70549,La Vernotte,78,Fretigney,Fretigney,Fretigney,accord des deux méthodes
+70550,Vesoul,15078,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70552,Villafans,195,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70553,Villargent,117,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70554,Villars-le-Pautel,175,Jussey,Jussey,Jussey,accord des deux méthodes
+70555,La Villedieu-en-Fontenette,167,Saint-Loup-sur-Semouse,Saint-Loup-sur-Semouse,Luxeuil-les-Bains,accord proximité seulement
+70558,La Villeneuve-Bellenoye-et-la-Maize,160,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70559,Villeparois,194,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70560,Villers-Bouton,178,Rioz,Fretigney,Fretigney,désaccord
+70561,Villersexel,1431,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70562,Villers-la-Ville,151,Villersexel,Villersexel,Villersexel,accord des deux méthodes
+70563,Villers-le-Sec,519,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70564,Villers-lès-Luxeuil,310,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70565,Villers-Pater,46,Montbozon,Montbozon,Vesoul,accord proximité seulement
+70566,Villers-sur-Port,203,Port-sur-Saône,Port-sur-Saône,Port-sur-Saône,accord des deux méthodes
+70567,Villers-sur-Saulnot,124,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70568,Villers-Vaudey,58,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70569,Vilory,68,Vesoul,Vesoul,Vesoul,accord des deux méthodes
+70571,Visoncourt,36,Luxeuil-les-Bains,Luxeuil-les-Bains,Luxeuil-les-Bains,accord des deux méthodes
+70572,Vitrey-sur-Mance,287,Jussey,Jussey,Jussey,accord des deux méthodes
+70573,La Voivre,106,Faucogney-et-la-Mer,Faucogney-et-la-Mer,Faucogney-et-la-Mer,accord des deux méthodes
+70574,Volon,59,Lavoncourt,Lavoncourt,Lavoncourt,accord des deux méthodes
+70575,Voray-sur-l'Ognon,854,Rioz,Rioz,Rioz,accord des deux méthodes
+70576,Vougécourt,168,Passavant-la-Rochère,Passavant-la-Rochère,Passavant-la-Rochère,accord des deux méthodes
+70577,Vouhenans,379,Lure,Lure,Lure,accord des deux méthodes
+70578,Vregille,178,Marnay,Marnay,Marnay,accord des deux méthodes
+70579,Vyans-le-Val,420,Héricourt,Héricourt,Héricourt,accord des deux méthodes
+70580,Vy-le-Ferroux,163,Fretigney,Scey-sur-Saône,Scey-sur-Saône,désaccord
+70581,Vy-lès-Lure,704,Lure,Lure,Lure,accord des deux méthodes
+70582,Vy-lès-Rupt,84,Combeaufontaine,Scey-sur-Saône,Scey-sur-Saône,désaccord
+70583,Vy-lès-Filain,143,Montbozon,Montbozon,Montbozon,accord des deux méthodes

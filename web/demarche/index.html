@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Boussole 70 · Notre démarche</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="./demarche.css" />
+  </head>
+  <body>
+    <!-- Page générée par scripts/demarche_page.py à partir de docs/DEMARCHE.md : ne pas modifier à la main. -->
+    <!-- Barre commune aux pages : les trois outils, la carte en premier. -->
+    <nav class="barre-outils" aria-label="Outils de Boussole 70">
+      <a class="marque" href="../accueil/">Boussole 70</a>
+      <a class="outil-lien" href="../carte/">Carte de couverture</a>
+      <a class="outil-lien" href="../indicateurs/">Indicateurs par centre</a>
+      <a class="outil-lien" href="../cpi/">Guichet des CPI</a>
+      <a class="secondaire" href="../demarche/" aria-current="page">Notre démarche</a>
+      <a class="secondaire" href="../methode/">Méthodologie</a>
+    </nav>
+    <main class="page">
+<h1>Boussole 70 : d'où vient ce prototype, et pourquoi il est construit ainsi</h1>
+<p><em>14/10/2026. Pour expliquer la démarche au SDIS 70. Chaque besoin cité vient d'un document public du SDIS, avec sa page.</em></p>
+<h2>En une phrase</h2>
+<p>Nous sommes partis de ce que le SDIS 70 écrit lui-même dans son projet de SDACR 2026-2031 et dans ses délibérations. Nous avons regardé comment d'autres SDIS y répondent. Puis nous avons construit, uniquement avec des données publiques, trois outils qui répondent chacun à un manque nommé par le SDIS. Le modèle est contrôlé contre les chiffres du SDIS, et tout est prévu pour qu'il n'y ait rien à refaire le jour où les vraies données sont disponibles.</p>
+<hr>
+<h2>1. Le point de départ : ce que le SDIS 70 écrit</h2>
+<p>Nous avons lu le projet de SDACR 2026 (document de travail du 18/06/2026, 204 pages), les délibérations du conseil d'administration et les rapports d'activité. Trois manques reviennent, écrits par le SDIS lui-même.</p>
+<h3>Manque n° 1 : un outil de cartographie, et la personne pour le faire tourner</h3>
+<table>
+<thead>
+<tr>
+<th>Ce qu'écrit le SDIS</th>
+<th>Où</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>« L'absence d'un SIG performant limite l'exploitation des capacités du SIOP. »</td>
+<td>SDACR p. 78</td>
+</tr>
+<tr>
+<td>Le SIOP est « pourtant conçu pour être cartocentré ». Un SIG devrait permettre de « visualiser en temps réel les zones à risque, les axes routiers praticables et les moyens disponibles » et d'« optimiser les plans de déploiement ».</td>
+<td>SDACR p. 80</td>
+</tr>
+<tr>
+<td>« Un tel outil pose néanmoins la question de la ressource humaine adaptée pour son exploitation. »</td>
+<td>SDACR p. 80</td>
+</tr>
+<tr>
+<td>Action 7.1 : « Acquérir ou consolider un SIG opérationnel »</td>
+<td>SDACR, plan d'actions</td>
+</tr>
+<tr>
+<td>Couverture graduée : « En théorie uniquement (SDACR), pas d'application concrète dans le SIOP » ; « Revoir le plan de déploiement. »</td>
+<td>SDACR p. 59</td>
+</tr>
+<tr>
+<td>Le SIOP doit être ajusté en fonction des « disponibilités réelles », car les « délais de réponse [sont] trop longs dans certains secteurs ».</td>
+<td>SDACR p. 80</td>
+</tr>
+</tbody>
+</table>
+<p>Le SDIS n'a qu'un géomaticien (rapport d'activité 2025).</p>
+<h3>Manque n° 2 : des indicateurs par centre et par compagnie</h3>
+<table>
+<thead>
+<tr>
+<th>Ce qu'écrit le SDIS</th>
+<th>Où</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Action 4.4 : « Mettre en place des indicateurs territoriaux : suivre la disponibilité, les EOR, les délais, les non-réponses, la formation, les conventions employeurs par compagnie. »</td>
+<td>SDACR p. 201</td>
+</tr>
+<tr>
+<td>La disponibilité est publiée demi-heure par demi-heure pour les 28 centres, mais une seule fois, dans le SDACR.</td>
+<td>SDACR p. 75-77</td>
+</tr>
+<tr>
+<td>Les non-réponses au premier appel sont publiées centre par centre, une seule fois, sans année.</td>
+<td>SDACR p. 71</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun de ces indicateurs n'est publié en continu aujourd'hui.</p>
+<h3>Manque n° 3 : le suivi des 59 CPI</h3>
+<table>
+<thead>
+<tr>
+<th>Ce qu'écrit le SDIS</th>
+<th>Où</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Le bilan des CPI est « assez flou », faute de comptabilité dans les communes.</td>
+<td>Délibération CA-2022-68</td>
+</tr>
+<tr>
+<td>Les vacations extra-muros sont versées « sans que le maire ou le président de l'EPCI ne le voie » ; les règles d'indemnisation sont « totalement différentes d'un CPI à l'autre ».</td>
+<td>Délibération CA-2023-40</td>
+</tr>
+<tr>
+<td>Le contrôle 2025 des CPI : 23 verts, 2 orange, 3 rouges, 6 non contrôlés sur 34.</td>
+<td>Délibération CA-2025-71, p. 3</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>2. Ce que font les autres SDIS (six recherches)</h2>
+<p>Avant de construire, nous avons regardé ce qui existe ailleurs, pour ne pas réinventer et pour viser ce qui manque. Les six notes de recherche détaillées sont disponibles sur demande.</p>
+<p><strong>Sur la cartographie :</strong></p>
+<ul>
+<li><strong>Il n'existe pas de méthode nationale</strong> de calcul de la couverture. Chaque SDIS choisit ses vitesses, ses délais de départ et ses seuils. La formule commune : délai de traitement + délai de départ + temps de trajet.</li>
+<li><strong>Les seuils les plus fréquents sont 10, 15 et 20 minutes.</strong> Ce sont aussi ceux du SDACR 70 : 15 minutes en zone urbaine (12 pour le secours à personne) et 20 minutes en tout point du département (p. 59).</li>
+<li><strong>La meilleure pratique mesure la couverture réelle</strong>, pas seulement des cercles de distance. Le SDIS 64 a abandonné les isochrones seules.</li>
+<li><strong>Le point faible reconnu de tous les SDIS est le calcul des temps de trajet.</strong> Le SDIS 57 a dû refaire ses vitesses. C'est aussi notre principale limite.</li>
+<li><strong>Une offre commerciale proche existe</strong> : HORUS et OSIRIS d'Isara Technologies (Giromagny, 90), utilisée par les SDIS 90 et 71. Elle est fermée et payante.</li>
+</ul>
+<p><strong>Sur les indicateurs :</strong></p>
+<ul>
+<li><strong>La chaîne des délais est fixée par le guide méthodologique SDACR de 2020</strong> : décroché, traitement, départ, acheminement. Nous la reprenons telle quelle.</li>
+<li><strong>Le SDIS 70 envoie déjà ses données de GIPSI à ObSIS</strong>, l'entrepôt national de la DGSCGC. Le dictionnaire ObSIS liste exactement les données utiles : appels, interventions, engins, agents, plannings. C'est le format à suivre.</li>
+<li><strong>Il n'existe aucune définition nationale du « départ incomplet » ni de la « non-réponse ».</strong> Il faut donc les proposer au SDIS et les faire valider.</li>
+<li><strong>Aucun outil du marché ne prévoit les ruptures de disponibilité</strong>, ni ne mesure l'équité entre volontaires : ni Systel, ni Nexpublica, ni IMPI, ni NexSIS. C'est un espace libre.</li>
+</ul>
+<p><strong>Sur les CPI :</strong></p>
+<ul>
+<li><strong>Aucun SDIS ne propose un portail qui réunisse le CPI, ses finances et ses statistiques pour le maire.</strong> L'Aube soutient ses CPI par un guichet unique ; la Saône-et-Loire notifie le maire de chaque intervention.</li>
+<li><strong>Le maire voit l'aptitude d'un pompier, jamais son dossier médical</strong> (arrêté du 10/04/2025). Le guichet est construit sur cette règle.</li>
+</ul>
+<p><strong>Sur les données d'alerte :</strong></p>
+<ul>
+<li><strong>La convention ObSIS impose déjà la bonne architecture</strong> : on n'accède jamais à la base opérationnelle, mais à une copie quotidienne pseudonymisée, sur le réseau administratif.</li>
+<li><strong>La menace est réelle</strong> : une dizaine de SDIS ont subi des fuites en 2026, dont le SDIS 66, par un serveur tenu par un prestataire. D'où notre règle : les données ne sortent jamais du SDIS.</li>
+</ul>
+<hr>
+<h2>3. Les choix qui en découlent</h2>
+<ol>
+<li><strong>Partir uniquement de données publiques</strong>, pour pouvoir montrer quelque chose sans rien demander au SDIS : le SDACR, les délibérations, l'INSEE, la Base Adresse Nationale et OpenStreetMap.</li>
+<li><strong>Vérifier le modèle contre les chiffres du SDIS lui-même.</strong> Un modèle qui ne retrouve pas les chiffres publiés ne vaut rien. Nous distinguons ce qui est une preuve de ce qui a servi à régler le modèle, et nous affichons les échecs.</li>
+<li><strong>Suivre le format national ObSIS</strong> pour que, le jour où les données arrivent, les écrans ne changent pas : seule la source change.</li>
+<li><strong>Rester hors de la chaîne d'alerte.</strong> L'outil ne lit qu'une copie, n'écrit jamais dans GIPSI ni NexSIS, et ne déclenche rien.</li>
+<li><strong>Dire partout ce qui est réel</strong>, avec quatre étiquettes : officiel, modèle, simulé, fictif.</li>
+</ol>
+<hr>
+<h2>4. Comment chaque outil répond à chaque besoin</h2>
+<h3>Outil 1 : la carte de couverture (manque n° 1, action 7.1)</h3>
+<table>
+<thead>
+<tr>
+<th>Besoin écrit</th>
+<th>Ce que fait la carte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Couverture selon les « disponibilités réelles », par secteur</td>
+<td>La disponibilité publiée p. 75-77 est demi-heure par demi-heure. La carte calcule donc la couverture pour chacune des 96 demi-heures de la semaine, par carreau de 200 m habité.</td>
+</tr>
+<tr>
+<td>Objectifs de 15 et 20 minutes (p. 59)</td>
+<td>La carte montre la chance qu'un premier engin arrive en moins de 10, 15 ou 20 minutes. Une vue « Délai » donne aussi la tranche d'arrivée.</td>
+</tr>
+<tr>
+<td>« Revoir le plan de déploiement » (p. 59)</td>
+<td><strong>Scénarios</strong> : fermer, renforcer, fusionner ou créer un centre, et mesurer aussitôt la population gagnée ou perdue.</td>
+</tr>
+<tr>
+<td>SIOP « cartocentré », « axes praticables », « itinéraires les plus rapides » (p. 80)</td>
+<td><strong>Tache d'huile</strong> : les engins partent d'un ou plusieurs centres, et chaque adresse reçoit son délai depuis l'appel. <strong>Intervention</strong> : une adresse précise, la chaîne d'alerte rejouée (premier appel, absence de réponse, second appel, CPI en prompt secours), les engins sur le vrai trajet avec les contraintes de la route (hauteurs, poids, passages à niveau).</td>
+</tr>
+<tr>
+<td>La ressource humaine pour le faire tourner</td>
+<td>Tout est calculé automatiquement. Le géomaticien garde QGIS, et les couches sont exportables.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Contrôle</strong> : le modèle retrouve le délai moyen d'arrivée en secours à personne publié par le SDIS (13,1 min contre 12,1). Deux autres chiffres ont servi à le régler. Ses limites sont écrites : vitesses non calées, incendie optimiste d'environ 2 minutes.</p>
+<h3>Outil 2 : les indicateurs par centre (manque n° 2, action 4.4)</h3>
+<p>L'action 4.4 donne la liste. Nous l'avons suivie point par point :</p>
+<table>
+<thead>
+<tr>
+<th>Ce que demande l'action 4.4</th>
+<th>Indicateur construit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Disponibilité</td>
+<td>Pompiers déclarés jour et nuit, engin armable (VSAV, engin pompe), ruptures prévues à 7 jours</td>
+</tr>
+<tr>
+<td>EOR</td>
+<td>Effectif de référence comparé au déclaré</td>
+</tr>
+<tr>
+<td>Délais</td>
+<td>Décroché, traitement, <strong>délai de départ par demi-heure</strong> (l'indicateur central), acheminement, délai sur zone, hors délai</td>
+</tr>
+<tr>
+<td>Non-réponses</td>
+<td>Non-réponse au premier appel, départs non assurés, départs incomplets (définitions proposées, à valider)</td>
+</tr>
+<tr>
+<td>Par compagnie</td>
+<td>Département, zone (en attendant les compagnies) et centre</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ce qui est en plus, et que personne ne propose</strong> : la prévision des ruptures à 7 jours à partir des plannings, et l'équité entre volontaires (grille du rapport IGA-IGSC 2023).</p>
+<p><strong>Données</strong> : les séries officielles du SDACR, et un jeu simulé au format ObSIS, calé sur les totaux publiés, toujours marqué en rouge. Le jour où le SDIS branche sa copie ObSIS, le jeu simulé est remplacé et les écrans restent les mêmes.</p>
+<h3>Outil 3 : le guichet des CPI (manque n° 3)</h3>
+<table>
+<thead>
+<tr>
+<th>Constat du SDIS</th>
+<th>Ce que fait le guichet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bilan « assez flou » (CA-2022-68)</td>
+<td>Une fiche finances en cinq lignes par CPI : vacations, vétérance, minoration, dotations, subventions</td>
+</tr>
+<tr>
+<td>Vacations versées « sans que le maire ne le voie » (CA-2023-40)</td>
+<td>Le maire voit le relevé des vacations de son CPI</td>
+</tr>
+<tr>
+<td>Contrôles 2025 vert, orange, rouge (CA-2025-71)</td>
+<td>Contrôles, constats, plan d'action avec responsable et échéance</td>
+</tr>
+<tr>
+<td>59 CPI à suivre</td>
+<td>Une vue SDIS : carte et tableau des 59 CPI, export pour le conseil d'administration</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les droits</strong> : chaque maire ne voit que son CPI ; personne ne voit de dossier médical. Chaque consultation de la fiche d'un pompier est notée dans un journal, que le maire peut lire.</p>
+<hr>
+<h2>5. Le jour où les données d'alerte arrivent</h2>
+<p>Le prototype est construit pour que cette étape soit simple :</p>
+<ul>
+<li><strong>La source</strong> : la copie que le SDIS prépare déjà pour ObSIS, pseudonymisée, sans texte libre, sans victime, sans nom.</li>
+<li><strong>Le lieu</strong> : une machine du SDIS, sur son réseau administratif. Rien ne sort, sauf des chiffres agrégés.</li>
+<li><strong>Les contrôles à chaque import</strong>, « tout ou rien » : si un nom, un texte libre ou un doublon apparaît, l'import est refusé et les écrans gardent la veille. C'est déjà testé.</li>
+<li><strong>Sept pièces sont à signer</strong> (des projets existent, disponibles sur demande) : note de cadrage, projet d'analyse d'impact, clauses de sous-traitance, convention de mise à disposition sur le modèle d'ObSIS, engagement de confidentialité, préparation de l'homologation MonServiceSécurisé, dossier d'exploitation.</li>
+</ul>
+<p>Nous ne demandons pas un « accès complet ». Nous demandons les données nécessaires, pseudonymisées, traitées chez le SDIS. C'est plus solide juridiquement, et plus rassurant.</p>
+<hr>
+<h2>6. Comment nous avons contrôlé notre propre travail</h2>
+<p>Avant l'envoi, nous avons fait relire tout l'outil, comme le ferait un officier. Cette relecture a trouvé de vraies erreurs, que nous avons corrigées :</p>
+<ul>
+<li><strong>Les CPI faisaient baisser la couverture.</strong> Un CPI peu disponible retardait le centre de premier appel. La règle est désormais celle du SIOP : les CPI partent en prompt secours, en même temps, sans retarder personne.</li>
+<li><strong>Un chiffre du SDACR était mal cité.</strong> Il est maintenant cité à la bonne page, et le modèle est réglé sur ce qu'il mesure vraiment.</li>
+<li><strong>La mention « modèle » était devenue invisible.</strong> Elle est maintenant toujours affichée.</li>
+</ul>
+<p>Les limites restantes sont décrites sur la page Méthodologie ; la liste complète des corrections est disponible sur demande.</p>
+<hr>
+<h2>7. Ce que ce prototype n'est pas</h2>
+<ul>
+<li><strong>Pas une doctrine.</strong> Nous ne sommes pas pompiers : l'outil donne des chiffres et des cartes, les décisions restent au SDIS.</li>
+<li><strong>Pas un outil d'alerte.</strong> Il ne touche jamais la chaîne d'alerte.</li>
+<li><strong>Pas un concurrent du géomaticien.</strong> C'est un outil pour lui, qui calcule automatiquement ce qu'il n'a pas le temps de faire seul.</li>
+<li><strong>Pas une dépendance.</strong> Le code est libre (licence EUPL) et appartiendra au SDIS, données comprises.</li>
+</ul>
+<hr>
+<h2>8. Ce dont nous aurions besoin du SDIS</h2>
+<ol>
+<li>Les engins de chaque centre et de chaque CPI.</li>
+<li>Une dizaine de trajets réels, pour caler les vitesses.</li>
+<li>Plus tard, et seulement après signature des pièces : la copie ObSIS, pour remplacer le jeu simulé par la réalité.</li>
+</ol>
+    </main>
+  </body>
+</html>

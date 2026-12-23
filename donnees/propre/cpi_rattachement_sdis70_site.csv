@@ -1,0 +1,60 @@
+cpi,centre_de_rattachement,type_centre,id_site,controle_nom
+APREMONT,GRAY,Centre d'Intervention Principal,1,nom reconnu
+VELESMES,GRAY,Centre d'Intervention Principal,1,nom reconnu
+CHENEBIER,HÉRICOURT,Centre d'Intervention Principal,2,nom reconnu
+ÉTOBON-BELVERNE,HÉRICOURT,Centre d'Intervention Principal,2,nom reconnu
+SAULNOT,HÉRICOURT,Centre d'Intervention Principal,2,nom reconnu
+VILLERS SUR SAULNOT,HÉRICOURT,Centre d'Intervention Principal,2,nom reconnu
+CÔTE (LA),LURE,Centre d'Intervention Principal,3,nom reconnu
+LYOFFANS,LURE,Centre d'Intervention Principal,3,nom reconnu
+MÉLISEY,LURE,Centre d'Intervention Principal,3,nom reconnu
+MOFFANS ET VACHERESSE,LURE,Centre d'Intervention Principal,3,nom reconnu
+FONTAINE-LES-LUXEUIL,LUXEUIL LES BAINS,Centre d'Intervention Principal,4,nom reconnu
+FROIDECONCHE,LUXEUIL LES BAINS,Centre d'Intervention Principal,4,nom reconnu
+CINQ VILLAGES,LUXEUIL LES BAINS,Centre d'Intervention Principal,4,nom reconnu
+RADDON-BREUCHOTTE,LUXEUIL LES BAINS,Centre d'Intervention Principal,4,nom reconnu
+COMBES (LES),VESOUL,Centre d'Intervention Principal,5,nom reconnu
+GRANDS BOIS (LES),VESOUL,Centre d'Intervention Principal,5,nom reconnu
+MAILLEY ET CHAZELOT,VESOUL,Centre d'Intervention Principal,5,nom reconnu
+SAULX,VESOUL,Centre d'Intervention Principal,5,nom reconnu
+AUVET ET LA CHAPELOTTE,AUTREY-LES-GRAY,Centre d'Intervention,6,nom reconnu
+NANTILLY,AUTREY-LES-GRAY,Centre d'Intervention,6,nom reconnu
+OYRIERES-VARS-ECUELLE,AUTREY-LES-GRAY,Centre d'Intervention,6,à vérifier (dernier mot seulement)
+PLANCHER BAS,CHAMPAGNEY,Centre d'Intervention,7,nom reconnu
+PLANCHER LES MINES,CHAMPAGNEY,Centre d'Intervention,7,nom reconnu
+FRAMONT,CHAMPLITTE,Centre d'Intervention,8,nom reconnu
+BEAUJEU,DAMPIERRE-SUR-SALON,Centre d'Intervention,10,nom reconnu
+MONTUREUX ET PRANTIGNY,DAMPIERRE-SUR-SALON,Centre d'Intervention,10,nom reconnu
+MOTEY,DAMPIERRE-SUR-SALON,Centre d'Intervention,10,à vérifier (dernier mot seulement)
+VELLEXON-QUENTREY-VAUDEY,DAMPIERRE-SUR-SALON,Centre d'Intervention,10,à vérifier (dernier mot seulement)
+FRASNE LE CHÂTEAU,FRÉTIGNEY,Centre d'Intervention,13,nom reconnu
+FRESNE-SAINT-MAMÈS,FRÉTIGNEY,Centre d'Intervention,13,nom reconnu
+OISELAY ET GRACHAUX,FRÉTIGNEY,Centre d'Intervention,13,nom reconnu
+SOING-CUBRY-CHARENTENAY,FRÉTIGNEY,Centre d'Intervention,13,nom reconnu
+BUCEY-LÈS-GY,GY,Centre d'Intervention,14,nom reconnu
+ORMOY,JUSSEY,Centre d'Intervention,15,nom reconnu
+FOUVENT SAINT-ANDOCHE,LAVONCOURT,Centre d'Intervention,16,nom reconnu
+VAUCONCOURT-ET-NERVEZAIN,LAVONCOURT,Centre d'Intervention,16,à vérifier (dernier mot seulement)
+PIN,MARNAY,Centre d'Intervention,17,nom reconnu
+BEAUMOTTE-CIREY,MONTBOZON,Centre d'Intervention,18,nom reconnu
+DAMPIERRE-SUR-LINOTTE,MONTBOZON,Centre d'Intervention,18,nom reconnu
+LOULANS-VERCHAMP,MONTBOZON,Centre d'Intervention,18,nom reconnu
+CORRE,PASSAVANT-LA-ROCHÈRE,Centre d'Intervention,19,nom reconnu
+FLEUREY-LÈS-FAVERNEY,PORT-SUR-SAÔNE,Centre d'Intervention,20,nom reconnu
+LANTERNE (LA),PORT-SUR-SAÔNE,Centre d'Intervention,20,nom reconnu
+CHENALOT (LE),RIOZ,Centre d'Intervention,21,nom reconnu
+RIVE DE L'OGNON (LA),RIOZ,Centre d'Intervention,21,nom reconnu
+VORAY-SUR-L'OGNON,RIOZ,Centre d'Intervention,21,nom reconnu
+AILLEVILLERS ET LYAUMONT,SAINT-LOUP-SUR-SEMOUSE,Centre d'Intervention,22,nom reconnu
+CONFLANS-SUR-LANTERNE,SAINT-LOUP-SUR-SEMOUSE,Centre d'Intervention,22,nom reconnu
+CORBENAY,SAINT-LOUP-SUR-SEMOUSE,Centre d'Intervention,22,nom reconnu
+AMANCE,SAINT-RÉMY,Centre d'Intervention,23,nom reconnu
+POLAINCOURT ET CLAIREFONTAINE,SAINT-RÉMY,Centre d'Intervention,23,nom reconnu
+FRESSE,SERVANCE,Centre d'Intervention,24,nom reconnu
+PESMES,VALAY,Centre d'Intervention,25,nom reconnu
+AYNANS (LES),VILLERSEXEL,Centre d'Intervention,26,nom reconnu
+BOREY,VILLERSEXEL,Centre d'Intervention,26,nom reconnu
+ESPRELS,VILLERSEXEL,Centre d'Intervention,26,nom reconnu
+FALLON,VILLERSEXEL,Centre d'Intervention,26,nom reconnu
+TRAVES,SCEY-SUR-SAÔNE,Centre d'Intervention,27,nom reconnu
+CLAIREGOUTTE,RONCHAMP,Centre d'Intervention,28,nom reconnu

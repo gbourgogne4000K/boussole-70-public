@@ -1,0 +1,200 @@
+{
+  "version": "2026-10-14",
+  "lisez_moi": "Catalogue des indicateurs de Boussole 70. Chaque indicateur est défini une seule fois ici ; la fonction Python qui le calcule est dans calcul/indicateurs.py. Toute modification change la version et s'écrit dans docs/wiki-technique/03-indicateurs.md.",
+  "secret_statistique": {
+    "seuil": 11,
+    "regle": "Toute case qui repose sur moins de 11 interventions de secours à personne s'affiche « < 11 », dans tout affichage ou export qui sort du SDIS. Une seule fonction l'applique : masquer() dans calcul/indicateurs.py.",
+    "source": "Pratique du SNDS pour les données de santé"
+  },
+  "indicateurs": [
+    {
+      "id": "delai_decroche", "nom": "Délai de décroché", "famille": "Délais",
+      "definition": "Temps entre la présentation de l'appel à un opérateur du CTA et le décroché.",
+      "debut": "appels.date_presentation", "fin": "appels.date_decroche",
+      "compte": "Tous les appels décrochés.", "exclu": "Appels perdus (sans décroché).",
+      "source_definition": "Guide méthodologique SDACR 2020, p. 30-31 (DGSCGC)", "statut": "officielle",
+      "unite": "secondes", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement"], "secret": false, "fonction": "mesures_decroche"
+    },
+    {
+      "id": "delai_traitement_alerte", "nom": "Traitement de l'alerte", "famille": "Délais",
+      "definition": "Temps entre le décroché de l'opérateur et la diffusion de l'alerte au centre (décroché, écoute, analyse, décision, ordre).",
+      "debut": "appels.date_decroche (premier appel)", "fin": "appels.date_premiere_alerte",
+      "compte": "Premiers appels qui ont donné lieu à une intervention.", "exclu": "Appels suivants, appels sans suite.",
+      "source_definition": "Guide SDACR 2020 ; fiche INSIS de la DGSCGC (moyenne nationale 2024 : 2 min 31 s)", "statut": "officielle",
+      "unite": "secondes", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement"], "secret": false, "fonction": "mesures_traitement"
+    },
+    {
+      "id": "delai_depart", "nom": "Délai de départ", "famille": "Délais", "central": true,
+      "definition": "Temps entre l'alerte d'un centre par le CTA et le départ de son premier engin armé. C'est l'indicateur central : il mesure directement la disponibilité des volontaires.",
+      "debut": "engins_engages.date_alerte (première alerte du centre sur l'intervention)", "fin": "engins_engages.date_depart (premier engin du centre parti)",
+      "compte": "Chaque couple intervention et centre où un engin est parti ; médiane et 90e centile.", "exclu": "Centres alertés qui ne sont pas partis (voir départ non assuré).",
+      "source_definition": "Guide méthodologique SDACR 2020, p. 30-31", "statut": "officielle",
+      "unite": "minutes", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement", "zone", "centre", "demi_heure"], "secret": true, "fonction": "mesures_delai_depart"
+    },
+    {
+      "id": "delai_acheminement", "nom": "Délai d'acheminement", "famille": "Délais",
+      "definition": "Temps de route du premier engin arrivé : de son départ à son arrivée sur les lieux.",
+      "debut": "engins_engages.date_depart (premier engin arrivé)", "fin": "engins_engages.date_sur_lieux",
+      "compte": "Interventions avec au moins un engin arrivé.", "exclu": "Interventions sans arrivée sur les lieux.",
+      "source_definition": "Guide méthodologique SDACR 2020, p. 30-31", "statut": "officielle",
+      "unite": "minutes", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "mesures_acheminement"
+    },
+    {
+      "id": "delai_intervention", "nom": "Délai d'intervention (de l'appel à l'arrivée)", "famille": "Délais",
+      "definition": "Temps entre la présentation du premier appel et l'arrivée du premier engin : somme du décroché, du traitement, du départ et de l'acheminement.",
+      "debut": "appels.date_presentation (premier appel)", "fin": "interventions.date_premier_engin_sur_lieux",
+      "compte": "Interventions avec un premier appel et une arrivée.", "exclu": "Interventions sans appel enregistré ou sans arrivée.",
+      "source_definition": "Guide méthodologique SDACR 2020 (repère national 2024 : 14 min 46 s, DGSCGC)", "statut": "officielle",
+      "unite": "minutes", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "mesures_delai_intervention"
+    },
+    {
+      "id": "delai_alerte_arrivee", "nom": "Délai sur zone (de l'alerte à l'arrivée)", "famille": "Délais",
+      "definition": "Temps entre la première alerte et l'arrivée du premier engin, prompt secours compris. C'est le délai publié par le SDIS 70 (SDACR 2026 p. 70) et par la DGSCGC.",
+      "debut": "interventions.date_premiere_alerte", "fin": "interventions.date_premier_engin_sur_lieux",
+      "compte": "Secours à personne et incendies avec une arrivée (la « moyenne » du SDACR réunit les deux).", "exclu": "Interventions sans arrivée.",
+      "source_definition": "Fiche INSIS de la DGSCGC ; SDACR 2026 du SDIS 70, p. 70", "statut": "officielle",
+      "unite": "minutes", "sens": "plus_bas_mieux", "objectif": {"valeur": 12.27, "nature": "repere", "libelle": "repère national 2024 : 12 min 16 s (DGSCGC)"},
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "mesures_alerte_arrivee"
+    },
+    {
+      "id": "hors_delai", "nom": "Interventions hors délai", "famille": "Délais",
+      "definition": "Part des interventions dont le premier engin (prompt secours compris) arrive après le délai de référence du bassin de risque de la commune et de la nature (SDACR p. 70 : 12, 15 ou 20 min selon le cas).",
+      "debut": "interventions.date_premiere_alerte", "fin": "interventions.date_premier_engin_sur_lieux, comparé au délai de référence",
+      "compte": "Incendies, accidents de la circulation et secours à personne.", "exclu": "Carences ambulancières, relevages, opérations diverses (SDACR p. 70).",
+      "source_definition": "SDACR 2026 du SDIS 70, p. 70 (seuil de tolérance) ; bassins RI, RM, RF p. 69", "statut": "officielle",
+      "unite": "%", "sens": "plus_bas_mieux", "objectif": {"valeur": 15, "nature": "objectif", "libelle": "seuil de tolérance : 15 % au plus (SDACR p. 70)"},
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "mesures_hors_delai"
+    },
+    {
+      "id": "taux_atteinte", "nom": "Taux d'atteinte (délai et effectif)", "famille": "Délais",
+      "definition": "Part des interventions où l'engin de référence (VSAV en secours à personne, FPT ou CCF en incendie, VSR ou FPT en accident) arrive dans le délai de référence avec au moins son armement réglementaire.",
+      "debut": "interventions.date_premiere_alerte", "fin": "date_sur_lieux du premier engin de référence complet",
+      "compte": "Même périmètre que « hors délai ».", "exclu": "Carences, relevages, opérations diverses.",
+      "source_definition": "Erreichungsgrad (AGBF, Allemagne), FKS 2030 (Suisse), NFPA 1720 ; délais du SDACR p. 70", "statut": "proposition à valider",
+      "unite": "%", "sens": "plus_haut_mieux", "objectif": null,
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "mesures_atteinte"
+    },
+    {
+      "id": "depart_incomplet", "nom": "Départs incomplets", "famille": "Réponse des centres",
+      "definition": "Part des engins partis avec un effectif inférieur à leur armement réglementaire (ex. FPT à 4 au lieu de 6, VSAV à 2 au lieu de 3).",
+      "debut": "engins_engages.effectif_depart", "fin": "nomenclature_types_engins.armement_reglementaire",
+      "compte": "Engins partis.", "exclu": "Engins alertés non partis.",
+      "source_definition": "Champ ObSIS « effectif au départ » ; aucune définition nationale", "statut": "proposition à valider",
+      "unite": "%", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "mesures_depart_incomplet"
+    },
+    {
+      "id": "depart_non_assure", "nom": "Départs non assurés", "famille": "Réponse des centres",
+      "definition": "Part des engins alertés qui ne sont pas partis (faute d'effectif ou d'engin).",
+      "debut": "engins_engages.date_alerte", "fin": "engins_engages.date_depart vide",
+      "compte": "Engins alertés.", "exclu": "Rien.",
+      "source_definition": "« Occurrences de défaut », guide SDACR 2020, p. 21", "statut": "officielle",
+      "unite": "%", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "mesures_depart_non_assure"
+    },
+    {
+      "id": "non_reponse", "nom": "Non-réponse en 1er appel", "famille": "Réponse des centres",
+      "definition": "Part des interventions du secteur de 1er appel d'un centre pour lesquelles aucun engin de ce centre n'est parti : le moyen est venu d'un autre centre.",
+      "debut": "interventions.centre_premier_appel", "fin": "aucun engins_engages.date_depart pour ce centre",
+      "compte": "Interventions du secteur de 1er appel.", "exclu": "Opérations diverses et relevages (comme le tableau du SDACR p. 71).",
+      "source_definition": "SDACR 2026 du SDIS 70, p. 71 (définition locale à reprendre exactement avec le SDIS)", "statut": "proposition à valider",
+      "unite": "%", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "mesures_non_reponse"
+    },
+    {
+      "id": "premier_arrive_cpi", "nom": "Premier arrivé (CPI)", "famille": "Réponse des centres",
+      "definition": "Part des interventions de la commune d'un CPI où un engin de ce CPI arrive le premier.",
+      "debut": "interventions.commune_insee = commune du CPI", "fin": "premier engins_engages.date_sur_lieux",
+      "compte": "Interventions de la commune avec une arrivée.", "exclu": "Interventions sans arrivée.",
+      "source_definition": "SDACR 2021 du SDIS 70, p. 127-128", "statut": "officielle",
+      "unite": "%", "sens": "plus_haut_mieux", "objectif": null,
+      "maille": ["centre"], "secret": true, "fonction": "mesures_premier_arrive_cpi"
+    },
+    {
+      "id": "poj_realise", "nom": "Potentiel réalisé (POJ)", "famille": "Disponibilité",
+      "definition": "Nombre moyen de pompiers déclarés disponibles (garde ou astreinte) : de jour (7 h - 19 h) et de nuit (19 h - 7 h).",
+      "debut": "plannings.date_debut", "fin": "plannings.date_fin",
+      "compte": "Chaque demi-heure de la période, effectif déclaré.", "exclu": "Agents engagés en intervention : ils restent comptés (disponibilité déclarée).",
+      "source_definition": "Guide SDACR 2020 (couverture opérationnelle) ; plannings ObSIS", "statut": "officielle",
+      "unite": "pompiers", "sens": "plus_haut_mieux", "objectif": {"valeur": null, "nature": "objectif", "libelle": "effectif opérationnel de référence (EOR) de chaque centre, SDACR p. 75"},
+      "maille": ["departement", "zone", "centre", "demi_heure"], "secret": false, "fonction": "effectif_declare"
+    },
+    {
+      "id": "engin_armable", "nom": "Engin armable (VSAV, FPT)", "famille": "Disponibilité",
+      "definition": "Part du temps où l'effectif déclaré atteint l'armement minimal d'un VSAV (3) ou d'un FPT (4).",
+      "debut": "plannings", "fin": "plannings",
+      "compte": "Demi-heures de la période.", "exclu": "Rien.",
+      "source_definition": "« Appliance availability » des services anglais ; armabilité du SDACR 2026 p. 78", "statut": "officielle",
+      "unite": "%", "sens": "plus_haut_mieux", "objectif": null,
+      "maille": ["departement", "zone", "centre", "demi_heure"], "secret": false, "fonction": "armable"
+    },
+    {
+      "id": "rupture_prevue", "nom": "Rupture prévue (J+1, J+7)", "famille": "Disponibilité",
+      "definition": "Demi-heures à venir où l'effectif déjà déclaré est inférieur à l'armement minimal d'un engin du centre : l'engin ne pourra pas partir si personne ne se déclare.",
+      "debut": "date d'extraction", "fin": "date d'extraction + 24 h (J+1) ou + 7 jours (J+7)",
+      "compte": "Créneaux futurs, par centre et par type d'engin.", "exclu": "Types d'engins que le centre n'a jamais engagés ; véhicules de premier secours des CPI (la rupture porte sur les VSAV et les FPT).",
+      "source_definition": "Proposition : aucun outil du marché ne la calcule", "statut": "proposition à valider",
+      "unite": "créneaux", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["centre", "demi_heure"], "secret": false, "fonction": "ruptures_prevues"
+    },
+    {
+      "id": "equite_tranches", "nom": "Heures déclarées par volontaire", "famille": "Équité des volontaires",
+      "definition": "Répartition des volontaires par tranches de 200 heures de disponibilité déclarée (garde et astreinte) sur la période, avec la part des heures de chaque tranche.",
+      "debut": "plannings.date_debut", "fin": "plannings.date_fin",
+      "compte": "Sapeurs-pompiers volontaires (SPV).", "exclu": "Professionnels (SPP).",
+      "source_definition": "Rapport IGA-IGSC 2023 sur l'activité des SPV", "statut": "officielle",
+      "unite": "volontaires", "sens": "neutre", "objectif": null,
+      "maille": ["departement", "centre"], "secret": false, "fonction": "equite"
+    },
+    {
+      "id": "equite_top10", "nom": "Part assurée par les 10 % les plus présents", "famille": "Équité des volontaires",
+      "definition": "Part des heures déclarées assurée par les 10 % de volontaires qui en déclarent le plus.",
+      "debut": "plannings", "fin": "plannings",
+      "compte": "SPV.", "exclu": "SPP.",
+      "source_definition": "Rapport IGA-IGSC 2023 (9 % des SPV font 32 % de la garde postée)", "statut": "officielle",
+      "unite": "%", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement", "centre"], "secret": false, "fonction": "equite"
+    },
+    {
+      "id": "equite_600h", "nom": "Volontaires au-dessus de 600 h", "famille": "Équité des volontaires",
+      "definition": "Nombre de volontaires au-dessus de 600 heures de garde postée sur l'année (plafond recommandé), et au-dessus de 600 heures toutes disponibilités confondues.",
+      "debut": "plannings", "fin": "plannings",
+      "compte": "SPV.", "exclu": "SPP.",
+      "source_definition": "Rapport IGA-IGSC 2023 (plafond d'environ 600 h de garde par an)", "statut": "officielle",
+      "unite": "volontaires", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement", "centre"], "secret": false, "fonction": "equite"
+    },
+    {
+      "id": "carences", "nom": "Carences ambulancières", "famille": "Activité",
+      "definition": "Interventions marquées « carence » : le SDIS remplace un transporteur sanitaire privé indisponible.",
+      "debut": "interventions.indicateur_carence = O", "fin": "",
+      "compte": "Interventions.", "exclu": "Rien.",
+      "source_definition": "Drapeau ObSIS « carence » ; SDACR 2026 p. 100-101", "statut": "officielle",
+      "unite": "interventions", "sens": "plus_bas_mieux", "objectif": {"valeur": 1408, "nature": "deduit", "libelle": "objectif ARS déduit : le SDACR p. 101 dit que 2025 (1 774) le dépasse de 26 %"},
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "comptes_activite"
+    },
+    {
+      "id": "relevages", "nom": "Relevages", "famille": "Activité",
+      "definition": "Interventions de relevage de personne (nature locale marquée « relevage »).",
+      "debut": "nomenclature_natures.relevage = O", "fin": "",
+      "compte": "Interventions.", "exclu": "Rien.",
+      "source_definition": "SDACR 2026 p. 102", "statut": "officielle",
+      "unite": "interventions", "sens": "plus_bas_mieux", "objectif": null,
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "comptes_activite"
+    },
+    {
+      "id": "duree_engagement", "nom": "Durée d'engagement", "famille": "Activité",
+      "definition": "Temps entre l'alerte d'un engin et son retour disponible.",
+      "debut": "engins_engages.date_alerte", "fin": "engins_engages.date_retour_dispo",
+      "compte": "Engins partis.", "exclu": "Engins non partis.",
+      "source_definition": "Champs ObSIS ; SDACR 2026 p. 69 (durée moyenne par type)", "statut": "officielle",
+      "unite": "minutes", "sens": "neutre", "objectif": null,
+      "maille": ["departement", "zone", "centre"], "secret": true, "fonction": "mesures_duree_engagement"
+    }
+  ]
+}

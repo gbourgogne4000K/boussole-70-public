@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Boussole 70 · Guichet des CPI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="./cpi.css" />
+  </head>
+  <body>
+    <!-- Barre commune aux pages : les trois outils, la carte en premier. -->
+    <nav class="barre-outils" aria-label="Outils de Boussole 70">
+      <a class="marque" href="../accueil/">Boussole 70</a>
+      <a class="outil-lien" href="../carte/">Carte de couverture</a>
+      <a class="outil-lien" href="../indicateurs/">Indicateurs par centre</a>
+      <a class="outil-lien" href="../cpi/" aria-current="page">Guichet des CPI</a>
+      <a class="secondaire" href="../demarche/">Notre démarche</a>
+      <a class="secondaire" href="../methode/">Méthodologie</a>
+    </nav>
+    <!-- Bandeau permanent : ce qui est réel et ce qui est fictif. -->
+    <div class="bandeau-demo" id="bandeau-demo" role="note">
+      DÉMONSTRATION : données fictives, sauf noms, positions, conventions et contrôles 2025 publiés
+    </div>
+
+    <header class="entete">
+      <div class="titre">
+        <strong>Boussole 70</strong>
+        <span>Guichet des CPI</span>
+      </div>
+
+    </header>
+
+    <!-- Choix de l'identité. Dans la vraie version : lien magique par courriel, puis code à 6 chiffres. -->
+    <section class="connexion" aria-labelledby="titre-connexion">
+      <div class="connexion-tete">
+        <h2 id="titre-connexion">Se connecter en tant que</h2>
+        <span class="badge-demo" id="badge-connexion">DÉMONSTRATION : pas de vraie connexion</span>
+      </div>
+      <div class="connexion-champs">
+        <label>Rôle
+          <select id="role">
+            <option value="">Choisir…</option>
+            <option value="maire">Maire de la commune</option>
+            <option value="chef">Chef de corps du CPI</option>
+            <option value="compagnie">Chef de compagnie (centre de rattachement)</option>
+            <option value="direction">Direction du SDIS</option>
+            <option value="admin">Administrateur technique</option>
+          </select>
+        </label>
+        <label id="champ-perimetre" hidden><span id="etiquette-perimetre">CPI</span>
+          <select id="perimetre"></select>
+        </label>
+        <button type="button" class="bouton" id="entrer" disabled>Entrer</button>
+      </div>
+      <p class="identite" id="identite" aria-live="polite">Personne n'est connecté.</p>
+    </section>
+
+    <main class="page" id="contenu" aria-live="polite">
+      <section class="accueil">
+        <h1>Un espace par CPI, pour le maire, le chef de corps et le SDIS</h1>
+        <p>Le guichet réunit ce qui est aujourd'hui éparpillé : effectif, aptitudes, manœuvres, contrôles du SDIS et plan d'action,
+          équipement, vacations versées, interventions, documents. Chacun ne voit que ce qui le concerne, et chaque consultation
+          d'une fiche de pompier est notée dans un journal que le maire peut lire.</p>
+        <p>Choisissez une identité ci-dessus pour essayer. Les comptes sont fictifs ; aucune connexion n'est vérifiée.</p>
+      </section>
+    </main>
+
+    <!-- Fenêtre maison (jamais de popup du navigateur). Le contenu est posé par cpi.ts. -->
+    <dialog class="modale" id="modale" aria-labelledby="modale-titre">
+      <button type="button" class="fermer-modale" id="fermer-modale" aria-label="Fermer">×</button>
+      <div class="modale-corps" id="modale-corps"></div>
+    </dialog>
+
+    <script type="module" src="./cpi.ts"></script>
+  </body>
+</html>

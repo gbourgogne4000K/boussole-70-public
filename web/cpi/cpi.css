@@ -1,0 +1,155 @@
+/* Guichet des CPI. Reprend le thème commun (web/shared/theme.css) et l'en-tête de la carte. */
+
+:root {
+  /* Couleurs du contrôle du SDIS, toujours accompagnées de leur nom (jamais la couleur seule). */
+  --ctrl-vert: #2e7d32;
+  --ctrl-orange: #d17a00;
+  --ctrl-rouge: #c62828;
+  --ctrl-jaune: #e0b400;
+  --ctrl-gris: #8a8983;
+  --ctrl-vide: #ffffff;
+  --pastille-vert-fond: #e3f1e4; --pastille-vert-encre: #1b5e20;
+  --pastille-orange-fond: #fdecd2; --pastille-orange-encre: #7a4500;
+  --pastille-rouge-fond: #fbe0e0; --pastille-rouge-encre: #8a1c1c;
+  --pastille-jaune-fond: #fbf3cc; --pastille-jaune-encre: #5e4b00;
+  --pastille-gris-fond: #ecebe7; --pastille-gris-encre: #45443f;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    --pastille-vert-fond: #173a1a; --pastille-vert-encre: #a8dcaa;
+    --pastille-orange-fond: #3d2a0c; --pastille-orange-encre: #f5c983;
+    --pastille-rouge-fond: #3d1515; --pastille-rouge-encre: #f3b0b0;
+    --pastille-jaune-fond: #383010; --pastille-jaune-encre: #ecd77a;
+    --pastille-gris-fond: #2c2c2a; --pastille-gris-encre: #c3c2b7;
+  }
+}
+:root[data-theme="dark"] {
+  --pastille-vert-fond: #173a1a; --pastille-vert-encre: #a8dcaa;
+  --pastille-orange-fond: #3d2a0c; --pastille-orange-encre: #f5c983;
+  --pastille-rouge-fond: #3d1515; --pastille-rouge-encre: #f3b0b0;
+  --pastille-jaune-fond: #383010; --pastille-jaune-encre: #ecd77a;
+  --pastille-gris-fond: #2c2c2a; --pastille-gris-encre: #c3c2b7;
+}
+
+body { overflow-x: hidden; }
+a { color: var(--accent); }
+
+/* Bandeau permanent « démonstration », collé en haut même en faisant défiler. */
+.bandeau-demo {
+  position: sticky; top: 0; z-index: 10; background: var(--simule-fond); color: var(--simule-encre);
+  font-size: 13px; font-weight: 600; text-align: center; padding: 6px 16px; border-bottom: 1px solid var(--bordure);
+}
+
+.entete { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 8px 16px; background: var(--surface); border-bottom: 1px solid var(--bordure); }
+.titre { display: flex; flex-direction: column; }
+.titre span { color: var(--encre-2); font-size: 13px; }
+.liens { margin-left: auto; display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; }
+
+/* Choix de l'identité de démonstration */
+.connexion { background: var(--surface-2); border-bottom: 1px solid var(--bordure); padding: 10px 16px; }
+.connexion-tete { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.connexion h2 { font-size: 15px; margin: 0; }
+.badge-demo { background: var(--simule-fond); color: var(--simule-encre); border-radius: 6px; padding: 2px 8px; font-size: 12px; font-weight: 600; }
+.connexion-champs { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; }
+.connexion-champs label { display: flex; flex-direction: column; font-size: 13px; color: var(--encre-2); gap: 2px; min-width: 0; }
+.connexion select, .champ select { padding: 6px; border: 1px solid var(--bordure); border-radius: 6px; background: var(--surface); max-width: 100%; }
+.connexion select { min-width: 220px; }
+.connexion .bouton:disabled { opacity: 0.5; cursor: default; }
+.identite { margin: 6px 0 0; font-size: 13px; }
+
+/* Contenu */
+.page { max-width: 1040px; margin: 0 auto; padding: 16px; outline: none; }
+.page h1 { font-size: 24px; margin: 6px 0 4px; }
+.page h2 { font-size: 18px; margin: 26px 0 8px; }
+.page h3 { font-size: 15px; margin: 16px 0 6px; color: var(--encre-2); }
+.chapeau { font-size: 15.5px; }
+.sous-titre { color: var(--encre-2); margin: 0 0 12px; }
+.note { font-size: 13px; color: var(--encre-muette); }
+.source { font-size: 12.5px; color: var(--encre-muette); }
+.retour { margin: 0; font-size: 14px; }
+.encadre { background: var(--alerte-fond); color: var(--alerte-encre); border-radius: 8px; padding: 8px 12px; font-size: 14px; }
+.accueil { max-width: 720px; }
+.refus { max-width: 640px; }
+.erreur { color: var(--ctrl-rouge); }
+
+/* Onglets du dossier : ils passent à la ligne, jamais de défilement horizontal. */
+.onglets-cpi { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 4px; border-bottom: 1px solid var(--trait); padding-bottom: 8px; }
+.onglets-cpi a { padding: 6px 12px; border: 1px solid var(--bordure); border-radius: 18px; text-decoration: none; color: var(--encre); background: var(--surface); font-size: 14px; }
+.onglets-cpi a[aria-current="page"] { background: var(--accent); color: var(--accent-encre); border-color: var(--accent); }
+
+/* Tuiles du tableau de bord */
+.tuiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.tuile { background: var(--surface); border: 1px solid var(--bordure); border-radius: 10px; padding: 10px 12px; }
+.tuile h2 { font-size: 13.5px; margin: 0 0 6px; color: var(--encre-2); font-weight: 600; }
+.tuile p { margin: 4px 0; }
+.grand { font-size: 28px; font-weight: 700; margin: 0; }
+
+/* Étiquettes de nature : publié, fictif, déduit */
+.nature { display: inline-block; font-size: 11px; font-weight: 600; border-radius: 4px; padding: 0 5px; vertical-align: 1px; white-space: nowrap; }
+.nature-publie { background: var(--pastille-vert-fond); color: var(--pastille-vert-encre); }
+.nature-fictif { background: var(--simule-fond); color: var(--simule-encre); }
+.nature-deduit { background: var(--pastille-gris-fond); color: var(--pastille-gris-encre); }
+
+/* Pastilles de couleur (contrôle, état). */
+.pastille { display: inline-block; border-radius: 12px; padding: 1px 9px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.pastille::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; background: currentColor; }
+.p-vert { background: var(--pastille-vert-fond); color: var(--pastille-vert-encre); }
+.p-orange { background: var(--pastille-orange-fond); color: var(--pastille-orange-encre); }
+.p-rouge { background: var(--pastille-rouge-fond); color: var(--pastille-rouge-encre); }
+.p-jaune { background: var(--pastille-jaune-fond); color: var(--pastille-jaune-encre); }
+.p-non-controle { background: var(--pastille-gris-fond); color: var(--pastille-gris-encre); }
+.p-non-publie { background: var(--surface); color: var(--encre-2); border: 1px dashed var(--bordure); }
+.p-non-publie::before { background: transparent; border: 1px solid currentColor; }
+.resume { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.legende { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+
+/* Tableaux : aucun mot coupé, texte aligné à gauche, chiffres alignés. */
+.t { margin: 6px 0 10px; font-size: 14px; }
+.t th, .t td { text-align: left; overflow-wrap: normal; word-break: normal; hyphens: manual; }
+.t th { font-size: 13px; }
+.t .lien { padding: 0; text-align: left; }
+.t code { font-size: 12px; }
+.en-retard td:first-child { color: var(--ctrl-rouge); }
+.fichier { font-size: 13px; }
+.barre { display: inline-block; height: 10px; width: var(--l); min-width: 2px; max-width: 100%; background: var(--serie-1); border-radius: 2px; }
+.t.mois td:last-child, .t.mois th:last-child { width: 50%; }
+code.empreinte { display: block; word-break: break-all; font-size: 12px; } /* une empreinte n'est pas un mot : elle peut passer à la ligne */
+.chaine { border-radius: 8px; padding: 8px 12px; font-weight: 600; }
+.chaine-ok { background: var(--pastille-vert-fond); color: var(--pastille-vert-encre); }
+.chaine-ko { background: var(--pastille-rouge-fond); color: var(--pastille-rouge-encre); }
+
+/* Vue SDIS */
+.carte-cpi { height: 440px; border: 1px solid var(--bordure); border-radius: 10px; overflow: hidden; margin: 8px 0; }
+.actions-sdis { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; margin: 10px 0 14px; }
+.champ { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; color: var(--encre-2); margin: 6px 0; flex-wrap: wrap; }
+.case { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; }
+
+/* Fenêtres */
+dl.fiche { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; }
+dl.fiche dt { color: var(--encre-2); font-weight: 600; }
+dl.fiche dd { margin: 0; }
+.formulaire { display: grid; gap: 10px; }
+.formulaire label { display: grid; gap: 2px; font-size: 14px; }
+.formulaire input { padding: 6px; border: 1px solid var(--bordure); border-radius: 6px; background: var(--surface); }
+
+/* ---------- Téléphone : les tableaux deviennent des fiches, une cellule par ligne avec son intitulé. ---------- */
+@media (max-width: 640px) {
+  .page { padding: 12px; }
+  .page h1 { font-size: 21px; }
+  .liens { margin-left: 0; gap: 12px; }
+  .connexion select { min-width: 0; width: 100%; }
+  .connexion-champs label { flex: 1 1 100%; }
+  .t, .t thead, .t tbody, .t tr, .t td, .t th { display: block; width: auto; }
+  .t thead { display: none; }
+  .t tr { border-bottom: 1px solid var(--trait); padding: 6px 0; }
+  .t td { border: 0; padding: 2px 0; display: grid; grid-template-columns: minmax(96px, 38%) 1fr; gap: 8px; }
+  .t td::before { content: attr(data-l); color: var(--encre-muette); font-size: 12.5px; }
+  .t td[data-l=""] { grid-template-columns: 1fr; }
+  .t td[data-l=""]::before { display: none; }
+  .t td:first-child { font-weight: 600; }
+  .t.mois td:last-child { width: auto; }
+  .carte-cpi { height: 320px; }
+  dl.fiche { grid-template-columns: 1fr; gap: 0; }
+  dl.fiche dd { margin-bottom: 8px; }
+  .modale-corps { padding: 16px; }
+}

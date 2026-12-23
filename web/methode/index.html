@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Boussole 70 · Méthodologie</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="./methode.css" />
+  </head>
+  <body>
+    <!-- Barre commune aux pages : les trois outils, la carte en premier. -->
+    <nav class="barre-outils" aria-label="Outils de Boussole 70">
+      <a class="marque" href="../accueil/">Boussole 70</a>
+      <a class="outil-lien" href="../carte/">Carte de couverture</a>
+      <a class="outil-lien" href="../indicateurs/">Indicateurs par centre</a>
+      <a class="outil-lien" href="../cpi/">Guichet des CPI</a>
+      <a class="secondaire" href="../demarche/">Notre démarche</a>
+      <a class="secondaire" href="../methode/" aria-current="page">Méthodologie</a>
+    </nav>
+    <main class="page">
+      <p id="retour"><a href="../carte/">← Retour à la carte de couverture</a></p>
+      <h1>Méthodologie et sources des données</h1>
+      <p class="chapeau">Boussole 70 est un <strong>modèle</strong> construit uniquement sur des données publiques. Il ne mesure rien :
+        il reconstruit, à partir de ce que le SDIS 70 et l'État publient, ce qui se passe probablement. Cette page explique
+        chaque calcul, chaque hypothèse et l'origine de chaque information. <span id="date-calcul"></span></p>
+
+      <nav class="sommaire" aria-label="Sommaire">
+        <a href="#outils">Les outils</a> · <a href="#couverture">Couverture</a> · <a href="#scenarios">Scénarios</a> ·
+        <a href="#tache">Tache d'huile</a> · <a href="#intervention">Intervention</a> · <a href="#secteurs">Secteurs</a> ·
+        <a href="#hypotheses">Hypothèses</a> · <a href="#controles">Contrôles</a> · <a href="#limites">Limites</a> ·
+        <a href="#sources">Origine des informations</a>
+      </nav>
+
+      <section id="outils">
+        <h2>Les outils</h2>
+        <ul>
+          <li><strong>Couverture</strong> : pour chaque carreau habité de 200 m et chaque demi-heure de la semaine, la probabilité qu'un premier engin arrive en moins de 10, 15 ou 20 minutes.</li>
+          <li><strong>Scénarios</strong> : fermer, renforcer, ajouter ou fusionner des centres et mesurer le gain ou la perte de population couverte.</li>
+          <li><strong>Tache d'huile</strong> : des engins partent d'un ou plusieurs centres ; chaque route et chaque adresse reçoit son délai depuis l'appel.</li>
+          <li><strong>Intervention</strong> : une adresse, un ou plusieurs centres ; le déroulé minute par minute, de l'appel à l'arrivée, avec les engins qui roulent sur le vrai trajet.</li>
+          <li><strong>Secteurs</strong> : quel centre couvre quelle commune, d'après le plan de déploiement officiel, comparé à un découpage par la distance et par le délai réel.</li>
+        </ul>
+      </section>
+
+      <section id="couverture">
+        <h2>Couverture des secours</h2>
+        <ol>
+          <li><strong>Où vivent les gens</strong> : les carreaux de 200 m de l'INSEE (Filosofi 2021), 13 389 carreaux habités en Haute-Saône. Un endroit sans habitant n'a pas de carreau, donc pas de couleur.</li>
+          <li><strong>Temps de route</strong> : plus court chemin sur le réseau routier OpenStreetMap, avec une vitesse par type de route, pour un véhicule léger (VSAV) et un poids lourd (FPT, environ 25 % plus lent sur le réseau secondaire, méthode du SDIS 71).</li>
+          <li><strong>Délai de départ</strong> : le temps que l'équipe parte de la caserne. 2 minutes pour une équipe de professionnels de garde, 8 minutes pour des volontaires d'astreinte, 10 minutes pour un CPI. Les deux premières valeurs viennent des SDACR d'autres SDIS ; celle des CPI et celle des casernes voisines (8 minutes) sont des hypothèses. Le règlement opérationnel du SDIS 70 (article 20) fixe aux volontaires un objectif de 10 minutes au plus (environ 7 minutes pour rejoindre le centre, 3 minutes d'habillage) : les 8 minutes sont une moyenne sous cet objectif.</li>
+          <li><strong>Disponibilité</strong> : pour les 28 centres du corps départemental, le SDACR publie, demi-heure par demi-heure, l'effectif moyen disponible et la part du temps sans personne. On en déduit la probabilité d'avoir l'équipage minimum du règlement opérationnel (article 16 et annexe 2) : 3 pompiers pour un VSAV ou un engin de secours routier, 4 pour le premier engin pompe d'un petit feu, 6 pour un feu d'habitation, 2 pour un VTU, avec une loi statistique qui reproduit exactement ces deux chiffres. Pour les CPI, sans chiffre par CPI, on répartit la « quarantaine de pompiers disponibles chaque jour » du SDACR au prorata des effectifs.</li>
+          <li><strong>Chaîne d'alerte</strong> : le premier appelé est le centre de 1er appel que le plan de déploiement officiel désigne pour la commune et le type d'intervention (règlement opérationnel du SDIS 70, annexe 4, version du 15/07/2024). Pour les communes dont le plan n'a pas pu être lu, ou quand il désigne un centre d'un autre département, c'est le centre du SDIS 70 le plus rapide. S'il ne part pas, le CTA engage en second appel les moyens les plus rapides, tous en même temps (le SIOP, SDACR p. 78) : ils arrivent avec 6 minutes de retard. Si le premier appelé est un centre principal avec son équipe de garde, son engin est déjà dehors et le CTA le sait : le second appel part sans attendre.</li>
+          <li><strong>CPI</strong> : ils partent en prompt secours <em>en même temps</em> que le premier appelé et ne retardent jamais personne (premiers appelés seulement quand le plan les désigne). Dans la simulation d'intervention, c'est le CPI conventionné pour la commune selon le plan qui part. Disponibilité : hypothèse uniforme, la même à toute heure, faute de chiffre par CPI.</li>
+          <li><strong>Casernes des départements voisins</strong> : seuls les centres d'incendie et de secours nommés dans OpenStreetMap à moins de 30 km (ni pompiers d'aéroport, ni CPI, ni site fermé). Demandées de CTA à CTA, elles sont toujours en second appel.</li>
+          <li><strong>Réglage des 6 minutes</strong> : choisies entre 2 et 6 minutes, durées plausibles pour constater une absence de réponse, pour approcher les 89,68 % d'interventions incendie et secours à personne en moins de 20 minutes (SDACR p. 59). Depuis le 21/10/2026 (premier appelé selon le plan officiel), le modèle donne 89,86 % sans nouveau réglage.</li>
+          <li><strong>Disponibilité des centres de volontaires</strong> : l'effectif inscrit comme disponible (SDACR p. 75-77) donnait environ deux fois trop de « personne ne répond », car des volontaires non inscrits répondent au bip. Chaque centre de volontaires est donc calé sur son taux réel d'opérations non assurées au premier appel, publié par le SDIS (SDACR 2026 p. 71 ; le tableau ne donne pas l'année, la page voisine porte sur 2021-2025). Ce taux compte aussi les centres déjà partis sur une autre opération : le modèle reste donc plutôt pessimiste, en gardant la forme heure par heure du SDACR. Exemple : Fretigney, 12,7 % de non-réponse sur l'année.</li>
+          <li><strong>Résultat</strong> : la probabilité qu'au moins un centre arrive avant le seuil, en supposant les centres indépendants les uns des autres.</li>
+        </ol>
+        <p><strong>Lire les seuils</strong> : 10, 15 et 20 minutes se cumulent. « 20 min » donne la chance d'être atteint en <em>moins de</em> 20 minutes,
+          ce qui comprend tout ce qui arrive avant 10 et 15 minutes : la carte devient plus bleue quand le seuil s'allonge. La vue <strong>« Délai »</strong>
+          donne au contraire la tranche d'arrivée (0-10, 10-15, 15-20 min…) : le délai médian, c'est-à-dire celui qu'on a une chance sur deux de battre.</p>
+        <p><strong>Sur téléphone</strong>, quand tout le département est visible, chaque commune prend la moyenne de ses carreaux pondérée par la population ;
+          les carreaux de 200 m reviennent en zoomant.</p>
+      </section>
+
+      <section id="scenarios">
+        <h2>Scénarios</h2>
+        <p>Même calcul que la carte, refait dans le navigateur avec les modifications demandées. Un test automatique vérifie que, sans modification, le simulateur retrouve exactement la carte. Une fusion de CPI additionne les pompiers disponibles des deux CPI.</p>
+      </section>
+
+      <section id="tache">
+        <h2>Tache d'huile</h2>
+        <p>Les engins partent de chaque centre choisi à l'instant où ils peuvent rouler (traitement de l'alerte + délai de départ du centre) et avancent sur toutes les routes. Chaque route et chaque adresse de la Base Adresse Nationale (130 687 adresses) prend l'instant du premier engin arrivé. C'est le <strong>meilleur cas</strong> : chaque centre est supposé avoir l'équipage.</p>
+      </section>
+
+      <section id="intervention">
+        <h2>Simulation d'intervention</h2>
+        <ul>
+          <li><strong>Trajet</strong> : calculé dans le navigateur sur un réseau qui tient compte des contraintes physiques déclarées dans OpenStreetMap : hauteurs, poids et largeurs maximales et interdictions aux poids lourds (contournées par un FPT), plots et chaînes (infranchissables), barrières (+60 s), passages à niveau (+20 s), feux (+5 s), stops (+3 s), ralentisseurs, gués, chemins non revêtus (plus lents).</li>
+          <li><strong>Étapes</strong> : décroché, questionnement de l'appelant et décision (2 min 13 s au total, statistiques nationales pour le SDIS 70 ; la répartition est supposée), bips, rassemblement des pompiers, habillage et départ, trajet.</li>
+          <li><strong>Chaîne d'alerte</strong> : un déroulé tiré au sort. Le premier appelé part avec sa probabilité d'avoir l'équipage à cette heure. Sinon, 6 minutes plus tard (aussitôt pour un centre principal de garde), les suivants sont alertés ensemble ; le premier d'entre eux qui a l'équipage arrive le premier. Même règle que la carte. « Rejouer » tire un autre déroulé.</li>
+          <li><strong>Prompt secours</strong> : le CPI de la commune peut partir en même temps. Le CPI retenu est celui de la commune de l'adresse (pour un CPI intercommunal, seulement sa commune siège : limite connue). Hypothèse : un CPI classé « rouge » au contrôle 2025 (délibération CA-2025-71, « véhicule à remplacer ») n'est pas engagé sur un feu, mais peut partir en secours à personne.</li>
+          <li><strong>Couverture pendant l'intervention</strong> : les engins partis sont indisponibles pendant la durée moyenne publiée (102 minutes pour un secours à personne ; 193 minutes, durée publiée d'un feu de bâtiment, appliquée à toute intervention incendie).</li>
+        </ul>
+      </section>
+
+      <section id="secteurs">
+        <h2>Secteurs de premier appel</h2>
+        <p><strong>Plan officiel</strong> : le centre de 1er appel en secours à personne de chaque commune, d'après le règlement opérationnel du SDIS 70 (annexe 4, version consolidée au 15/07/2024), lu par reconnaissance de texte (494 communes lisibles sur 536). C'est lui que la carte utilise depuis le 21/10/2026.</p>
+        <p><strong>Secteurs déduits</strong> (calculés avant d'avoir le plan, gardés pour comparaison : 81 % des communes concordent) : chaque commune est rattachée au centre du corps départemental le plus proche (proximité) ou le plus rapide en semaine à 14 h, délai de départ compris (délai réel). Le résultat est comparé à la population des secteurs publiée sur sdis70.fr (écart médian entre les deux).</p>
+      </section>
+
+      <section id="hypotheses">
+        <h2>Hypothèses, avec leur source</h2>
+        <div id="table-hypotheses"><p class="note">Chargement…</p></div>
+      </section>
+
+      <section id="controles">
+        <h2>Le modèle retrouve-t-il les chiffres du SDIS ?</h2>
+        <div id="table-controles"><p class="note">Chargement…</p></div>
+        <p class="note">« Calage » : un réglage du modèle a été fait sur ce chiffre ; il ne compte pas comme une preuve. « Preuve » : chiffre que le modèle n'a pas utilisé.</p>
+      </section>
+
+      <section id="limites">
+        <h2>Limites</h2>
+        <ul>
+          <li><strong>Temps de route non calés</strong> sur les temps réels du SDIS : la vitesse ne baisse pas dans la traversée des villages. C'est la principale raison pour laquelle le modèle est un peu optimiste. Dix trajets réels du SDIS suffiraient pour un premier calage. Le calculateur d'itinéraires de l'IGN ne peut pas servir de référence : il est très lent (Vesoul-Lure en 42 minutes).</li>
+          <li><strong>Incendie</strong> : point faible du modèle. Il ne connaît qu'un engin pompe (FPT, FPTSR ou CCR) armé à 4 pompiers, pas les départs réglementaires (engin pompe, échelle, chef de groupe) : son délai moyen est trop court d'environ 2 minutes.</li>
+          <li><strong>Simultanéité</strong> : la carte suppose les centres libres. Deux interventions en même temps sur un même secteur ne sont simulées que dans l'onglet Intervention (« Couverture pendant cette intervention »).</li>
+          <li><strong>Deux calculs de route</strong> : la carte et les scénarios utilisent une matrice de temps à la minute ; la tache d'huile et l'intervention, un réseau plus fin avec les contraintes physiques. Les temps peuvent différer d'une minute ou deux pour une même adresse.</li>
+          <li><strong>Point de départ du temps</strong> : la carte compte depuis le déclenchement de l'alerte, comme le SDACR ; la tache d'huile et l'intervention comptent depuis l'appel (2 min 13 s de traitement en plus).</li>
+          <li>Délais de départ, nombre d'engins par centre et répartition des étapes de l'appel : hypothèses publiques, à remplacer par les données réelles.</li>
+          <li>Disponibilité des CPI : une seule information publique pour les 60 CPI.</li>
+          <li>Pentes non déclarées, trafic, météo et position réelle des engins : non pris en compte.</li>
+          <li>Le SDACR 2026 est un document de travail ; il se contredit sur certains chiffres (59 ou 60 CPI, effectifs).</li>
+        </ul>
+      </section>
+
+      <section id="sources">
+        <h2>Origine des informations (README)</h2>
+        <p>Toutes les données sont publiques. Aucune information interne du SDIS n'est utilisée.</p>
+        <table>
+          <thead><tr><th>Source</th><th>Utilisée pour</th><th>Référence</th><th>Licence</th></tr></thead>
+          <tbody>
+            <tr><td>SDACR 2026 du SDIS 70, document de travail du 18/06/2026</td><td>Disponibilité par centre et par demi-heure (p. 75-77), non-réponses (p. 71), délais moyens (p. 70), objectifs (p. 59, 70), durées d'intervention (p. 69), gardes (p. 40), CPI (p. 51-54, 78), parc d'engins (p. 42-43), carences (p. 100-101)</td><td><a href="https://www.sdis70.fr/sdacr-2026-document-de-travail-18-juin-2026.pdf">sdis70.fr</a></td><td>Document public</td></tr>
+            <tr><td>Délibération CA-2025-71 du SDIS 70 (08/12/2025)</td><td>Contrôle 2025 des 34 CPI (vert, orange, rouge), véhicules mis à disposition</td><td><a href="https://www.sdis70.fr/ca-2025-71-bilan-etape-soutien-cpi-adaptation-convention-modalites-concours-sdis-cpi.pdf">sdis70.fr</a></td><td>Acte public</td></tr>
+            <tr><td>Délibération B-2025-16 du SDIS 70 (16/04/2025)</td><td>Engins réformés des centres et proposés aux CPI</td><td><a href="https://www.sdis70.fr/b-2025-16-affectation-engins-materiels-cpi.pdf">sdis70.fr</a></td><td>Acte public</td></tr>
+            <tr><td>Fiches des centres, sdis70.fr</td><td>Population et nombre de communes des secteurs de premier appel (comparaison)</td><td>sdis70.fr, pages « les centres »</td><td>Site public</td></tr>
+            <tr><td>INSEE, Filosofi 2021, carreaux de 200 m</td><td>Population par carreau, plus de 65 ans</td><td>insee.fr</td><td>Licence Ouverte</td></tr>
+            <tr><td>geo.api.gouv.fr</td><td>Communes, contours, population, mairies</td><td>geo.api.gouv.fr</td><td>Licence Ouverte</td></tr>
+            <tr><td>Base Adresse Nationale</td><td>130 687 adresses de la Haute-Saône</td><td><a href="https://adresse.data.gouv.fr">adresse.data.gouv.fr</a></td><td>Licence Ouverte</td></tr>
+            <tr><td>OpenStreetMap (extraits Geofabrik, octobre 2026)</td><td>Réseau routier, contraintes physiques, casernes des départements voisins</td><td><a href="https://www.openstreetmap.org">openstreetmap.org</a></td><td>ODbL, © contributeurs OpenStreetMap</td></tr>
+            <tr><td>Géo'DAE</td><td>Défibrillateurs</td><td>data.gouv.fr</td><td>Licence Ouverte</td></tr>
+            <tr><td>FINESS</td><td>Urgences et SMUR</td><td>data.gouv.fr</td><td>Licence Ouverte</td></tr>
+            <tr><td>DGSCGC, statistiques des services d'incendie et de secours</td><td>Durée du traitement de l'alerte (2 min 13 s)</td><td>interieur.gouv.fr</td><td>Publication publique</td></tr>
+            <tr><td>SDACR d'autres SDIS (76, 53, 04, 32) et méthode du SDIS 71</td><td>Délais de départ en garde et en astreinte, écart de vitesse des poids lourds</td><td>Sites des SDIS concernés</td><td>Documents publics</td></tr>
+            <tr><td>OpenFreeMap, OpenMapTiles</td><td>Fond de carte</td><td><a href="https://openfreemap.org">openfreemap.org</a></td><td>ODbL et licences des tuiles</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <script type="module" src="./methode.ts"></script>
+  </body>
+</html>

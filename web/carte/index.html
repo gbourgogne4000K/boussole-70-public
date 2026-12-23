@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Boussole 70 · Couverture</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="./carte.css" />
+  </head>
+  <body>
+    <header class="entete">
+      <div class="titre">
+        <strong>Boussole 70</strong>
+        <span>Couverture des secours en Haute-Saône</span>
+      </div>
+      <div class="bandeau-nature" id="bandeau-nature">Modèle sur données publiques</div>
+      <a class="lien" id="ouvrir-methode" href="../methode/">Méthodologie<span class="large">, sources et contrôles</span></a>
+    </header>
+
+    <main class="disposition">
+      <aside class="panneau" id="panneau" aria-label="Réglages">
+        <!-- Sur téléphone : poignée pour ouvrir ou replier le panneau du bas -->
+        <button type="button" class="poignee" id="poignee" aria-expanded="false" aria-controls="panneau"><span></span>Réglages</button>
+        <!-- Les trois outils de Boussole 70 : on est sur la carte, le premier. -->
+        <nav class="outils-carte" aria-label="Outils de Boussole 70">
+          <a href="../carte/" aria-current="page">Carte de couverture</a>
+          <a href="../indicateurs/">Indicateurs</a>
+          <a href="../cpi/">Guichet CPI</a>
+        </nav>
+        <h2 class="titre-menu">Que voulez-vous faire ?</h2>
+        <nav class="onglets" role="tablist" aria-label="Outils">
+          <button type="button" role="tab" data-onglet="couverture" aria-selected="true"><strong>Couverture</strong><span>Qui est protégé, heure par heure</span></button>
+          <button type="button" role="tab" data-onglet="scenarios" aria-selected="false"><strong>Scénarios</strong><span>Tester un changement de centres</span></button>
+          <button type="button" role="tab" data-onglet="tache" aria-selected="false"><strong>Tache d'huile</strong><span>Des départs simultanés</span></button>
+          <button type="button" role="tab" data-onglet="intervention" aria-selected="false"><strong>Intervention</strong><span>Vivre un départ minute par minute</span></button>
+        </nav>
+
+        <!-- Réglages communs à tous les modes -->
+        <fieldset class="communs">
+          <legend>Situation simulée</legend>
+          <label for="mission">Type d'intervention</label>
+          <select id="mission"></select>
+          <div class="segments" id="jours" role="radiogroup" aria-label="Type de jour">
+            <button type="button" data-jour="semaine" role="radio">Semaine</button>
+            <button type="button" data-jour="week-end" role="radio">Week-end</button>
+          </div>
+          <div class="ligne-heure">
+            <span class="etiquette">Heure</span>
+            <output id="heure-affichee">14:00</output>
+            <button type="button" class="lecture" id="lecture" aria-label="Faire défiler la journée">▶</button>
+          </div>
+          <input type="range" id="heure" min="0" max="47" step="1" value="28" aria-label="Demi-heure" />
+        </fieldset>
+
+        <!-- 1. Couverture -->
+        <div class="onglet" id="onglet-couverture" role="tabpanel">
+          <h2 class="titre-menu">Réglages de la couverture</h2>
+          <span class="etiquette">Chance qu'un premier engin arrive en moins de…</span>
+          <div class="segments" id="seuils" role="radiogroup" aria-label="Seuil">
+            <button type="button" data-seuil="10" role="radio">10 min</button>
+            <button type="button" data-seuil="15" role="radio">15 min</button>
+            <button type="button" data-seuil="20" role="radio">20 min</button>
+            <button type="button" data-seuil="delai" role="radio">Délai</button>
+          </div>
+          <p class="note" id="aide-seuil">Les seuils se cumulent : « 20 min » compte tout ce qui arrive avant 20 minutes, donc aussi avant 10 et 15.
+            La carte devient plus bleue quand le seuil s'allonge. « Délai » montre plutôt la tranche d'arrivée : 0-10, 10-15, 15-20 min…</p>
+          <section id="choix-vue" hidden>
+            <span class="etiquette">Afficher sur la carte</span>
+            <div class="segments" id="vues" role="radiogroup" aria-label="Vue">
+              <button type="button" data-vue="actuel" role="radio">Actuel</button>
+              <button type="button" data-vue="scenario" role="radio">Scénario</button>
+              <button type="button" data-vue="ecart" role="radio">Écart</button>
+            </div>
+          </section>
+          <section class="synthese" aria-live="polite">
+            <p id="phrase"></p>
+            <div id="courbe-jour" class="courbe"></div>
+          </section>
+          <section>
+            <span class="etiquette">Couches</span>
+            <label class="case"><input type="checkbox" id="couche-centres" checked /> Centres du SDIS 70</label>
+            <label class="case"><input type="checkbox" id="couche-voisins" /> Centres voisins (entraide)</label>
+            <label class="case"><input type="checkbox" id="couche-communes" checked /> Limites des communes</label>
+            <label class="case"><input type="checkbox" id="couche-secteurs" /> Secteurs de 1er appel</label>
+            <div class="segments" id="type-secteurs" role="radiogroup" aria-label="Rattachement" hidden>
+              <button type="button" data-secteur="officiel" role="radio" aria-checked="true">Plan officiel</button>
+              <button type="button" data-secteur="reel" role="radio" aria-checked="false">Déduit, 14 h</button>
+              <button type="button" data-secteur="proximite" role="radio" aria-checked="false">Déduit, proximité</button>
+            </div>
+            <label class="case"><input type="checkbox" id="couche-engins" /> Engins dans les casernes (théoriques)</label>
+            <label class="case"><input type="checkbox" id="couche-dae" /> Défibrillateurs (Géo'DAE)</label>
+            <label class="case"><input type="checkbox" id="couche-urgences" /> Urgences et SMUR</label>
+          </section>
+        </div>
+
+        <!-- 2. Scénarios -->
+        <div class="onglet" id="onglet-scenarios" role="tabpanel" hidden>
+          <h2 class="titre-menu">Construire un scénario</h2>
+          <p class="note">Fermer, renforcer, ajouter ou fusionner des centres, puis comparer à la situation actuelle.</p>
+          <ul id="modifs" class="modifs"></ul>
+          <label for="action">Ajouter une modification</label>
+          <select id="action">
+            <option value="fermer">Fermer un centre</option>
+            <option value="renforcer">Renforcer la disponibilité d'un centre</option>
+            <option value="ajouter">Ajouter un centre dans une commune</option>
+            <option value="fusionner">Fusionner deux CPI</option>
+          </select>
+          <div id="action-champs" class="champs"></div>
+          <button type="button" class="bouton-secondaire" id="ajouter-modif">Ajouter à la liste</button>
+          <div class="actions">
+            <button type="button" class="bouton" id="calculer">Calculer le scénario</button>
+            <button type="button" class="lien" id="effacer">Tout effacer</button>
+          </div>
+          <div id="resultat-scenario" aria-live="polite"></div>
+          <div class="enregistrement">
+            <label for="nom-scenario">Nom du scénario</label>
+            <div class="ligne"><input id="nom-scenario" type="text" placeholder="Ex. astreinte employeur à Ronchamp" />
+              <button type="button" class="bouton-secondaire" id="enregistrer">Enregistrer</button></div>
+            <label for="charger">Scénarios enregistrés sur ce poste</label>
+            <select id="charger"><option value="">Choisir…</option></select>
+            <button type="button" class="lien" id="imprimer">Imprimer ou enregistrer en PDF</button>
+          </div>
+        </div>
+
+        <!-- 3. Tache d'huile -->
+        <div class="onglet" id="onglet-tache" role="tabpanel" hidden>
+          <h2 class="titre-menu">Réglages de la tache d'huile</h2>
+          <p class="note">Les engins partent en même temps de chaque centre choisi et avancent sur toutes les routes. Chaque route et chaque
+            adresse prend le délai du premier arrivé : traitement de l'alerte + délai de départ du centre + trajet.</p>
+          <label for="sources-tache">Centres qui partent</label>
+          <select id="sources-tache">
+            <option value="engages">Tous ceux que la mission engage</option>
+            <option value="tous">Tous les centres (CPI compris)</option>
+            <option value="CIP">Les 5 centres principaux</option>
+            <option value="CI">Les 23 centres de volontaires</option>
+            <option value="CPI">Les CPI</option>
+            <option value="un">Un seul centre</option>
+            <option value="liste">Une liste que je choisis</option>
+          </select>
+          <select id="centre-tache" hidden aria-label="Centre"></select>
+          <select id="liste-tache" multiple size="8" hidden aria-label="Centres choisis (Ctrl + clic)"></select>
+          <label class="case" id="case-cpi-tache"><input type="checkbox" id="cpi-tache" checked /> Les CPI partent aussi (prompt secours)</label>
+          <div class="champs">
+            <div class="ligne"><label for="delai-traitement">Traitement de l'alerte (s)</label><input id="delai-traitement" type="number" min="0" max="900" step="1" /></div>
+            <label class="case"><input type="checkbox" id="meme-delai" /> Même délai de départ pour tous</label>
+            <div class="ligne"><label for="delai-depart">Délai de départ (min)</label><input id="delai-depart" type="number" min="0" max="30" step="0.5" value="8" disabled /></div>
+            <p class="note">Sinon, chaque centre a le délai de la carte à l'heure choisie (écran Méthode).</p>
+          </div>
+          <div class="actions">
+            <button type="button" class="bouton" id="lancer-tache">Lancer les départs</button>
+            <button type="button" class="lien" id="arreter-tache" hidden>Revenir à la couverture</button>
+          </div>
+          <div id="resume-tache" aria-live="polite"></div>
+          <label for="recherche-adresse">Chercher une adresse</label>
+          <input id="recherche-adresse" type="text" placeholder="Ex. 12 rue du moulin achey" autocomplete="off" />
+          <ul id="resultats-adresse" class="resultats"></ul>
+          <div id="fiche-adresse" aria-live="polite"></div>
+        </div>
+
+        <!-- 4. Intervention -->
+        <div class="onglet" id="onglet-intervention" role="tabpanel" hidden>
+          <h2 class="titre-menu">Réglages de l'intervention</h2>
+          <p class="note">Une adresse, un ou plusieurs centres : les engins roulent sur le vrai trajet et chaque étape s'affiche quand elle arrive.</p>
+          <label for="adresse-sim">Adresse de l'intervention</label>
+          <input id="adresse-sim" type="text" placeholder="Ex. 2 rue de la mairie lure" autocomplete="off" />
+          <ul id="resultats-sim" class="resultats"></ul>
+          <button type="button" class="lien" id="placer-sim">ou cliquer sur la carte</button>
+          <p class="note" id="adresse-choisie"></p>
+          <label for="qui-part">Qui part ?</label>
+          <select id="qui-part">
+            <option value="chaine">La chaîne d'alerte (avec les probabilités)</option>
+            <option value="plus_rapide">Le centre le plus rapide</option>
+            <option value="tous">Tous les centres engagés (8 au plus)</option>
+            <option value="centre">Un centre que je choisis</option>
+          </select>
+          <select id="centre-sim" hidden aria-label="Centre"></select>
+          <label class="case"><input type="checkbox" id="cpi-sim" checked /> Le CPI de la commune part aussi (prompt secours)</label>
+          <div class="actions"><button type="button" class="bouton" id="lancer-sim">Lancer</button>
+            <button type="button" class="lien" id="effacer-sim">Effacer</button></div>
+          <button type="button" class="bouton-secondaire" id="couverture-sim" hidden>Couverture du département pendant cette intervention</button>
+          <div id="resultat-departs" aria-live="polite"></div>
+        </div>
+        <footer class="pied-menu">
+          <a href="../accueil/">Accueil</a> · <a href="../demarche/">Notre démarche</a><br><a href="../methode/">Méthodologie, sources, hypothèses et contrôles</a>
+          <p class="note" id="nature-menu">Modèle sur données publiques.</p>
+        </footer>
+      </aside>
+
+      <div class="zone-carte">
+        <div class="carte" id="carte" role="region" aria-label="Carte"></div>
+        <!-- Consigne quand on choisit le lieu de l'intervention sur la carte -->
+        <div class="consigne" id="consigne" hidden>Touchez la carte à l'endroit de l'intervention
+          <button type="button" class="lien" id="annuler-placement">Annuler</button></div>
+        <!-- Rouvre le menu quand il a été fermé pendant une simulation -->
+        <button type="button" class="rouvrir-menu" id="rouvrir-menu" hidden>☰ Réglages</button>
+
+        <!-- Chrono, en haut à droite de la carte (tache d'huile et intervention) -->
+        <section class="chrono" id="chrono" hidden aria-label="Temps depuis l'appel">
+          <div class="chrono-temps"><output id="chrono-temps">0:00</output><span>après l'appel</span></div>
+          <div class="chrono-boutons">
+            <button type="button" class="lecture" id="chrono-lecture" aria-label="Lancer">▶</button>
+            <select id="chrono-vitesse" aria-label="Vitesse">
+              <option value="1">Temps réel</option>
+              <option value="10" selected>1 s = 10 s</option>
+              <option value="30">1 s = 30 s</option>
+              <option value="60">1 s = 1 min</option>
+            </select>
+            <button type="button" class="lien" id="chrono-fin">Fin</button>
+          </div>
+          <input type="range" id="chrono-curseur" min="0" max="2700" step="1" value="0" aria-label="Temps depuis l'appel" />
+          <div id="chrono-info" class="chrono-info"></div>
+          <ol id="chrono-fil" class="fil"></ol>
+        </section>
+
+        <!-- Mention toujours visible : ce que l'on regarde est un modèle. -->
+        <a class="pastille-modele" id="pastille-modele" href="../methode/" title="Méthodologie, sources et contrôles">Boussole 70 · modèle sur données publiques</a>
+
+        <!-- Légende, en bas à gauche de la carte -->
+        <section class="legende-carte" aria-label="Légende">
+          <span class="etiquette" id="titre-legende">Chance qu'un premier engin arrive en moins de 15 min (%)</span>
+          <div id="legende" class="legende"></div>
+          <p class="note" id="note-legende">Temps compté depuis le déclenchement de l'alerte. Sans couleur : personne n'y habite.</p>
+        </section>
+
+        <!-- Chronologie de l'intervention, en bas de la carte -->
+        <section class="chronologie" id="chronologie" hidden aria-label="Chronologie de l'intervention">
+          <button type="button" class="fermer" id="fermer-chrono" aria-label="Fermer la chronologie">×</button>
+          <p class="mention-simulation">Simulation sur un modèle construit avec des données publiques : déroulé plausible, pas une mesure.</p>
+          <div id="rapport-sim"></div>
+        </section>
+
+        <aside class="fiche" id="fiche" hidden aria-live="polite">
+          <button type="button" class="fermer" id="fermer-fiche" aria-label="Fermer la fiche">×</button>
+          <div id="fiche-contenu"></div>
+        </aside>
+      </div>
+    </main>
+
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

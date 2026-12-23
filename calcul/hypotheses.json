@@ -1,0 +1,225 @@
+{
+  "_lisez_moi": "Hypothèses du modèle de couverture. Chaque valeur a sa source. Modifiables par un administrateur ; tout changement est inscrit au journal.",
+  "delai_depart_min": {
+    "garde_professionnels": {
+      "valeur": 2,
+      "source": "SDACR SDIS 76, 53, 04, 32 : 2 à 3 min en garde"
+    },
+    "astreinte_volontaires": {
+      "valeur": 8,
+      "source": "SDACR SDIS 76, 53, 04, 32 : 8 à 11 min en astreinte. Le RO 2024 du SDIS 70 (article 20) fixe un objectif de 10 min au plus (environ 7 min pour rejoindre le centre, 3 min d'habillage) : 8 min est une moyenne sous cet objectif, qui reproduit les délais publiés (écran Méthode)"
+    },
+    "cpi": {
+      "valeur": 10,
+      "source": "Hypothèse : haut de la fourchette astreinte, CPI sans caserne de garde"
+    },
+    "voisin": {
+      "valeur": 8,
+      "source": "Hypothèse : délai d'astreinte de volontaires. Une caserne voisine est demandée par le CTA du SDIS 70 au département voisin : elle est toujours en second appel (pénalité comprise). Seuls les centres d'incendie et de secours nommés dans OpenStreetMap sont gardés (ni pompiers d'aéroport, ni CPI, ni site fermé)."
+    }
+  },
+  "garde_professionnels": {
+    "Vesoul": {
+      "jours": [
+        "semaine",
+        "week-end"
+      ],
+      "debut": "00:00",
+      "fin": "24:00"
+    },
+    "autres_cip": {
+      "jours": [
+        "semaine"
+      ],
+      "debut": "07:00",
+      "fin": "18:00"
+    },
+    "source": "SDACR 2026 p. 40 : gardes de 11 h, les volontaires assurent seuls la réponse en semaine de 18 h à 7 h, le week-end et les jours fériés (hors Vesoul)"
+  },
+  "cpi_disponibles_par_jour": {
+    "valeur": 40,
+    "source": "SDACR 2026 p. 78 : « une quarantaine de sapeurs-pompiers [de CPI] disponibles chaque jour » ; réparti au prorata des effectifs 2026"
+  },
+  "voisins": {
+    "inclus": true,
+    "probabilite_disponible": {
+      "valeur": 0.7,
+      "source": "Hypothèse, faute de données sur les centres voisins"
+    },
+    "rayon_km": 30
+  },
+  "missions": {
+    "suap": {
+      "nom": "Secours à personne (VSAV, 3 pompiers)",
+      "profil": "vl",
+      "plan": "sap",
+      "source_effectif": "RO 2024, article 16 et annexe 2 : VSAV armé à 3 au minimum",
+      "effectif": 3,
+      "centres": [
+        "CIP",
+        "CI",
+        "CPI_VSAV",
+        "VOISIN"
+      ]
+    },
+    "incendie": {
+      "nom": "Incendie, 1er engin (FPT, 4 pompiers)",
+      "profil": "pl",
+      "plan": "feu",
+      "source_effectif": "RO 2024, annexe 2 : un engin pompe armé à 4 est le départ nominal pour les feux de cheminée, de toiture et les petits feux d'espaces naturels ; pour les autres feux, c'est le premier engin, complété jusqu'à 6 (mission « Feu d'habitation »)",
+      "effectif": 4,
+      "centres": [
+        "CIP",
+        "CI",
+        "VOISIN"
+      ]
+    },
+    "premier_secours": {
+      "nom": "Premier secours, CPI compris",
+      "profil": "vl",
+      "plan": "sap",
+      "effectif": 3,
+      "effectif_cpi": 2,
+      "centres": [
+        "CIP",
+        "CI",
+        "CPI",
+        "VOISIN"
+      ],
+      "source_effectif_cpi": "Convention CPI CA-2025-71 : 2 pompiers pour un secours à personne ; RO 2024, annexe 2 (mode « premier secours » : véhicule léger et lot de secours, 2 pompiers) et annexe 3 (CPI conventionnés : astreinte de 2 au moins)"
+    },
+    "feu_habitation": {
+      "nom": "Feu d'habitation (engin pompe, 6 pompiers)",
+      "profil": "pl",
+      "plan": "feu",
+      "effectif": 6,
+      "centres": [
+        "CIP",
+        "CI",
+        "VOISIN"
+      ],
+      "source_effectif": "RO 2024, article 16 : la lutte contre l'incendie demande au moins un engin pompe et 6 sapeurs-pompiers (annexe 2 : 6 à 8). Limite : le modèle cherche un centre qui arme seul l'engin à 6 ; le CODIS peut compléter avec l'effectif d'un autre centre (article 34), ce que le modèle ne simule pas : la couverture réelle est meilleure que celle affichée"
+    },
+    "secours_routier": {
+      "nom": "Accident de la route (FPTSR ou VSR, 3 pompiers)",
+      "profil": "pl",
+      "plan": "feu",
+      "effectif": 3,
+      "centres": [
+        "CIP",
+        "CI",
+        "VOISIN"
+      ],
+      "seulement": [
+        "Gray",
+        "Héricourt",
+        "Lure",
+        "Luxeuil-les-Bains",
+        "Vesoul",
+        "Rioz",
+        "Villersexel"
+      ],
+      "source_effectif": "RO 2024, annexe 2 : FPTSR ou VSR armé à 3 au minimum. Centres dotés : hypothèse cohérente avec les 7 FPTSR du SDACR 2026 p. 42 (les 5 centres principaux, Rioz et Villersexel), à confirmer par l'inventaire du SDIS. Le plan de déploiement n'a pas de colonne secours routier : on prend la colonne incendie, et le plus rapide des centres dotés si le centre du plan n'a pas d'engin"
+    },
+    "operations_diverses": {
+      "nom": "Opérations diverses (VTU, 2 pompiers)",
+      "profil": "vl",
+      "plan": "div",
+      "effectif": 2,
+      "centres": [
+        "CIP",
+        "CI",
+        "CPI",
+        "VOISIN"
+      ],
+      "source_effectif": "RO 2024, article 16 et annexe 2 : VTU (ou VLTT, VPI) armé à 2 au minimum ; le plan de déploiement (RO 2024, annexe 4) a une colonne « DIV » pour le 1er appel, et y place parfois un CPI"
+    }
+  },
+  "plan_deploiement": {
+    "source": "Règlement opérationnel du SDIS 70, annexe 4 (arrêté n°70-2024-07-15-00006, version consolidée au 15/07/2024), lu par OCR : donnees/propre/plan_deploiement_officiel.csv (calcul/plan_officiel.py)",
+    "regle": "Le premier appelé est le centre de 1er appel du plan pour la commune et la mission (colonne « plan » de chaque mission). Si la commune est illisible, si le plan désigne un centre d'un autre département, ou si ce centre est fermé dans un scénario, on revient au plus rapide des CI et CIP. Le second appel reste le modèle : tous les autres moyens en même temps, avec la pénalité."
+  },
+  "activite_par_creneau": {
+    "jour_5h_20h": 13765,
+    "nuit_20h_5h": 5083,
+    "part_semaine": 0.714,
+    "source": "SDACR 2026 p. 79 (sorties 2025) ; répartition uniforme dans chaque plage, 5 jours sur 7 en semaine"
+  },
+  "seuils_min": [
+    10,
+    15,
+    20
+  ],
+  "penalite_second_appel_min": {
+    "valeur": 6,
+    "source": "Calée par calibrer.py sur les 89,68 % d'interventions incendie et secours à personne en moins de 20 minutes (SDACR 2026 p. 59). Un second réglage est calé à part : la disponibilité de chaque centre de volontaires sur son taux de non-réponse (ligne suivante). La pénalité absorbe aussi les écarts non modélisés (vitesses, simultanéité)."
+  },
+  "simulateur_departs": {
+    "traitement_alerte_s": {
+      "valeur": 133,
+      "source": "DGSCGC, statistiques 2024 : 2 min 13 s de traitement de l'alerte au SDIS 70 (lecture du tableau à confirmer) ; non compté dans la carte"
+    },
+    "duree_engagement_min": {
+      "suap": 102,
+      "incendie": 193,
+      "premier_secours": 99,
+      "operations_diverses": 99,
+      "feu_habitation": 193,
+      "secours_routier": 99,
+      "source": "SDACR 2026 p. 69, durées moyennes 2025 : SSUAP 102 min, bâtiment 193 min, toutes interventions 99 min"
+    },
+    "engins_par_centre": {
+      "suap": {
+        "CIP": 3,
+        "CI": 1,
+        "CPI": 1
+      },
+      "incendie": {
+        "CIP": 2,
+        "CI": 1,
+        "CPI": 0
+      },
+      "premier_secours": {
+        "CIP": 4,
+        "CI": 2,
+        "CPI": 1
+      },
+      "operations_diverses": {
+        "CIP": 2,
+        "CI": 1,
+        "CPI": 1
+      },
+      "feu_habitation": {
+        "CIP": 2,
+        "CI": 1,
+        "CPI": 0
+      },
+      "secours_routier": {
+        "CIP": 1,
+        "CI": 1,
+        "CPI": 0
+      },
+      "source": "Hypothèse, l'inventaire par centre n'est pas publié. Cohérente avec les totaux du SDACR 2026 p. 42-43 : 41 VSAV (23 CI x 1 + 2 CPI + environ 3 par centre principal), 34 engins pompes (13 CCR, 10 FPT, 7 FPTSR, 4 CCRM), et 26 CPI dotés par le SDIS d'une VL de premiers secours (p. 54). À remplacer par l'inventaire réel (GIPSI)."
+    }
+  },
+  "etapes": {
+    "_source": "Total du traitement de l'alerte : DGSCGC (2 min 13 s au SDIS 70). Sa répartition entre décroché, questionnement et décision, et la répartition du délai de départ, sont des hypothèses à remplacer par les horodatages réels (format ObSIS).",
+    "decroche_s": 15,
+    "questionnement_s": 88,
+    "decision_alerte_s": 30,
+    "transmission_bip_s": 15,
+    "habillage_depart_s": 90
+  },
+  "cpi_controle_2025": {
+    "rouge": [
+      "Clairegoutte",
+      "Fresne-Saint-Mamès",
+      "Beaujeu"
+    ],
+    "source": "Délibération CA-2025-71 du SDIS 70 (08/12/2025), page 3 : CPI classés « rouges » au contrôle 2025, l'écart des équipements de lutte contre l'incendie ne permettant pas un engagement en sécurité des personnels ; observation : véhicule à remplacer"
+  },
+  "calage_non_reponse_ci": {
+    "valeur": "un décalage par centre de volontaires",
+    "source": "Taux d'opérations non assurées au premier appel, par centre (SDACR 2026 p. 71, tableau sans année ; 15 620 sollicitations, 6,9 % non assurées). Ce taux inclut les centres déjà engagés ailleurs, pas seulement le manque de personnel. L'effectif inscrit comme disponible (SDACR p. 75-77) donnait environ deux fois trop de « personne ne répond » : des volontaires non inscrits répondent au bip. La forme heure par heure du SDACR est gardée, seul le niveau est décalé pour retrouver le taux publié. Les 5 centres principaux ne sont pas décalés (leurs non-réponses viennent surtout d'engins déjà partis, déjà pris en compte par la pénalité de second appel)."
+  }
+}

@@ -1,0 +1,537 @@
+code_insee,commune,population,centre_proximite,route_proximite_min,centre_delai_reel_14h,arrivee_14h_min,dispo_vsav_14h_pct,second_centre_14h,arrivee_second_min,cpi_de_la_commune,cpi_le_plus_proche,route_cpi_min,difference_proximite_delai,attention_14h,position
+70001,Abelcourt,333,Luxeuil-les-Bains,9.0,Luxeuil-les-Bains,11.0,100,Lure,21.5,,Conflans sur Lanterne,9.4,,,carreaux INSEE
+70002,Aboncourt-Gesincourt,216,Jussey,7.1,Jussey,15.1,86,Combeaufontaine,18.7,,Amance,8.5,,,carreaux INSEE
+70003,Achey,71,Dampierre-sur-Salon,8.1,Dampierre-sur-Salon,16.1,73,Champlitte,16.7,,Framont,2.9,,,carreaux INSEE
+70004,Adelans-et-le-Val-de-Bithaine,311,Lure,9.4,Lure,11.4,100,Luxeuil-les-Bains,16.1,,Cinq Villages (Les),5.9,,,carreaux INSEE
+70005,Aillevans,131,Villersexel,7.1,Lure,14.3,100,Villersexel,15.1,,Aynans (Les),5.5,oui,,carreaux INSEE
+70006,Aillevillers-et-Lyaumont,1426,Saint-Loup-sur-Semouse,8.5,Saint-Loup-sur-Semouse,16.5,98,Fougerolles,17.1,Aillevillers,Aillevillers,2.0,,,carreaux INSEE
+70007,Ailloncourt,305,Luxeuil-les-Bains,9.4,Luxeuil-les-Bains,11.4,100,Lure,14.4,,Cinq Villages (Les),5.5,,,carreaux INSEE
+70008,Ainvelle,149,Saint-Loup-sur-Semouse,4.3,Saint-Loup-sur-Semouse,12.3,98,Luxeuil-les-Bains,16.9,,Conflans sur Lanterne,5.2,,,carreaux INSEE
+70009,Aisey-et-Richecourt,100,Jussey,9.4,Jussey,17.4,86,Passavant-la-Rochère,19.7,,Ormoy,3.6,,,carreaux INSEE
+70010,Alaincourt,97,Passavant-la-Rochère,6.2,Passavant-la-Rochère,14.2,79,Saint-Rémy-en-Comté,21.9,,Vauvillers,2.7,,,carreaux INSEE
+70011,Amage,304,Faucogney-et-la-Mer,6.0,Luxeuil-les-Bains,10.0,100,Faucogney-et-la-Mer,14.0,,Raddon Breuchotte,2.1,oui,,carreaux INSEE
+70012,Amance,669,Saint-Rémy-en-Comté,6.8,Saint-Rémy-en-Comté,14.8,66,Jussey,21.9,Amance,Amance,1.6,,,carreaux INSEE
+70013,Ambiévillers,80,Passavant-la-Rochère,10.8,Passavant-la-Rochère,18.8,79,Saint-Loup-sur-Semouse,26.8,,Vauvillers,8.1,,,carreaux INSEE
+70014,Amblans-et-Velotte,386,Lure,6.6,Lure,8.6,100,Luxeuil-les-Bains,17.3,,Cinq Villages (Les),10.7,,,carreaux INSEE
+70015,Amoncourt,270,Port-sur-Saône,6.7,Port-sur-Saône,14.7,85,Vesoul,16.7,,Fleurey les Faverney,2.6,,,carreaux INSEE
+70016,Amont-et-Effreney,168,Faucogney-et-la-Mer,4.5,Faucogney-et-la-Mer,12.5,86,Luxeuil-les-Bains,17.8,,Raddon Breuchotte,9.9,,,carreaux INSEE
+70017,Anchenoncourt-et-Chazel,224,Saint-Rémy-en-Comté,4.5,Saint-Rémy-en-Comté,12.5,66,Saint-Loup-sur-Semouse,24.1,,Polaincourt,5.7,,,carreaux INSEE
+70018,Ancier,523,Gray,4.4,Gray,6.4,99,Autrey-lès-Gray,19.0,,Velesmes,6.9,,,carreaux INSEE
+70019,Andelarre,153,Vesoul,7.0,Vesoul,9.0,100,Fretigney,22.1,,Mailley,6.7,,,carreaux INSEE
+70020,Andelarrot,246,Vesoul,7.1,Vesoul,9.1,100,Fretigney,21.9,,Mailley,6.6,,,carreaux INSEE
+70021,Andornay,175,Ronchamp,8.3,Lure,10.6,100,Ronchamp,16.3,,Lyoffans,1.9,oui,,carreaux INSEE
+70022,Angirey,152,Gy,8.3,Gray,15.9,99,Gy,16.3,,Velesmes,8.5,oui,,carreaux INSEE
+70023,Anjeux,148,Saint-Loup-sur-Semouse,8.2,Saint-Loup-sur-Semouse,16.2,98,Luxeuil-les-Bains,21.0,,Conflans sur Lanterne,8.8,,,carreaux INSEE
+70024,Apremont,437,Gray,7.7,Gray,9.7,99,Valay,20.8,Apremont,Apremont,0.9,,,carreaux INSEE
+70025,Arbecey,228,Combeaufontaine,5.0,Combeaufontaine,13.0,91,Jussey,16.5,,Vauconcourt,10.4,,,carreaux INSEE
+70026,Arc-lès-Gray,2393,Gray,4.0,Gray,6.0,99,Autrey-lès-Gray,16.2,,Nantilly,5.2,,,carreaux INSEE
+70027,Argillières,72,Champlitte,12.2,Champlitte,20.2,87,Lavoncourt,24.8,,Fouvent,5.0,,,carreaux INSEE
+70028,Aroz,144,Scey-sur-Saône,7.8,Vesoul,15.7,100,Scey-sur-Saône,15.8,,Traves,2.8,oui,,carreaux INSEE
+70029,Arpenans,245,Villersexel,9.3,Lure,13.8,100,Villersexel,17.3,,Aynans (Les),5.0,oui,,carreaux INSEE
+70030,Arsans,42,Valay,4.5,Gray,10.9,99,Valay,12.5,,Velesmes,11.6,oui,,carreaux INSEE
+70031,Athesans-Étroitefontaine,631,Villersexel,10.3,Lure,12.9,100,Villersexel,18.3,,Moffans,5.8,oui,,carreaux INSEE
+70032,Attricourt,47,Autrey-lès-Gray,10.8,Autrey-lès-Gray,18.8,45,Gray,22.1,,Auvet,13.6,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70035,Augicourt,175,Jussey,5.6,Jussey,13.6,86,Combeaufontaine,14.7,,Vauconcourt,12.2,,,carreaux INSEE
+70036,Aulx-lès-Cromary,160,Rioz,8.7,Rioz,16.7,90,Montbozon,27.0,,Voray sur l'Ognon,10.0,,,carreaux INSEE
+70037,Autet,269,Dampierre-sur-Salon,3.7,Dampierre-sur-Salon,11.7,73,Gray,17.4,,Seveux,5.1,,,carreaux INSEE
+70038,Authoison,314,Rioz,10.6,Vesoul,15.5,100,Rioz,18.6,,Loulans Verchamp,8.0,oui,,carreaux INSEE
+70039,Autoreille,394,Gy,6.7,Gy,14.7,95,Marnay,20.0,,Pin,7.9,,,carreaux INSEE
+70040,Autrey-lès-Cerre,240,Villersexel,12.2,Vesoul,16.5,100,Lure,18.2,,Borey,3.0,oui,,carreaux INSEE
+70041,Autrey-lès-Gray,398,Autrey-lès-Gray,0.7,Autrey-lès-Gray,8.7,45,Gray,11.9,,Auvet,3.6,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70042,Autrey-le-Vay,93,Villersexel,3.2,Villersexel,11.2,90,Lure,19.1,,Esprels,1.4,,,carreaux INSEE
+70043,Auvet-et-la-Chapelotte,237,Autrey-lès-Gray,4.2,Autrey-lès-Gray,12.2,45,Gray,12.5,Auvet,Auvet,1.0,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70044,Auxon,398,Vesoul,7.1,Vesoul,9.1,100,Port-sur-Saône,17.1,,Fleurey les Faverney,11.6,,,carreaux INSEE
+70045,Avrigney-Virey,428,Marnay,6.6,Marnay,14.6,96,Gy,17.5,,Pin,9.8,,,carreaux INSEE
+70046,Les Aynans,356,Lure,9.6,Lure,11.6,100,Villersexel,18.2,Aynans (Les),Aynans (Les),1.0,,,carreaux INSEE
+70047,Baignes,99,Vesoul,13.3,Vesoul,15.3,100,Scey-sur-Saône,22.2,,Combes (Les),5.1,,,carreaux INSEE
+70048,Bard-lès-Pesmes,136,Valay,7.6,Valay,15.6,66,Gray,21.0,,Pesmes,7.9,,,carreaux INSEE
+70049,Barges,68,Jussey,8.3,Jussey,16.3,86,Combeaufontaine,27.7,,Ormoy,14.5,,,carreaux INSEE
+70050,La Barre,95,Montbozon,12.0,Montbozon,20.0,44,Rioz,21.0,,Beaumotte Cirey,3.4,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70051,La Basse-Vaivre,49,Passavant-la-Rochère,4.4,Passavant-la-Rochère,12.4,79,Saint-Rémy-en-Comté,24.2,,Vauvillers,4.9,,,carreaux INSEE
+70052,Bassigney,123,Saint-Loup-sur-Semouse,10.3,Saint-Loup-sur-Semouse,18.3,98,Saint-Rémy-en-Comté,18.5,,Conflans sur Lanterne,4.0,,,carreaux INSEE
+70053,Les Bâties,75,Fretigney,5.6,Fretigney,13.6,76,Gy,21.8,,Fresne Saint Mames,6.0,,,carreaux INSEE
+70054,Battrans,196,Gray,6.0,Gray,8.0,99,Autrey-lès-Gray,20.5,,Velesmes,6.4,,,carreaux INSEE
+70055,Baudoncourt,482,Luxeuil-les-Bains,7.7,Luxeuil-les-Bains,9.7,100,Lure,17.2,,Froideconche,8.7,,,carreaux INSEE
+70056,Baulay,322,Jussey,9.8,Jussey,17.8,86,Saint-Rémy-en-Comté,17.9,,Amance,4.6,,,carreaux INSEE
+70057,Bay,161,Marnay,6.9,Marnay,14.9,96,Valay,19.2,,Pin,13.2,,,carreaux INSEE
+70058,Beaujeu-Saint-Vallier-Pierrejux-et-Quitteur,921,Dampierre-sur-Salon,8.5,Gray,14.0,99,Dampierre-sur-Salon,16.5,Beaujeu,Beaujeu,2.4,oui,,carreaux INSEE
+70059,Beaumotte-Aubertans,475,Montbozon,9.3,Montbozon,17.3,44,Rioz,19.2,Beaumotte Cirey,Beaumotte Cirey,2.0,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70060,Beaumotte-lès-Pin,281,Marnay,5.9,Marnay,13.9,96,Gy,21.5,,Pin,4.4,,,carreaux INSEE
+70061,Belfahy,83,Servance-Miellin,10.3,Servance-Miellin,18.3,84,Champagney,24.0,,Plancher les Mines,9.2,,,carreaux INSEE
+70062,Belmont,140,Luxeuil-les-Bains,10.8,Luxeuil-les-Bains,12.8,100,Lure,14.5,,Froideconche,8.5,,,carreaux INSEE
+70063,Belonchamp,207,Servance-Miellin,8.1,Lure,14.5,100,Servance-Miellin,16.1,,Melisey,3.3,oui,,carreaux INSEE
+70064,Belverne,134,Héricourt,11.0,Héricourt,13.0,99,Lure,14.7,,Etobon Belverne,5.5,,,carreaux INSEE
+70065,Besnans,75,Montbozon,2.8,Montbozon,10.8,44,Vesoul,24.1,,Loulans Verchamp,5.9,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70066,Betaucourt,181,Jussey,5.9,Jussey,13.9,86,Passavant-la-Rochère,23.2,,Ormoy,7.3,,,carreaux INSEE
+70067,Betoncourt-lès-Brotte,113,Luxeuil-les-Bains,11.3,Luxeuil-les-Bains,13.3,100,Lure,19.6,,Saulx,8.8,,,carreaux INSEE
+70069,Betoncourt-Saint-Pancras,40,Saint-Loup-sur-Semouse,10.5,Saint-Loup-sur-Semouse,18.5,98,Saint-Rémy-en-Comté,20.9,,Vauvillers,6.1,,,carreaux INSEE
+70070,Betoncourt-sur-Mance,25,Jussey,13.3,Jussey,21.3,86,Combeaufontaine,25.3,,Ormoy,21.7,,,carreaux INSEE
+70071,Beulotte-Saint-Laurent,62,Servance-Miellin,10.3,Servance-Miellin,18.3,84,Faucogney-et-la-Mer,20.2,,Raddon Breuchotte,18.3,,,carreaux INSEE
+70072,Beveuge,87,Villersexel,4.9,Villersexel,12.9,90,Lure,18.9,,Fallon,6.9,,,carreaux INSEE
+70074,Blondefontaine,238,Jussey,7.8,Jussey,15.8,86,Passavant-la-Rochère,26.5,,Ormoy,12.2,,,carreaux INSEE
+70075,Bonboillon,195,Valay,7.0,Gray,14.7,99,Valay,15.0,,Pesmes,10.6,oui,,carreaux INSEE
+70076,Bonnevent-Velloreille,425,Fretigney,10.3,Fretigney,18.3,76,Gy,20.3,,Oiselay,3.2,,,carreaux INSEE
+70077,Borey,223,Villersexel,9.6,Villersexel,17.6,90,Vesoul,18.5,Borey,Borey,1.0,,,carreaux INSEE
+70078,Bougey,103,Jussey,8.3,Jussey,16.3,86,Combeaufontaine,18.4,,Vauconcourt,15.9,,,carreaux INSEE
+70079,Bougnon,495,Port-sur-Saône,4.5,Vesoul,11.5,100,Port-sur-Saône,12.5,,Fleurey les Faverney,7.0,oui,,carreaux INSEE
+70080,Bouhans-et-Feurg,242,Autrey-lès-Gray,2.0,Autrey-lès-Gray,10.0,45,Gray,10.8,,Nantilly,3.2,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70081,Bouhans-lès-Lure,267,Lure,6.6,Lure,8.6,100,Luxeuil-les-Bains,16.8,,Cinq Villages (Les),8.6,,,carreaux INSEE
+70082,Bouhans-lès-Montbozon,124,Montbozon,4.1,Montbozon,12.1,44,Villersexel,21.6,,Loulans Verchamp,7.4,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70083,Bouligney,401,Saint-Loup-sur-Semouse,5.7,Saint-Loup-sur-Semouse,13.7,98,Luxeuil-les-Bains,17.8,,Corbenay,7.4,,,carreaux INSEE
+70084,Boulot,645,Rioz,12.8,Rioz,20.8,90,Marnay,22.4,Rive de l'Ognon (La),Rive de l'Ognon (La),1.6,,,carreaux INSEE
+70085,Boult,703,Rioz,8.5,Rioz,16.5,90,Fretigney,26.5,Chenalot (Le),Chenalot (Le),1.2,,,carreaux INSEE
+70086,Bourbévelle,75,Passavant-la-Rochère,9.4,Passavant-la-Rochère,17.4,79,Jussey,21.7,,Corre,4.1,,,carreaux INSEE
+70087,Bourguignon-lès-Conflans,129,Saint-Rémy-en-Comté,8.2,Saint-Rémy-en-Comté,16.2,66,Saint-Loup-sur-Semouse,20.0,,Conflans sur Lanterne,4.4,,,carreaux INSEE
+70088,Bourguignon-lès-la-Charité,99,Fretigney,3.7,Fretigney,11.7,76,Rioz,19.9,,Mailley,6.6,,,carreaux INSEE
+70089,Bourguignon-lès-Morey,43,Combeaufontaine,15.1,Combeaufontaine,23.1,91,Lavoncourt,25.0,,Fouvent,9.4,,,carreaux INSEE
+70090,Boursières,58,Vesoul,10.4,Vesoul,12.4,100,Scey-sur-Saône,18.6,,Combes (Les),4.4,,,carreaux INSEE
+70091,Bousseraucourt,46,Passavant-la-Rochère,11.3,Passavant-la-Rochère,19.3,79,Jussey,27.2,,Corre,6.9,,,carreaux INSEE
+70092,Bresilley,189,Valay,9.4,Valay,17.4,66,Marnay,22.5,,Pesmes,9.0,,,carreaux INSEE
+70093,Breuches,657,Luxeuil-les-Bains,6.0,Luxeuil-les-Bains,8.0,100,Lure,18.6,,Froideconche,7.1,,,carreaux INSEE
+70094,Breuchotte,299,Luxeuil-les-Bains,6.9,Luxeuil-les-Bains,8.9,100,Faucogney-et-la-Mer,15.5,,Raddon Breuchotte,1.3,,,carreaux INSEE
+70095,Breurey-lès-Faverney,588,Saint-Rémy-en-Comté,11.6,Saint-Rémy-en-Comté,19.6,66,Port-sur-Saône,20.0,,Lanterne (La),3.4,,,carreaux INSEE
+70096,Brevilliers,626,Héricourt,4.1,Héricourt,6.1,99,Lure,22.8,,Chenebier,11.2,,,carreaux INSEE
+70097,Briaucourt,256,Saint-Loup-sur-Semouse,7.3,Luxeuil-les-Bains,14.6,100,Saint-Loup-sur-Semouse,15.3,,Conflans sur Lanterne,3.6,oui,,carreaux INSEE
+70098,Brotte-lès-Luxeuil,194,Luxeuil-les-Bains,8.9,Luxeuil-les-Bains,10.9,100,Lure,17.4,,Saulx,8.1,,,carreaux INSEE
+70099,Brotte-lès-Ray,61,Lavoncourt,5.4,Lavoncourt,13.4,52,Dampierre-sur-Salon,15.5,,Seveux,6.5,,,carreaux INSEE
+70100,Broye-les-Loups-et-Verfontaine,112,Autrey-lès-Gray,6.1,Autrey-lès-Gray,14.1,45,Gray,17.3,,Auvet,8.9,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70101,Broye-Aubigney-Montseugny,512,Valay,11.8,Gray,15.0,99,Valay,19.8,,Pesmes,7.5,oui,,carreaux INSEE
+70102,Brussey,296,Marnay,3.0,Marnay,11.0,96,Gy,23.5,,Pin,5.1,,,carreaux INSEE
+70103,La Bruyère,163,Luxeuil-les-Bains,7.3,Luxeuil-les-Bains,9.3,100,Faucogney-et-la-Mer,18.2,,Raddon Breuchotte,4.5,,,carreaux INSEE
+70104,Bucey-lès-Gy,575,Gy,2.9,Gy,10.9,95,Fretigney,18.3,Bucey les Gy,Bucey les Gy,1.2,,,carreaux INSEE
+70105,Bucey-lès-Traves,144,Scey-sur-Saône,4.8,Scey-sur-Saône,12.8,92,Vesoul,18.2,,Traves,2.3,,,carreaux INSEE
+70106,Buffignécourt,135,Saint-Rémy-en-Comté,7.4,Saint-Rémy-en-Comté,15.4,66,Jussey,18.4,,Amance,5.2,,,carreaux INSEE
+70107,Bussières,427,Rioz,13.1,Rioz,21.1,90,Marnay,24.5,,Rive de l'Ognon (La),3.5,,,carreaux INSEE
+70109,Buthiers,336,Rioz,10.8,Rioz,18.8,90,Vesoul,29.6,,Voray sur l'Ognon,2.3,,,carreaux INSEE
+70111,Calmoutier,263,Vesoul,8.7,Vesoul,10.7,100,Lure,17.8,,Grands Bois (Les),5.4,,,carreaux INSEE
+70112,Cemboing,166,Jussey,5.6,Jussey,13.6,86,Combeaufontaine,24.9,,Ormoy,13.9,,,carreaux INSEE
+70113,Cenans,133,Montbozon,7.0,Montbozon,15.0,44,Rioz,20.5,,Loulans Verchamp,2.2,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70114,Cendrecourt,200,Jussey,5.1,Jussey,13.1,86,Saint-Rémy-en-Comté,23.3,,Ormoy,8.9,,,carreaux INSEE
+70115,Cerre-lès-Noroy,238,Vesoul,12.9,Vesoul,14.9,100,Lure,21.0,,Grands Bois (Les),2.3,,,carreaux INSEE
+70116,Chagey,596,Héricourt,6.7,Héricourt,8.7,99,Lure,20.5,,Chenebier,5.2,,,carreaux INSEE
+70117,Châlonvillars,1264,Héricourt,11.4,Héricourt,13.4,99,Ronchamp,20.2,,Chenebier,7.3,,,carreaux INSEE
+70118,Chambornay-lès-Bellevaux,180,Rioz,7.9,Rioz,15.9,90,Montbozon,24.3,,Beaumotte Cirey,7.8,,,carreaux INSEE
+70119,Chambornay-lès-Pin,393,Marnay,10.5,Marnay,18.5,96,Gy,22.5,,Rive de l'Ognon (La),3.9,,,carreaux INSEE
+70120,Champagney,3647,Champagney,3.0,Champagney,11.0,50,Ronchamp,12.7,,Plancher Bas,6.5,,,carreaux INSEE
+70121,Champey,790,Héricourt,8.3,Héricourt,10.3,99,Lure,21.0,,Saulnot,4.7,,,carreaux INSEE
+70122,Champlitte,1585,Champlitte,2.9,Champlitte,10.9,87,Gray,21.3,,Framont,7.9,,,carreaux INSEE
+70124,Champtonnay,79,Valay,7.0,Gray,11.0,99,Valay,15.0,,Velesmes,7.1,oui,,carreaux INSEE
+70125,Champvans,171,Gray,3.8,Gray,5.8,99,Valay,17.6,,Apremont,4.0,,,carreaux INSEE
+70126,Chancey,206,Valay,5.0,Valay,13.0,66,Gray,16.4,,Pesmes,8.5,,,carreaux INSEE
+70127,Chantes,108,Scey-sur-Saône,6.9,Scey-sur-Saône,14.9,92,Port-sur-Saône,21.7,,Traves,7.3,,,carreaux INSEE
+70128,La Chapelle-lès-Luxeuil,380,Luxeuil-les-Bains,6.2,Luxeuil-les-Bains,8.2,100,Lure,15.6,,Froideconche,7.3,,,carreaux INSEE
+70129,La Chapelle-Saint-Quillain,142,Gy,9.3,Gy,17.3,95,Gray,20.3,,Frasne le Château,8.1,,,carreaux INSEE
+70130,Charcenne,295,Gy,5.8,Gy,13.8,95,Gray,18.0,,Bucey les Gy,7.2,,,carreaux INSEE
+70132,Chargey-lès-Gray,667,Gray,6.3,Gray,8.3,99,Autrey-lès-Gray,17.1,,Auvet,5.8,,,carreaux INSEE
+70133,Chargey-lès-Port,238,Port-sur-Saône,8.3,Port-sur-Saône,16.3,85,Scey-sur-Saône,19.7,,Amance,8.6,,,carreaux INSEE
+70134,Chariez,227,Vesoul,8.9,Vesoul,10.9,100,Port-sur-Saône,19.8,,Combes (Les),8.0,,,carreaux INSEE
+70135,Charmes-Saint-Valbert,32,Combeaufontaine,12.4,Combeaufontaine,20.4,91,Lavoncourt,25.6,,Fouvent,11.0,,,carreaux INSEE
+70136,Charmoille,473,Port-sur-Saône,4.9,Vesoul,9.4,100,Port-sur-Saône,12.9,,Fleurey les Faverney,10.3,oui,,carreaux INSEE
+70137,Chassey-lès-Montbozon,230,Villersexel,8.7,Villersexel,16.7,90,Montbozon,17.0,,Esprels,5.5,,,carreaux INSEE
+70138,Chassey-lès-Scey,121,Scey-sur-Saône,2.9,Scey-sur-Saône,10.9,92,Port-sur-Saône,17.0,,Traves,3.6,,,carreaux INSEE
+70140,Châteney,60,Vesoul,14.5,Vesoul,16.5,100,Luxeuil-les-Bains,18.9,,Saulx,3.6,,,carreaux INSEE
+70141,Châtenois,116,Vesoul,14.6,Vesoul,16.6,100,Lure,18.5,,Saulx,4.3,,,carreaux INSEE
+70142,Chaumercenne,194,Valay,4.4,Valay,12.4,66,Gray,17.8,,Pesmes,4.8,,,carreaux INSEE
+70143,Chauvirey-le-Châtel,109,Combeaufontaine,13.6,Combeaufontaine,21.6,91,Jussey,22.3,,Vauconcourt,18.1,,,carreaux INSEE
+70144,Chauvirey-le-Vieil,24,Combeaufontaine,12.8,Combeaufontaine,20.8,91,Jussey,22.9,,Vauconcourt,17.3,,,carreaux INSEE
+70145,Chaux-la-Lotière,536,Rioz,10.7,Rioz,18.7,90,Fretigney,25.0,,Chenalot (Le),3.2,,,carreaux INSEE
+70146,Chaux-lès-Port,158,Port-sur-Saône,4.9,Port-sur-Saône,12.9,85,Vesoul,16.8,,Fleurey les Faverney,6.0,,,carreaux INSEE
+70147,Chavanne,213,Héricourt,9.9,Héricourt,11.9,99,Villersexel,23.8,,Villers sur Saulnot,2.3,,,carreaux INSEE
+70148,Chemilly,111,Port-sur-Saône,6.6,Port-sur-Saône,14.6,85,Vesoul,15.3,,Traves,7.9,,,carreaux INSEE
+70149,Chenebier,701,Ronchamp,11.2,Héricourt,13.3,99,Ronchamp,19.2,Chenebier,Chenebier,1.1,oui,,carreaux INSEE
+70150,Chenevrey-et-Morogne,305,Marnay,4.5,Marnay,12.5,96,Valay,21.1,,Pin,10.8,,,carreaux INSEE
+70151,Chevigney,38,Valay,5.6,Gray,12.2,99,Valay,13.6,,Pesmes,6.1,oui,,carreaux INSEE
+70152,Colombine,605,Gy,5.8,Gy,13.8,95,Gray,15.3,,Velesmes,6.5,,,carreaux INSEE
+70153,Cintrey,96,Combeaufontaine,8.8,Combeaufontaine,16.8,91,Lavoncourt,24.3,,Vauconcourt,12.7,,,carreaux INSEE
+70154,Cirey,372,Rioz,7.0,Rioz,15.0,90,Montbozon,20.8,,Beaumotte Cirey,5.9,,,carreaux INSEE
+70155,Citers,765,Luxeuil-les-Bains,8.3,Luxeuil-les-Bains,10.3,100,Lure,12.0,Cinq Villages (Les),Cinq Villages (Les),1.6,,,carreaux INSEE
+70156,Citey,100,Gy,4.8,Gy,12.8,95,Gray,19.4,,Bucey les Gy,5.6,,,carreaux INSEE
+70157,Clairegoutte,347,Ronchamp,5.6,Lure,13.4,100,Ronchamp,13.6,Clairegoutte,Clairegoutte,1.5,oui,,carreaux INSEE
+70158,Clans,109,Vesoul,11.0,Vesoul,13.0,100,Scey-sur-Saône,19.7,,Combes (Les),3.7,,,carreaux INSEE
+70159,Cognières,107,Montbozon,5.2,Montbozon,13.2,44,Villersexel,21.0,,Loulans Verchamp,8.5,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70160,Coisevaux,298,Héricourt,6.7,Héricourt,8.7,99,Lure,20.3,,Saulnot,7.6,,,carreaux INSEE
+70162,Colombe-lès-Vesoul,492,Vesoul,4.4,Vesoul,6.4,100,Port-sur-Saône,21.2,,Grands Bois (Les),7.3,,,carreaux INSEE
+70163,Colombier,434,Vesoul,6.9,Vesoul,8.9,100,Luxeuil-les-Bains,21.4,,Saulx,7.2,,,carreaux INSEE
+70164,Colombotte,66,Vesoul,11.2,Vesoul,13.2,100,Lure,20.3,,Saulx,6.0,,,carreaux INSEE
+70165,Combeaufontaine,571,Combeaufontaine,1.2,Combeaufontaine,9.2,91,Scey-sur-Saône,15.6,,Vauconcourt,6.5,,,carreaux INSEE
+70166,Comberjon,141,Vesoul,5.2,Vesoul,7.2,100,Port-sur-Saône,20.4,,Saulx,8.3,,,carreaux INSEE
+70167,Conflandey,360,Port-sur-Saône,8.4,Port-sur-Saône,16.4,85,Vesoul,20.4,,Fleurey les Faverney,7.0,,,carreaux INSEE
+70168,Conflans-sur-Lanterne,564,Saint-Loup-sur-Semouse,8.1,Saint-Loup-sur-Semouse,16.1,98,Luxeuil-les-Bains,17.4,Conflans sur Lanterne,Conflans sur Lanterne,0.9,,,carreaux INSEE
+70169,Confracourt,201,Combeaufontaine,6.4,Combeaufontaine,14.4,91,Lavoncourt,17.8,,Vauconcourt,5.4,,,carreaux INSEE
+70170,Contréglise,111,Saint-Rémy-en-Comté,6.3,Saint-Rémy-en-Comté,14.3,66,Jussey,20.3,,Amance,4.0,,,carreaux INSEE
+70171,Corbenay,1248,Saint-Loup-sur-Semouse,6.0,Luxeuil-les-Bains,13.4,100,Saint-Loup-sur-Semouse,14.0,Corbenay,Corbenay,1.4,oui,,carreaux INSEE
+70172,La Corbière,112,Luxeuil-les-Bains,9.3,Luxeuil-les-Bains,11.3,100,Lure,16.2,,Froideconche,6.9,,,carreaux INSEE
+70174,Cordonnet,150,Fretigney,11.4,Fretigney,19.4,76,Rioz,19.7,,Oiselay,4.3,,,carreaux INSEE
+70175,Cornot,132,Combeaufontaine,6.5,Combeaufontaine,14.5,91,Lavoncourt,17.6,,Vauconcourt,4.8,,,carreaux INSEE
+70176,Corravillers,161,Faucogney-et-la-Mer,8.8,Faucogney-et-la-Mer,16.8,86,Luxeuil-les-Bains,22.4,,Raddon Breuchotte,14.6,,,carreaux INSEE
+70177,Corre,596,Passavant-la-Rochère,7.5,Passavant-la-Rochère,15.5,79,Jussey,21.3,Corre,Corre,1.1,,,carreaux INSEE
+70178,La Côte,549,Ronchamp,5.3,Lure,8.9,100,Ronchamp,13.3,Cote (La),Cote (La),1.0,oui,,carreaux INSEE
+70179,Coulevon,176,Vesoul,3.7,Vesoul,5.7,100,Port-sur-Saône,19.1,,Saulx,10.7,,,carreaux INSEE
+70180,Belles-Fontaines,600,Villersexel,8.9,Villersexel,16.9,90,Lure,21.4,,Fallon,6.5,,,carreaux INSEE
+70181,Courcuire,138,Marnay,8.6,Marnay,16.6,96,Gy,18.0,,Pin,4.7,,,carreaux INSEE
+70182,Courmont,119,Héricourt,13.0,Héricourt,15.0,99,Lure,16.4,,Saulnot,7.6,,,carreaux INSEE
+70183,Courtesoult-et-Gatey,58,Champlitte,8.9,Champlitte,16.9,87,Dampierre-sur-Salon,20.0,,Fouvent,6.7,,,carreaux INSEE
+70184,Couthenans,716,Héricourt,4.6,Héricourt,6.6,99,Lure,19.0,,Chenebier,7.8,,,carreaux INSEE
+70185,Cresancey,181,Gray,7.5,Gray,9.5,99,Valay,16.1,,Velesmes,9.1,,,carreaux INSEE
+70186,La Creuse,73,Lure,12.4,Lure,14.4,100,Vesoul,16.1,,Saulx,8.3,,,carreaux INSEE
+70187,Crevans-et-la-Chapelle-lès-Granges,248,Villersexel,11.1,Héricourt,16.7,99,Villersexel,19.1,,Saulnot,4.0,oui,,carreaux INSEE
+70188,Creveney,44,Vesoul,13.1,Vesoul,15.1,100,Luxeuil-les-Bains,18.7,,Saulx,3.4,,,carreaux INSEE
+70189,Cromary,246,Rioz,8.5,Rioz,16.5,90,Vesoul,27.3,,Voray sur l'Ognon,6.2,,,carreaux INSEE
+70190,Cubry-lès-Faverney,186,Saint-Rémy-en-Comté,5.6,Saint-Rémy-en-Comté,13.6,66,Saint-Loup-sur-Semouse,22.7,,Lanterne (La),6.3,,,carreaux INSEE
+70192,Cugney,208,Valay,8.4,Gray,16.0,99,Valay,16.4,,Velesmes,9.5,oui,,carreaux INSEE
+70193,Cult,229,Marnay,5.3,Marnay,13.3,96,Gray,18.0,,Pin,11.4,,,carreaux INSEE
+70194,Cuve,128,Saint-Loup-sur-Semouse,6.1,Saint-Loup-sur-Semouse,14.1,98,Luxeuil-les-Bains,18.8,,Corbenay,8.4,,,carreaux INSEE
+70195,Dambenoît-lès-Colombe,272,Luxeuil-les-Bains,12.2,Luxeuil-les-Bains,14.2,100,Lure,14.2,,Cinq Villages (Les),4.5,,,carreaux INSEE
+70196,Dampierre-lès-Conflans,264,Saint-Loup-sur-Semouse,9.7,Saint-Loup-sur-Semouse,17.7,98,Saint-Rémy-en-Comté,20.5,,Conflans sur Lanterne,4.6,,,carreaux INSEE
+70197,Dampierre-sur-Linotte,753,Montbozon,6.6,Montbozon,14.6,44,Vesoul,16.1,Dampierre sur Linotte,Dampierre sur Linotte,2.1,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70198,Dampierre-sur-Salon,1234,Dampierre-sur-Salon,2.3,Dampierre-sur-Salon,10.3,73,Gray,16.2,,Seveux,6.1,,,carreaux INSEE
+70199,Dampvalley-lès-Colombe,118,Vesoul,5.9,Vesoul,7.9,100,Lure,21.4,,Grands Bois (Les),6.2,,,carreaux INSEE
+70200,Dampvalley-Saint-Pancras,44,Saint-Loup-sur-Semouse,9.1,Saint-Loup-sur-Semouse,17.1,98,Saint-Rémy-en-Comté,21.5,,Vauvillers,7.4,,,carreaux INSEE
+70201,Delain,186,Dampierre-sur-Salon,6.4,Dampierre-sur-Salon,14.4,73,Champlitte,19.7,,Framont,5.9,,,carreaux INSEE
+70202,Demangevelle,256,Passavant-la-Rochère,7.2,Passavant-la-Rochère,15.2,79,Saint-Rémy-en-Comté,23.4,,Corre,3.8,,,carreaux INSEE
+70203,La Demie,161,Vesoul,5.7,Vesoul,7.7,100,Port-sur-Saône,23.4,,Grands Bois (Les),12.6,,,carreaux INSEE
+70204,Denèvre,145,Dampierre-sur-Salon,5.1,Dampierre-sur-Salon,13.1,73,Gray,18.9,,Framont,6.7,,,carreaux INSEE
+70205,Échavanne,199,Ronchamp,9.0,Héricourt,14.2,99,Ronchamp,17.0,,Chenebier,2.8,oui,,carreaux INSEE
+70206,Échenans-sous-Mont-Vaudois,567,Héricourt,5.9,Héricourt,7.9,99,Lure,23.5,,Chenebier,9.3,,,carreaux INSEE
+70207,Échenoz-la-Méline,3158,Vesoul,3.1,Vesoul,5.1,100,Port-sur-Saône,20.3,,Mailley,11.2,,,carreaux INSEE
+70208,Échenoz-le-Sec,277,Vesoul,9.8,Vesoul,11.8,100,Rioz,20.6,,Mailley,11.7,,,carreaux INSEE
+70210,Écromagny,149,Faucogney-et-la-Mer,7.2,Faucogney-et-la-Mer,15.2,86,Lure,16.3,,Melisey,6.0,,,carreaux INSEE
+70211,Écuelle,72,Champlitte,6.0,Champlitte,14.0,87,Gray,14.3,,Vars Ecuelle,2.9,,,carreaux INSEE
+70213,Éhuns,223,Luxeuil-les-Bains,9.8,Luxeuil-les-Bains,11.8,100,Lure,19.8,,Saulx,11.0,,,carreaux INSEE
+70214,Équevilley,121,Saint-Rémy-en-Comté,14.0,Luxeuil-les-Bains,18.6,100,Vesoul,20.1,,Conflans sur Lanterne,6.5,oui,,carreaux INSEE
+70215,Errevet,271,Champagney,9.5,Champagney,17.5,50,Héricourt,18.9,,Plancher Bas,7.3,,,carreaux INSEE
+70216,Esboz-Brest,447,Luxeuil-les-Bains,6.1,Luxeuil-les-Bains,8.1,100,Lure,18.1,,Froideconche,4.5,,,carreaux INSEE
+70217,Esmoulières,95,Faucogney-et-la-Mer,6.4,Faucogney-et-la-Mer,14.4,86,Luxeuil-les-Bains,20.3,,Raddon Breuchotte,12.5,,,carreaux INSEE
+70218,Esmoulins,127,Gray,5.4,Gray,7.4,99,Valay,19.8,,Apremont,3.6,,,carreaux INSEE
+70219,Esprels,699,Villersexel,4.5,Villersexel,12.5,90,Vesoul,17.5,Esprels,Esprels,1.2,,,carreaux INSEE
+70220,Essertenne-et-Cecey,427,Autrey-lès-Gray,10.9,Gray,13.2,99,Autrey-lès-Gray,18.9,,Apremont,8.0,oui,,carreaux INSEE
+70221,Étobon,273,Ronchamp,10.3,Héricourt,14.9,99,Ronchamp,18.3,Etobon Belverne,Etobon Belverne,0.6,oui,,carreaux INSEE
+70222,Étrelles-et-la-Montbleuse,105,Gy,8.9,Gy,16.9,95,Fretigney,17.5,,Frasne le Château,4.0,,,carreaux INSEE
+70224,Étuz,713,Marnay,13.2,Marnay,21.2,96,Rioz,22.1,,Rive de l'Ognon (La),1.6,,,carreaux INSEE
+70225,Fahy-lès-Autrey,97,Autrey-lès-Gray,3.7,Autrey-lès-Gray,11.7,45,Gray,15.0,,Auvet,3.9,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70226,Fallon,306,Villersexel,7.9,Villersexel,15.9,90,Lure,24.5,Fallon,Fallon,0.7,,,carreaux INSEE
+70227,Faucogney-et-la-Mer,454,Faucogney-et-la-Mer,1.4,Faucogney-et-la-Mer,9.4,86,Luxeuil-les-Bains,15.6,,Raddon Breuchotte,7.7,,,carreaux INSEE
+70228,Faverney,980,Saint-Rémy-en-Comté,8.8,Saint-Rémy-en-Comté,16.8,66,Port-sur-Saône,18.5,Lanterne (La),Lanterne (La),1.1,,,carreaux INSEE
+70229,Faymont,253,Ronchamp,15.0,Lure,17.1,100,Héricourt,18.4,,Moffans,7.4,oui,,carreaux INSEE
+70230,Fédry,92,Lavoncourt,10.2,Lavoncourt,18.2,52,Scey-sur-Saône,18.9,,Soing,4.8,,,carreaux INSEE
+70231,Ferrières-lès-Ray,41,Lavoncourt,8.9,Lavoncourt,16.9,52,Dampierre-sur-Salon,20.1,,Vellexon,5.5,,,carreaux INSEE
+70232,Ferrières-lès-Scey,132,Scey-sur-Saône,3.7,Scey-sur-Saône,11.7,92,Port-sur-Saône,14.6,,Traves,8.3,,,carreaux INSEE
+70233,Les Fessey,126,Faucogney-et-la-Mer,6.6,Luxeuil-les-Bains,13.5,100,Faucogney-et-la-Mer,14.6,,Raddon Breuchotte,6.0,oui,,carreaux INSEE
+70234,Filain,217,Montbozon,8.6,Vesoul,16.3,100,Montbozon,16.6,,Dampierre sur Linotte,6.3,oui,,carreaux INSEE
+70235,Flagy,136,Vesoul,9.2,Vesoul,11.2,100,Port-sur-Saône,19.3,,Saulx,10.3,,,carreaux INSEE
+70236,Fleurey-lès-Faverney,452,Port-sur-Saône,8.6,Port-sur-Saône,16.6,85,Vesoul,17.6,Fleurey les Faverney,Fleurey les Faverney,0.8,,,carreaux INSEE
+70237,Fleurey-lès-Lavoncourt,110,Lavoncourt,5.2,Lavoncourt,13.2,52,Combeaufontaine,17.8,,Vauconcourt,3.6,,,carreaux INSEE
+70238,Fleurey-lès-Saint-Loup,127,Saint-Loup-sur-Semouse,5.8,Saint-Loup-sur-Semouse,13.8,98,Luxeuil-les-Bains,16.0,,Aillevillers,5.5,,,carreaux INSEE
+70239,Fondremand,205,Rioz,6.3,Rioz,14.3,90,Fretigney,16.2,,Mailley,9.3,,,carreaux INSEE
+70240,Fontaine-lès-Luxeuil,1327,Fougerolles,7.7,Luxeuil-les-Bains,10.1,100,Fougerolles,15.7,Fontaine les Luxeuil,Fontaine les Luxeuil,1.3,oui,,carreaux INSEE
+70242,Fontenois-la-Ville,142,Saint-Loup-sur-Semouse,12.7,Saint-Loup-sur-Semouse,20.7,98,Passavant-la-Rochère,22.4,,Vauvillers,6.6,,,carreaux INSEE
+70243,Fontenois-lès-Montbozon,305,Montbozon,2.3,Montbozon,10.3,44,Vesoul,19.7,,Dampierre sur Linotte,3.7,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70244,Fouchécourt,120,Jussey,8.7,Jussey,16.7,86,Saint-Rémy-en-Comté,19.2,,Amance,5.9,,,carreaux INSEE
+70245,Fougerolles-Saint-Valbert,3764,Fougerolles,2.9,Luxeuil-les-Bains,10.8,100,Fougerolles,10.9,,Corbenay,7.0,oui,,carreaux INSEE
+70247,Fouvent-Saint-Andoche,197,Lavoncourt,11.4,Lavoncourt,19.4,52,Dampierre-sur-Salon,21.5,Fouvent,Fouvent,1.4,,,carreaux INSEE
+70248,Frahier-et-Chatebier,1378,Ronchamp,9.6,Héricourt,15.5,99,Ronchamp,17.6,,Chenebier,4.2,oui,,carreaux INSEE
+70249,Francalmont,121,Saint-Loup-sur-Semouse,6.2,Saint-Loup-sur-Semouse,14.2,98,Luxeuil-les-Bains,14.8,,Conflans sur Lanterne,7.0,,,carreaux INSEE
+70250,Franchevelle,491,Lure,9.3,Lure,11.3,100,Luxeuil-les-Bains,14.0,,Cinq Villages (Les),6.8,,,carreaux INSEE
+70251,Francourt,100,Lavoncourt,5.5,Lavoncourt,13.5,52,Dampierre-sur-Salon,21.1,,Vauconcourt,8.4,,,carreaux INSEE
+70252,Framont,176,Champlitte,6.6,Champlitte,14.6,87,Gray,17.8,Framont,Framont,0.8,,,carreaux INSEE
+70253,Frasne-le-Château,294,Fretigney,6.1,Fretigney,14.1,76,Gy,16.1,Frasne le Château,Frasne le Château,0.8,,,carreaux INSEE
+70254,Frédéric-Fontaine,278,Ronchamp,7.1,Lure,13.9,100,Ronchamp,15.1,,Clairegoutte,3.1,oui,,carreaux INSEE
+70255,Fresne-Saint-Mamès,491,Fretigney,10.3,Fretigney,18.3,76,Lavoncourt,21.7,Fresne Saint Mames,Fresne Saint Mames,1.0,,,carreaux INSEE
+70256,Fresse,687,Servance-Miellin,13.4,Lure,19.7,100,Servance-Miellin,21.4,Fresse,Fresse,2.6,oui,,carreaux INSEE
+70257,Fretigney-et-Velloreille,764,Fretigney,1.2,Fretigney,9.2,76,Gy,18.9,,Frasne le Château,5.3,,,carreaux INSEE
+70258,Froideconche,1960,Luxeuil-les-Bains,2.9,Luxeuil-les-Bains,4.9,100,Lure,17.5,Froideconche,Froideconche,1.6,,,carreaux INSEE
+70259,Froideterre,359,Lure,4.9,Lure,6.9,100,Ronchamp,18.2,,Cote (La),7.0,,,carreaux INSEE
+70260,Frotey-lès-Lure,689,Lure,6.4,Lure,8.4,100,Ronchamp,18.0,,Lyoffans,3.5,,,carreaux INSEE
+70261,Frotey-lès-Vesoul,1354,Vesoul,2.6,Vesoul,4.6,100,Port-sur-Saône,18.7,,Grands Bois (Les),10.0,,,carreaux INSEE
+70262,Genevreuille,148,Lure,8.6,Lure,10.6,100,Vesoul,17.4,,Grands Bois (Les),9.6,,,carreaux INSEE
+70263,Genevrey,247,Luxeuil-les-Bains,12.5,Luxeuil-les-Bains,14.5,100,Vesoul,17.6,,Saulx,5.5,,,carreaux INSEE
+70265,Germigney,145,Gray,8.5,Gray,10.5,99,Valay,18.8,,Apremont,3.2,,,carreaux INSEE
+70267,Gevigney-et-Mercey,532,Jussey,2.8,Jussey,10.8,86,Combeaufontaine,18.3,,Amance,12.0,,,carreaux INSEE
+70268,Gézier-et-Fontenelay,219,Gy,11.2,Gy,19.2,95,Marnay,21.9,,Rive de l'Ognon (La),5.5,,,carreaux INSEE
+70269,Girefontaine,30,Saint-Loup-sur-Semouse,10.4,Saint-Loup-sur-Semouse,18.4,98,Saint-Rémy-en-Comté,20.7,,Vauvillers,6.6,,,carreaux INSEE
+70271,Gouhenans,357,Villersexel,10.0,Lure,12.3,100,Villersexel,18.0,,Aynans (Les),5.3,oui,,carreaux INSEE
+70272,Gourgeon,188,Combeaufontaine,3.1,Combeaufontaine,11.1,91,Scey-sur-Saône,18.7,,Vauconcourt,9.1,,,carreaux INSEE
+70273,Grammont,67,Villersexel,9.3,Villersexel,17.3,90,Lure,23.7,,Fallon,4.3,,,carreaux INSEE
+70274,Grandecourt,47,Lavoncourt,7.8,Lavoncourt,15.8,52,Combeaufontaine,18.3,,Vauconcourt,4.3,,,carreaux INSEE
+70275,Grandvelle-et-le-Perrenot,383,Fretigney,4.9,Fretigney,12.9,76,Vesoul,17.9,,Mailley,4.6,,,carreaux INSEE
+70276,Granges-la-Ville,181,Villersexel,11.6,Héricourt,17.7,99,Lure,19.6,,Saulnot,4.7,oui,,carreaux INSEE
+70277,Granges-le-Bourg,379,Villersexel,12.1,Héricourt,16.7,99,Villersexel,20.1,,Saulnot,3.8,oui,,carreaux INSEE
+70278,Grattery,217,Port-sur-Saône,3.3,Port-sur-Saône,11.3,85,Vesoul,12.0,,Fleurey les Faverney,11.5,,,carreaux INSEE
+70279,Gray,5365,Gray,2.0,Gray,4.0,99,Autrey-lès-Gray,16.7,,Nantilly,5.7,,,carreaux INSEE
+70280,Gray-la-Ville,928,Gray,2.5,Gray,4.5,99,Autrey-lès-Gray,17.0,,Nantilly,6.0,,,carreaux INSEE
+70282,Gy,1049,Gy,1.4,Gy,9.4,95,Gray,18.6,,Bucey les Gy,3.6,,,carreaux INSEE
+70283,Haut-du-Them-Château-Lambert,449,Servance-Miellin,4.2,Servance-Miellin,12.2,84,Faucogney-et-la-Mer,25.0,,Melisey,14.5,,,carreaux INSEE
+70284,Hautevelle,253,Saint-Loup-sur-Semouse,5.6,Saint-Loup-sur-Semouse,13.6,98,Luxeuil-les-Bains,13.8,,Fontaine les Luxeuil,5.3,,,carreaux INSEE
+70285,Héricourt,10621,Héricourt,2.4,Héricourt,4.4,99,Lure,21.8,,Chenebier,9.9,,,carreaux INSEE
+70286,Hugier,115,Marnay,7.6,Marnay,15.6,96,Valay,15.9,,Pesmes,11.4,,,carreaux INSEE
+70287,Hurecourt,48,Saint-Rémy-en-Comté,10.2,Saint-Rémy-en-Comté,18.2,66,Passavant-la-Rochère,19.7,,Vauvillers,3.5,,,carreaux INSEE
+70288,Hyet,118,Rioz,5.4,Rioz,13.4,90,Vesoul,16.3,,Loulans Verchamp,10.1,,,carreaux INSEE
+70289,Igny,202,Gy,11.8,Gray,18.9,99,Gy,19.8,,Seveux,10.7,oui,,carreaux INSEE
+70290,Jasney,190,Saint-Loup-sur-Semouse,10.9,Saint-Loup-sur-Semouse,18.9,98,Saint-Rémy-en-Comté,19.8,,Conflans sur Lanterne,7.8,,,carreaux INSEE
+70291,Jonvelle,100,Passavant-la-Rochère,11.1,Passavant-la-Rochère,19.1,79,Jussey,25.2,,Corre,5.8,,,carreaux INSEE
+70292,Jussey,1558,Jussey,2.5,Jussey,10.5,86,Combeaufontaine,21.6,,Ormoy,11.1,,,carreaux INSEE
+70293,Lambrey,68,Jussey,6.5,Jussey,14.5,86,Combeaufontaine,16.3,,Amance,12.4,,,carreaux INSEE
+70294,Lantenot,369,Lure,8.4,Lure,10.4,100,Luxeuil-les-Bains,15.7,,Melisey,7.3,,,carreaux INSEE
+70295,La Lanterne-et-les-Armonts,185,Faucogney-et-la-Mer,8.5,Luxeuil-les-Bains,15.4,100,Lure,16.4,,Melisey,7.7,oui,,carreaux INSEE
+70296,Larians-et-Munans,291,Montbozon,7.9,Montbozon,15.9,44,Rioz,23.5,,Loulans Verchamp,4.6,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70297,Larret,63,Champlitte,10.9,Champlitte,18.9,87,Lavoncourt,20.2,,Fouvent,4.7,,,carreaux INSEE
+70298,Lavigney,129,Combeaufontaine,6.3,Combeaufontaine,14.3,91,Lavoncourt,20.4,,Vauconcourt,7.6,,,carreaux INSEE
+70299,Lavoncourt,331,Lavoncourt,1.0,Lavoncourt,9.0,52,Dampierre-sur-Salon,18.5,,Vauconcourt,5.0,,,carreaux INSEE
+70301,Lieffrans,50,Fretigney,5.3,Fretigney,13.3,76,Rioz,20.5,,Mailley,7.2,,,carreaux INSEE
+70302,Lieucourt,71,Valay,3.2,Valay,11.2,66,Gray,12.6,,Pesmes,11.4,,,carreaux INSEE
+70303,Liévans,152,Lure,12.5,Lure,14.5,100,Vesoul,15.4,,Grands Bois (Les),5.4,,,carreaux INSEE
+70304,Linexert,115,Lure,7.4,Lure,9.4,100,Luxeuil-les-Bains,16.1,,Melisey,8.6,,,carreaux INSEE
+70305,Lœuilley,93,Autrey-lès-Gray,9.1,Autrey-lès-Gray,17.1,45,Gray,20.4,,Auvet,12.0,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70306,Lomont,482,Lure,12.0,Lure,14.0,100,Héricourt,16.4,,Moffans,4.9,,,carreaux INSEE
+70307,Longevelle,116,Villersexel,7.3,Lure,15.1,100,Villersexel,15.3,,Aynans (Les),5.9,oui,,carreaux INSEE
+70308,La Longine,192,Faucogney-et-la-Mer,6.6,Faucogney-et-la-Mer,14.6,86,Luxeuil-les-Bains,19.8,,Raddon Breuchotte,12.0,,,carreaux INSEE
+70309,Loulans-Verchamp,460,Montbozon,5.4,Montbozon,13.4,44,Rioz,19.7,Loulans Verchamp,Loulans Verchamp,0.9,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70310,Lure,7877,Lure,2.1,Lure,4.1,100,Luxeuil-les-Bains,17.1,,Cote (La),6.4,,,carreaux INSEE
+70311,Luxeuil-les-Bains,6663,Luxeuil-les-Bains,3.0,Luxeuil-les-Bains,5.0,100,Lure,17.1,,Froideconche,4.3,,,carreaux INSEE
+70312,Luze,836,Héricourt,5.3,Héricourt,7.3,99,Lure,20.2,,Chenebier,6.8,,,carreaux INSEE
+70313,Lyoffans,452,Lure,8.2,Lure,10.2,100,Héricourt,16.9,Lyoffans,Lyoffans,1.0,,,carreaux INSEE
+70314,Magnivray,162,Luxeuil-les-Bains,9.5,Luxeuil-les-Bains,11.5,100,Lure,14.8,,Froideconche,7.4,,,carreaux INSEE
+70315,Magnoncourt,390,Saint-Loup-sur-Semouse,3.6,Saint-Loup-sur-Semouse,11.6,98,Luxeuil-les-Bains,15.2,,Corbenay,4.8,,,carreaux INSEE
+70316,Le Magnoray,88,Vesoul,12.0,Vesoul,14.0,100,Rioz,20.5,,Mailley,9.9,,,carreaux INSEE
+70317,Les Magny,142,Villersexel,3.5,Villersexel,11.5,90,Lure,20.4,,Esprels,4.4,,,carreaux INSEE
+70318,Magny-Danigon,450,Ronchamp,6.9,Lure,12.2,100,Ronchamp,14.9,,Clairegoutte,3.7,oui,,carreaux INSEE
+70319,Magny-Jobert,137,Lure,8.6,Lure,10.6,100,Héricourt,16.8,,Lyoffans,1.6,,,carreaux INSEE
+70320,Magny-lès-Jussey,94,Jussey,9.3,Jussey,17.3,86,Saint-Rémy-en-Comté,21.1,,Ormoy,7.0,,,carreaux INSEE
+70321,Magny-Vernois,1372,Lure,3.9,Lure,5.9,100,Luxeuil-les-Bains,18.7,,Aynans (Les),7.3,,,carreaux INSEE
+70322,Mailleroncourt-Charette,277,Luxeuil-les-Bains,16.0,Luxeuil-les-Bains,18.0,100,Vesoul,18.1,,Saulx,6.0,,,carreaux INSEE
+70323,Mailleroncourt-Saint-Pancras,174,Passavant-la-Rochère,10.7,Passavant-la-Rochère,18.7,79,Saint-Loup-sur-Semouse,19.4,,Vauvillers,2.9,,,carreaux INSEE
+70324,Mailley-et-Chazelot,610,Fretigney,9.1,Vesoul,14.4,100,Fretigney,17.1,Mailley,Mailley,1.7,oui,,carreaux INSEE
+70325,Maizières,317,Fretigney,6.3,Fretigney,14.3,76,Rioz,16.2,,Mailley,6.8,,,carreaux INSEE
+70326,La Malachère,297,Rioz,2.7,Rioz,10.7,90,Vesoul,18.4,,Chenalot (Le),10.3,,,carreaux INSEE
+70327,Malans,135,Valay,10.5,Valay,18.5,66,Gray,18.9,,Pesmes,4.1,,,carreaux INSEE
+70328,Malbouhans,337,Ronchamp,5.6,Lure,11.5,100,Ronchamp,13.6,,Cote (La),4.1,oui,,carreaux INSEE
+70329,Malvillers,68,Combeaufontaine,6.8,Combeaufontaine,14.8,91,Scey-sur-Saône,22.4,,Vauconcourt,11.7,,,carreaux INSEE
+70330,Mandrevillars,344,Héricourt,7.1,Héricourt,9.1,99,Ronchamp,24.0,,Chenebier,10.8,,,carreaux INSEE
+70331,Mantoche,458,Gray,7.8,Gray,9.8,99,Autrey-lès-Gray,17.6,,Apremont,4.0,,,carreaux INSEE
+70332,Marast,44,Villersexel,6.9,Villersexel,14.9,90,Lure,19.9,,Esprels,4.1,,,carreaux INSEE
+70334,Marnay,1528,Marnay,1.7,Marnay,9.7,96,Gray,21.3,,Pin,7.9,,,carreaux INSEE
+70335,Maussans,56,Montbozon,6.0,Montbozon,14.0,44,Rioz,24.8,,Loulans Verchamp,5.9,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70336,Mélecey,137,Villersexel,7.0,Villersexel,15.0,90,Lure,23.0,,Fallon,2.0,,,carreaux INSEE
+70337,Melin,52,Combeaufontaine,5.3,Combeaufontaine,13.3,91,Jussey,20.3,,Vauconcourt,11.2,,,carreaux INSEE
+70338,Melincourt,224,Saint-Rémy-en-Comté,7.5,Saint-Rémy-en-Comté,15.5,66,Saint-Loup-sur-Semouse,21.0,,Polaincourt,4.9,,,carreaux INSEE
+70339,Mélisey,1625,Lure,9.5,Lure,11.5,100,Ronchamp,19.0,Melisey,Melisey,1.8,,,carreaux INSEE
+70340,Membrey,208,Lavoncourt,5.2,Lavoncourt,13.2,52,Dampierre-sur-Salon,14.8,,Seveux,4.6,,,carreaux INSEE
+70341,Menoux,293,Saint-Rémy-en-Comté,3.4,Saint-Rémy-en-Comté,11.4,66,Port-sur-Saône,23.7,,Amance,4.8,,,carreaux INSEE
+70342,Mercey-sur-Saône,127,Dampierre-sur-Salon,8.3,Dampierre-sur-Salon,16.3,73,Gray,19.8,,Seveux,5.2,,,carreaux INSEE
+70343,Mersuay,287,Saint-Rémy-en-Comté,9.5,Saint-Rémy-en-Comté,17.5,66,Port-sur-Saône,21.6,,Lanterne (La),3.9,,,carreaux INSEE
+70344,Meurcourt,345,Luxeuil-les-Bains,13.0,Luxeuil-les-Bains,15.0,100,Vesoul,20.4,,Conflans sur Lanterne,6.3,,,carreaux INSEE
+70347,Mignavillers,365,Villersexel,10.8,Lure,16.7,100,Villersexel,18.8,,Saulnot,7.9,oui,,carreaux INSEE
+70348,Moffans-et-Vacheresse,609,Lure,10.0,Lure,12.0,100,Héricourt,20.4,Moffans,Moffans,1.2,,,carreaux INSEE
+70349,Moimay,240,Villersexel,4.6,Villersexel,12.6,90,Lure,17.7,,Esprels,3.4,,,carreaux INSEE
+70350,Molay,66,Combeaufontaine,9.8,Combeaufontaine,17.8,91,Lavoncourt,23.0,,Vauconcourt,11.5,,,carreaux INSEE
+70351,Mollans,244,Lure,10.8,Lure,12.8,100,Vesoul,17.0,,Grands Bois (Les),7.8,,,carreaux INSEE
+70352,La Montagne,37,Faucogney-et-la-Mer,10.3,Faucogney-et-la-Mer,18.3,86,Luxeuil-les-Bains,23.1,,Raddon Breuchotte,15.3,,,carreaux INSEE
+70353,Montagney,488,Valay,7.5,Valay,15.5,66,Marnay,18.8,,Pesmes,7.8,,,carreaux INSEE
+70355,Montarlot-lès-Rioz,313,Rioz,8.5,Rioz,16.5,90,Fretigney,21.7,,Chenalot (Le),5.7,,,carreaux INSEE
+70356,Montboillon,308,Fretigney,12.8,Fretigney,20.8,76,Gy,22.3,,Rive de l'Ognon (La),4.8,,,carreaux INSEE
+70357,Montbozon,553,Montbozon,1.2,Montbozon,9.2,44,Vesoul,22.5,,Loulans Verchamp,4.6,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70358,Montcey,264,Vesoul,8.4,Vesoul,10.4,100,Lure,22.5,,Saulx,9.1,,,carreaux INSEE
+70359,Montcourt,52,Passavant-la-Rochère,7.9,Passavant-la-Rochère,15.9,79,Jussey,23.0,,Corre,2.8,,,carreaux INSEE
+70360,Montdoré,69,Passavant-la-Rochère,8.7,Passavant-la-Rochère,16.7,79,Saint-Rémy-en-Comté,20.4,,Vauvillers,1.6,,,carreaux INSEE
+70361,Montessaux,178,Lure,8.9,Lure,10.9,100,Ronchamp,18.0,,Melisey,3.1,,,carreaux INSEE
+70362,Montigny-lès-Cherlieu,118,Jussey,9.9,Jussey,17.9,86,Combeaufontaine,22.9,,Ormoy,18.7,,,carreaux INSEE
+70363,Montigny-lès-Vesoul,633,Vesoul,7.8,Vesoul,9.8,100,Port-sur-Saône,16.6,,Combes (Les),8.7,,,carreaux INSEE
+70364,Montjustin-et-Velotte,122,Villersexel,11.8,Lure,17.2,100,Vesoul,18.8,,Borey,4.2,oui,,carreaux INSEE
+70366,Villers-Chemin-et-Mont-lès-Étrelles,124,Gy,5.8,Gy,13.8,95,Fretigney,16.1,,Frasne le Château,4.2,,,carreaux INSEE
+70367,Mont-le-Vernois,185,Vesoul,10.9,Vesoul,12.9,100,Scey-sur-Saône,20.1,,Combes (Les),6.0,,,carreaux INSEE
+70368,Montot,139,Dampierre-sur-Salon,6.9,Dampierre-sur-Salon,14.9,73,Gray,17.5,,Framont,5.6,,,carreaux INSEE
+70369,Mont-Saint-Léger,49,Lavoncourt,1.8,Lavoncourt,9.8,52,Combeaufontaine,18.4,,Vauconcourt,4.4,,,carreaux INSEE
+70371,Montureux-et-Prantigny,189,Dampierre-sur-Salon,5.2,Gray,10.5,99,Dampierre-sur-Salon,13.2,Montureux,Montureux,0.9,oui,,carreaux INSEE
+70372,Montureux-lès-Baulay,164,Jussey,7.6,Jussey,15.6,86,Saint-Rémy-en-Comté,18.5,,Amance,8.1,,,carreaux INSEE
+70373,La Roche-Morey,297,Lavoncourt,11.0,Lavoncourt,19.0,52,Combeaufontaine,19.6,,Vauconcourt,8.0,,,carreaux INSEE
+70374,Motey-Besuche,95,Valay,8.1,Valay,16.1,66,Marnay,19.2,,Pesmes,8.8,,,carreaux INSEE
+70376,Nantilly,443,Autrey-lès-Gray,4.0,Gray,8.8,99,Autrey-lès-Gray,12.0,Nantilly,Nantilly,0.7,oui,,carreaux INSEE
+70378,Navenne,1579,Vesoul,2.3,Vesoul,4.3,100,Port-sur-Saône,19.9,,Mailley,11.9,,,carreaux INSEE
+70380,Neurey-en-Vaux,138,Vesoul,14.0,Vesoul,16.0,100,Luxeuil-les-Bains,20.0,,Conflans sur Lanterne,8.0,,,carreaux INSEE
+70381,Neurey-lès-la-Demie,355,Vesoul,7.0,Vesoul,9.0,100,Port-sur-Saône,23.9,,Dampierre sur Linotte,12.8,,,carreaux INSEE
+70383,Neuvelle-lès-Cromary,443,Rioz,3.7,Rioz,11.7,90,Vesoul,23.4,,Voray sur l'Ognon,8.1,,,carreaux INSEE
+70384,Neuvelle-lès-la-Charité,221,Fretigney,6.1,Fretigney,14.1,76,Vesoul,20.9,,Combes (Les),7.1,,,carreaux INSEE
+70385,La Neuvelle-lès-Lure,302,Lure,7.3,Lure,9.3,100,Ronchamp,15.7,,Cote (La),6.2,,,carreaux INSEE
+70386,La Neuvelle-lès-Scey,171,Scey-sur-Saône,4.2,Scey-sur-Saône,12.2,92,Combeaufontaine,12.6,,Traves,9.7,,,carreaux INSEE
+70387,Noidans-le-Ferroux,646,Fretigney,9.9,Fretigney,17.9,76,Scey-sur-Saône,18.9,,Combes (Les),4.6,,,carreaux INSEE
+70388,Noidans-lès-Vesoul,1973,Vesoul,3.3,Vesoul,5.3,100,Port-sur-Saône,19.2,,Mailley,10.2,,,carreaux INSEE
+70389,Noiron,58,Valay,6.3,Gray,8.5,99,Valay,14.3,,Apremont,9.6,oui,,carreaux INSEE
+70390,Noroy-le-Bourg,506,Vesoul,10.9,Vesoul,12.9,100,Lure,19.7,Grands Bois (Les),Grands Bois (Les),1.1,,,carreaux INSEE
+70392,Oigney,48,Combeaufontaine,7.1,Combeaufontaine,15.1,91,Jussey,16.9,,Vauconcourt,12.6,,,carreaux INSEE
+70393,Oiselay-et-Grachaux,437,Fretigney,7.7,Fretigney,15.7,76,Gy,17.4,Oiselay,Oiselay,0.9,,,carreaux INSEE
+70394,Onay,61,Valay,8.5,Gray,12.5,99,Valay,16.5,,Velesmes,5.4,oui,,carreaux INSEE
+70395,Oppenans,65,Villersexel,7.9,Villersexel,15.9,90,Lure,17.3,,Borey,2.8,,,carreaux INSEE
+70396,Oricourt,31,Villersexel,9.3,Lure,16.9,100,Villersexel,17.3,,Borey,4.2,oui,,carreaux INSEE
+70397,Ormenans,84,Montbozon,5.2,Montbozon,13.2,44,Rioz,20.1,,Loulans Verchamp,1.2,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70398,Ormoiche,69,Luxeuil-les-Bains,7.0,Luxeuil-les-Bains,9.0,100,Saint-Loup-sur-Semouse,18.0,,Froideconche,8.2,,,carreaux INSEE
+70399,Ormoy,205,Jussey,11.9,Jussey,19.9,86,Passavant-la-Rochère,20.2,Ormoy,Ormoy,0.7,,,carreaux INSEE
+70400,Ouge,106,Jussey,16.2,Jussey,24.2,86,Combeaufontaine,25.4,,Fouvent,19.1,,,carreaux INSEE
+70401,Ovanches,155,Scey-sur-Saône,5.1,Scey-sur-Saône,13.1,92,Port-sur-Saône,19.8,,Traves,3.5,,,carreaux INSEE
+70402,Oyrières,365,Champlitte,7.5,Gray,12.5,99,Champlitte,15.5,,Vars Ecuelle,3.2,oui,,carreaux INSEE
+70403,Palante,242,Lure,8.1,Lure,10.1,100,Ronchamp,16.5,,Lyoffans,3.0,,,carreaux INSEE
+70404,Passavant-la-Rochère,524,Passavant-la-Rochère,1.2,Passavant-la-Rochère,9.2,79,Saint-Rémy-en-Comté,27.9,,Corre,8.4,,,carreaux INSEE
+70405,Pennesières,192,Rioz,7.0,Rioz,15.0,90,Vesoul,15.1,,Mailley,11.3,,,carreaux INSEE
+70406,Percey-le-Grand,84,Champlitte,10.6,Champlitte,18.6,87,Autrey-lès-Gray,25.3,,Framont,16.3,,,carreaux INSEE
+70407,Perrouse,277,Rioz,9.6,Rioz,17.6,90,Vesoul,28.4,,Voray sur l'Ognon,4.1,,,carreaux INSEE
+70408,Pesmes,1083,Valay,8.8,Gray,16.0,99,Valay,16.8,Pesmes,Pesmes,1.5,oui,,carreaux INSEE
+70409,Pierrecourt,103,Champlitte,8.3,Champlitte,16.3,87,Lavoncourt,24.0,,Fouvent,8.4,,,carreaux INSEE
+70410,Pin,732,Marnay,7.7,Marnay,15.7,96,Gy,22.1,Pin,Pin,0.8,,,carreaux INSEE
+70411,La Pisseure,37,Saint-Loup-sur-Semouse,5.5,Saint-Loup-sur-Semouse,13.5,98,Luxeuil-les-Bains,19.4,,Conflans sur Lanterne,6.5,,,carreaux INSEE
+70412,Plainemont,63,Saint-Loup-sur-Semouse,6.9,Saint-Loup-sur-Semouse,14.9,98,Luxeuil-les-Bains,20.6,,Conflans sur Lanterne,5.1,,,carreaux INSEE
+70413,Plancher-Bas,1846,Champagney,6.9,Champagney,14.9,50,Ronchamp,18.1,Plancher Bas,Plancher Bas,2.5,,,carreaux INSEE
+70414,Plancher-les-Mines,839,Champagney,10.6,Champagney,18.6,50,Ronchamp,21.8,Plancher les Mines,Plancher les Mines,1.1,,,carreaux INSEE
+70415,Polaincourt-et-Clairefontaine,592,Saint-Rémy-en-Comté,7.6,Saint-Rémy-en-Comté,15.6,66,Passavant-la-Rochère,21.1,Polaincourt,Polaincourt,1.0,,,carreaux INSEE
+70416,Pomoy,197,Lure,10.9,Lure,12.9,100,Vesoul,14.6,,Grands Bois (Les),8.5,,,carreaux INSEE
+70417,Pontcey,291,Scey-sur-Saône,7.6,Vesoul,13.3,100,Scey-sur-Saône,15.6,,Traves,6.8,oui,,carreaux INSEE
+70418,La Romaine,520,Fretigney,7.2,Fretigney,15.2,76,Gy,24.1,,Fresne Saint Mames,3.4,,,carreaux INSEE
+70419,Pont-du-Bois,115,Passavant-la-Rochère,8.1,Passavant-la-Rochère,16.1,79,Saint-Rémy-en-Comté,24.9,,Vauvillers,5.7,,,carreaux INSEE
+70420,Pont-sur-l'Ognon,62,Villersexel,5.5,Villersexel,13.5,90,Vesoul,20.3,,Esprels,3.6,,,carreaux INSEE
+70421,Port-sur-Saône,2949,Port-sur-Saône,2.0,Port-sur-Saône,10.0,85,Vesoul,14.1,,Fleurey les Faverney,9.0,,,carreaux INSEE
+70422,Poyans,143,Autrey-lès-Gray,5.0,Autrey-lès-Gray,13.0,45,Gray,13.5,,Nantilly,5.0,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70423,Preigney,113,Combeaufontaine,9.7,Combeaufontaine,17.7,91,Jussey,23.2,,Vauconcourt,14.5,,,carreaux INSEE
+70425,La Proiselière-et-Langle,141,Faucogney-et-la-Mer,7.3,Luxeuil-les-Bains,11.4,100,Faucogney-et-la-Mer,15.3,,Raddon Breuchotte,4.5,oui,,carreaux INSEE
+70426,Provenchère,235,Port-sur-Saône,8.2,Vesoul,15.7,100,Port-sur-Saône,16.2,,Fleurey les Faverney,5.6,oui,,carreaux INSEE
+70427,Purgerot,327,Port-sur-Saône,10.3,Port-sur-Saône,18.3,85,Combeaufontaine,18.5,,Amance,7.0,,,carreaux INSEE
+70428,Pusey,1432,Vesoul,5.5,Vesoul,7.5,100,Port-sur-Saône,14.7,,Fleurey les Faverney,12.1,,,carreaux INSEE
+70429,Pusy-et-Épenoux,540,Vesoul,6.0,Vesoul,8.0,100,Port-sur-Saône,16.8,,Fleurey les Faverney,12.6,,,carreaux INSEE
+70430,La Quarte,61,Combeaufontaine,12.8,Combeaufontaine,20.8,91,Jussey,28.0,,Fouvent,16.3,,,carreaux INSEE
+70431,Quenoche,231,Rioz,5.2,Rioz,13.2,90,Vesoul,16.3,,Loulans Verchamp,9.1,,,carreaux INSEE
+70432,Quers,340,Lure,7.5,Lure,9.5,100,Luxeuil-les-Bains,11.1,,Cinq Villages (Les),3.1,,,carreaux INSEE
+70433,Quincey,1338,Vesoul,2.9,Vesoul,4.9,100,Port-sur-Saône,19.9,,Grands Bois (Les),10.7,,,carreaux INSEE
+70435,Raddon-et-Chapendu,849,Luxeuil-les-Bains,6.9,Luxeuil-les-Bains,8.9,100,Faucogney-et-la-Mer,15.6,Raddon Breuchotte,Raddon Breuchotte,1.5,,,carreaux INSEE
+70436,Raincourt,110,Jussey,5.3,Jussey,13.3,86,Combeaufontaine,24.7,,Ormoy,11.2,,,carreaux INSEE
+70437,Ranzevelle,16,Passavant-la-Rochère,8.8,Passavant-la-Rochère,16.8,79,Jussey,20.2,,Corre,1.8,,,carreaux INSEE
+70438,Ray-sur-Saône,209,Lavoncourt,7.2,Lavoncourt,15.2,52,Dampierre-sur-Salon,22.2,,Vellexon,3.6,,,carreaux INSEE
+70439,Raze,381,Scey-sur-Saône,10.7,Vesoul,15.8,100,Scey-sur-Saône,18.7,Combes (Les),Combes (Les),0.8,oui,,carreaux INSEE
+70440,Recologne,30,Lavoncourt,7.3,Lavoncourt,15.3,52,Dampierre-sur-Salon,18.0,,Seveux,7.2,,,carreaux INSEE
+70441,Recologne-lès-Rioz,288,Fretigney,5.1,Fretigney,13.1,76,Rioz,17.0,,Oiselay,9.3,,,carreaux INSEE
+70442,Renaucourt,116,Lavoncourt,2.9,Lavoncourt,10.9,52,Combeaufontaine,20.3,,Vauconcourt,6.3,,,carreaux INSEE
+70443,La Grande-Résie,87,Valay,6.9,Gray,10.8,99,Valay,14.9,,Pesmes,5.9,oui,,carreaux INSEE
+70444,La Résie-Saint-Martin,165,Valay,4.9,Valay,12.9,66,Gray,15.2,,Pesmes,5.6,,,carreaux INSEE
+70445,Rignovelle,122,Lure,10.8,Lure,12.8,100,Luxeuil-les-Bains,13.3,,Cinq Villages (Les),8.9,,,carreaux INSEE
+70446,Rigny,636,Gray,6.8,Gray,8.8,99,Dampierre-sur-Salon,17.9,,Montureux,5.4,,,carreaux INSEE
+70447,Rioz,2398,Rioz,2.1,Rioz,10.1,90,Vesoul,21.7,,Chenalot (Le),8.3,,,carreaux INSEE
+70448,Roche-et-Raucourt,153,Lavoncourt,6.7,Lavoncourt,14.7,52,Dampierre-sur-Salon,17.5,,Fouvent,6.0,,,carreaux INSEE
+70449,Roche-sur-Linotte-et-Sorans-les-Cordiers,71,Montbozon,5.8,Montbozon,13.8,44,Vesoul,21.1,,Loulans Verchamp,4.1,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70450,La Rochelle,40,Combeaufontaine,10.7,Combeaufontaine,18.7,91,Lavoncourt,25.3,,Vauconcourt,13.7,,,carreaux INSEE
+70451,Ronchamp,2737,Ronchamp,2.3,Ronchamp,10.3,27,Champagney,12.2,,Clairegoutte,5.1,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70452,Rosey,249,Fretigney,12.2,Vesoul,17.0,100,Fretigney,20.2,,Combes (Les),3.2,oui,,carreaux INSEE
+70453,La Rosière,80,Faucogney-et-la-Mer,10.7,Faucogney-et-la-Mer,18.7,86,Luxeuil-les-Bains,24.3,,Raddon Breuchotte,16.4,,,carreaux INSEE
+70454,Rosières-sur-Mance,53,Jussey,10.6,Jussey,18.6,86,Combeaufontaine,27.3,,Ormoy,19.0,,,carreaux INSEE
+70455,Roye,1484,Lure,4.5,Lure,6.5,100,Ronchamp,15.7,,Cote (La),3.8,,,carreaux INSEE
+70456,Ruhans,149,Rioz,7.3,Rioz,15.3,90,Montbozon,19.3,,Loulans Verchamp,6.7,,,carreaux INSEE
+70457,Rupt-sur-Saône,106,Scey-sur-Saône,5.5,Scey-sur-Saône,13.5,92,Port-sur-Saône,20.3,,Traves,6.4,,,carreaux INSEE
+70459,Saint-Barthélemy,1085,Ronchamp,8.7,Lure,13.0,100,Ronchamp,16.7,,Melisey,2.7,oui,,carreaux INSEE
+70460,Saint-Bresson,417,Faucogney-et-la-Mer,10.7,Luxeuil-les-Bains,14.2,100,Faucogney-et-la-Mer,18.7,,Raddon Breuchotte,6.3,oui,,carreaux INSEE
+70461,Saint-Broing,105,Gray,8.4,Gray,10.4,99,Gy,21.7,,Velesmes,4.7,,,carreaux INSEE
+70462,Saint-Ferjeux,78,Villersexel,5.7,Villersexel,13.7,90,Lure,19.9,,Fallon,5.8,,,carreaux INSEE
+70463,Saint-Gand,138,Fretigney,9.7,Fretigney,17.7,76,Gy,21.4,,Fresne Saint Mames,3.9,,,carreaux INSEE
+70464,Saint-Germain,1377,Lure,5.8,Lure,7.8,100,Ronchamp,17.5,,Melisey,5.2,,,carreaux INSEE
+70466,Saint-Loup-Nantouard,119,Gy,10.0,Gray,13.6,99,Gy,18.0,,Velesmes,3.4,oui,,carreaux INSEE
+70467,Saint-Loup-sur-Semouse,2814,Saint-Loup-sur-Semouse,2.5,Saint-Loup-sur-Semouse,10.5,98,Luxeuil-les-Bains,15.4,,Corbenay,5.0,,,carreaux INSEE
+70468,Saint-Marcel,90,Jussey,7.1,Jussey,15.1,86,Combeaufontaine,26.3,,Ormoy,15.5,,,carreaux INSEE
+70469,Sainte-Marie-en-Chanois,208,Faucogney-et-la-Mer,4.3,Luxeuil-les-Bains,11.6,100,Faucogney-et-la-Mer,12.3,,Raddon Breuchotte,3.7,oui,,carreaux INSEE
+70470,Sainte-Marie-en-Chaux,162,Luxeuil-les-Bains,7.5,Luxeuil-les-Bains,9.5,100,Lure,19.9,,Froideconche,8.6,,,carreaux INSEE
+70471,Sainte-Reine,23,Gy,12.2,Gy,20.2,95,Dampierre-sur-Salon,21.1,,Seveux,7.4,,,carreaux INSEE
+70472,Saint-Rémy-en-Comté,436,Saint-Rémy-en-Comté,0.9,Saint-Rémy-en-Comté,8.9,66,Jussey,25.3,,Amance,6.3,,,carreaux INSEE
+70473,Saint-Sauveur,1920,Luxeuil-les-Bains,3.1,Luxeuil-les-Bains,5.1,100,Lure,15.2,,Froideconche,3.9,,,carreaux INSEE
+70474,Saint-Sulpice,119,Villersexel,3.9,Villersexel,11.9,90,Lure,18.2,,Esprels,6.7,,,carreaux INSEE
+70476,Saponcourt,78,Saint-Rémy-en-Comté,11.0,Saint-Rémy-en-Comté,19.0,66,Passavant-la-Rochère,21.3,,Polaincourt,4.3,,,carreaux INSEE
+70477,Saulnot,758,Héricourt,11.9,Héricourt,13.9,99,Villersexel,21.9,Saulnot,Saulnot,1.9,,,carreaux INSEE
+70478,Saulx,874,Vesoul,11.8,Vesoul,13.8,100,Luxeuil-les-Bains,17.1,Saulx,Saulx,1.8,,,carreaux INSEE
+70479,Sauvigney-lès-Gray,100,Gy,10.3,Gray,13.9,99,Gy,18.3,,Velesmes,6.5,oui,,carreaux INSEE
+70480,Sauvigney-lès-Pesmes,159,Valay,9.1,Gray,13.9,99,Valay,17.1,,Pesmes,2.8,oui,,carreaux INSEE
+70481,Savoyeux,200,Dampierre-sur-Salon,6.7,Dampierre-sur-Salon,14.7,73,Lavoncourt,19.0,,Seveux,3.4,,,carreaux INSEE
+70482,Scey-sur-Saône-et-Saint-Albin,1525,Scey-sur-Saône,1.2,Scey-sur-Saône,9.2,92,Port-sur-Saône,15.4,,Traves,6.2,,,carreaux INSEE
+70483,Scye,131,Port-sur-Saône,5.2,Vesoul,13.0,100,Port-sur-Saône,13.2,,Traves,11.9,oui,,carreaux INSEE
+70484,Secenans,183,Villersexel,9.9,Héricourt,17.1,99,Villersexel,17.9,,Saulnot,4.1,oui,,carreaux INSEE
+70485,Selles,224,Passavant-la-Rochère,4.6,Passavant-la-Rochère,12.6,79,Saint-Rémy-en-Comté,24.6,,Vauvillers,5.4,,,carreaux INSEE
+70486,Semmadon,107,Combeaufontaine,4.2,Combeaufontaine,12.2,91,Jussey,18.3,,Vauconcourt,9.7,,,carreaux INSEE
+70487,Senargent-Mignafans,287,Villersexel,8.8,Villersexel,16.8,90,Lure,17.4,,Fallon,8.9,,,carreaux INSEE
+70488,Senoncourt,181,Saint-Rémy-en-Comté,3.5,Saint-Rémy-en-Comté,11.5,66,Jussey,22.5,,Amance,3.8,,,carreaux INSEE
+70489,Servance-Miellin,759,Servance-Miellin,2.3,Servance-Miellin,10.3,84,Faucogney-et-la-Mer,21.5,,Melisey,11.2,,,carreaux INSEE
+70490,Servigney,122,Luxeuil-les-Bains,11.9,Luxeuil-les-Bains,13.9,100,Vesoul,16.2,,Saulx,4.2,,,carreaux INSEE
+70491,Seveux-Motey,471,Dampierre-sur-Salon,7.6,Dampierre-sur-Salon,15.6,73,Lavoncourt,18.3,Seveux,Seveux,1.3,,,carreaux INSEE
+70492,Soing-Cubry-Charentenay,555,Lavoncourt,11.6,Lavoncourt,19.6,52,Fretigney,21.3,Soing,Soing,2.2,,,carreaux INSEE
+70493,Sorans-lès-Breurey,419,Rioz,5.5,Rioz,13.5,90,Vesoul,24.6,,Chenalot (Le),5.0,,,carreaux INSEE
+70494,Sornay,357,Marnay,7.4,Marnay,15.4,96,Valay,18.7,,Pesmes,11.0,,,carreaux INSEE
+70496,Tartécourt,31,Jussey,10.3,Jussey,18.3,86,Saint-Rémy-en-Comté,19.0,,Amance,8.8,,,carreaux INSEE
+70498,Ternuay-Melay-et-Saint-Hilaire,438,Servance-Miellin,6.5,Servance-Miellin,14.5,84,Lure,17.3,,Melisey,6.0,,,carreaux INSEE
+70499,Theuley,105,Lavoncourt,2.0,Lavoncourt,10.0,52,Combeaufontaine,18.4,,Vauconcourt,4.5,,,carreaux INSEE
+70500,Thieffrans,170,Montbozon,6.7,Montbozon,14.7,44,Villersexel,18.6,,Esprels,7.3,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70501,Thiénans,112,Montbozon,2.5,Montbozon,10.5,44,Villersexel,23.5,,Loulans Verchamp,5.8,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE
+70502,Tincey-et-Pontrebeau,81,Lavoncourt,2.7,Lavoncourt,10.7,52,Dampierre-sur-Salon,18.3,,Vauconcourt,7.5,,,carreaux INSEE
+70503,Traitiéfontaine,160,Rioz,3.8,Rioz,11.8,90,Montbozon,23.2,,Chenalot (Le),9.0,,,carreaux INSEE
+70504,Traves,345,Scey-sur-Saône,6.3,Scey-sur-Saône,14.3,92,Vesoul,18.1,Traves,Traves,0.9,,,carreaux INSEE
+70505,Le Tremblois,159,Gray,4.9,Gray,6.9,99,Valay,17.1,,Apremont,5.0,,,carreaux INSEE
+70506,Trémoins,385,Héricourt,5.0,Héricourt,7.0,99,Lure,23.2,,Saulnot,7.6,,,carreaux INSEE
+70507,Trésilley,287,Rioz,3.4,Rioz,11.4,90,Fretigney,18.4,,Oiselay,10.5,,,carreaux INSEE
+70509,Tromarey,118,Marnay,7.8,Marnay,15.8,96,Gray,16.0,,Pesmes,12.1,,,carreaux INSEE
+70510,Vadans,138,Valay,4.9,Gray,10.5,99,Valay,12.9,,Pesmes,7.8,oui,,carreaux INSEE
+70511,Vaite,224,Lavoncourt,5.4,Lavoncourt,13.4,52,Dampierre-sur-Salon,14.0,,Seveux,5.1,,,carreaux INSEE
+70512,La Vaivre,216,Fougerolles,5.8,Fougerolles,13.8,83,Luxeuil-les-Bains,14.6,,Aillevillers,3.1,,,carreaux INSEE
+70513,Vaivre-et-Montoille,2422,Vesoul,5.6,Vesoul,7.6,100,Port-sur-Saône,17.8,,Combes (Les),10.2,,,carreaux INSEE
+70514,Valay,638,Valay,1.2,Valay,9.2,66,Gray,14.0,,Pesmes,9.4,,,carreaux INSEE
+70515,Le Val-de-Gouhenans,63,Lure,7.8,Lure,9.8,100,Villersexel,20.3,,Aynans (Les),3.4,,,carreaux INSEE
+70516,Vallerois-le-Bois,226,Villersexel,9.7,Vesoul,14.0,100,Villersexel,17.7,,Esprels,6.5,oui,,carreaux INSEE
+70517,Vallerois-Lorioz,452,Vesoul,6.5,Vesoul,8.5,100,Rioz,22.2,,Mailley,10.6,,,carreaux INSEE
+70518,Le Val-Saint-Éloi,94,Vesoul,13.7,Vesoul,15.7,100,Luxeuil-les-Bains,22.4,,Lanterne (La),9.0,,,carreaux INSEE
+70519,Vandelans,113,Rioz,10.9,Rioz,18.9,90,Montbozon,21.4,,Beaumotte Cirey,4.8,,,carreaux INSEE
+70520,Vanne,123,Lavoncourt,6.1,Lavoncourt,14.1,52,Dampierre-sur-Salon,22.3,,Soing,4.5,,,carreaux INSEE
+70521,Vantoux-et-Longevelle,176,Gy,4.5,Gy,12.5,95,Fretigney,18.4,,Bucey les Gy,3.2,,,carreaux INSEE
+70522,Varogne,155,Vesoul,11.3,Vesoul,13.3,100,Port-sur-Saône,21.5,,Saulx,9.9,,,carreaux INSEE
+70523,Vars,176,Autrey-lès-Gray,7.2,Gray,15.0,99,Autrey-lès-Gray,15.2,Vars Ecuelle,Vars Ecuelle,0.8,oui,,carreaux INSEE
+70524,Vauchoux,127,Port-sur-Saône,4.5,Port-sur-Saône,12.5,85,Vesoul,15.5,,Traves,9.6,,,carreaux INSEE
+70525,Vauconcourt-Nervezain,217,Lavoncourt,5.2,Lavoncourt,13.2,52,Combeaufontaine,14.6,Vauconcourt,Vauconcourt,0.6,,,carreaux INSEE
+70526,Vauvillers,602,Passavant-la-Rochère,8.6,Passavant-la-Rochère,16.6,79,Saint-Rémy-en-Comté,19.9,Vauvillers,Vauvillers,0.8,,,carreaux INSEE
+70527,Vaux-le-Moncelot,78,Fretigney,5.9,Fretigney,13.9,76,Gy,17.1,,Frasne le Château,1.5,,,carreaux INSEE
+70528,Velesmes-Échevanne,491,Gray,9.1,Gray,11.1,99,Gy,17.6,Velesmes,Velesmes,1.9,,,carreaux INSEE
+70529,Velet,369,Gray,3.0,Gray,5.0,99,Autrey-lès-Gray,18.8,,Apremont,5.6,,,carreaux INSEE
+70531,Velleclaire,100,Gy,4.0,Gy,12.0,95,Fretigney,16.7,,Bucey les Gy,2.5,,,carreaux INSEE
+70532,Vellefaux,539,Vesoul,7.9,Vesoul,9.9,100,Rioz,20.5,,Mailley,10.0,,,carreaux INSEE
+70533,Vellefrey-et-Vellefrange,108,Gy,3.1,Gy,11.1,95,Fretigney,18.5,,Bucey les Gy,1.9,,,carreaux INSEE
+70534,Vellefrie,122,Vesoul,11.5,Vesoul,13.5,100,Port-sur-Saône,21.7,,Saulx,7.5,,,carreaux INSEE
+70535,Velleguindry-et-Levrecey,161,Vesoul,10.4,Vesoul,12.4,100,Fretigney,21.4,,Mailley,6.0,,,carreaux INSEE
+70536,Velle-le-Châtel,125,Vesoul,11.0,Vesoul,13.0,100,Scey-sur-Saône,19.9,,Combes (Les),3.8,,,carreaux INSEE
+70537,Velleminfroy,294,Vesoul,11.7,Vesoul,13.7,100,Lure,15.7,,Saulx,6.3,,,carreaux INSEE
+70538,Vellemoz,87,Gy,9.0,Gy,17.0,95,Gray,18.4,,Frasne le Château,8.6,,,carreaux INSEE
+70539,Vellexon-Queutrey-et-Vaudey,487,Lavoncourt,10.7,Lavoncourt,18.7,52,Dampierre-sur-Salon,19.8,Vellexon,Vellexon,1.2,,,carreaux INSEE
+70540,Velloreille-lès-Choye,78,Gy,6.8,Gy,14.8,95,Gray,15.0,,Velesmes,6.1,,,carreaux INSEE
+70541,Velorcey,206,Luxeuil-les-Bains,11.8,Luxeuil-les-Bains,13.8,100,Vesoul,21.7,,Conflans sur Lanterne,6.6,,,carreaux INSEE
+70542,Venère,215,Valay,5.0,Gray,12.1,99,Valay,13.0,,Velesmes,9.0,oui,,carreaux INSEE
+70544,La Vergenne,110,Villersexel,11.9,Lure,14.0,100,Villersexel,19.9,,Moffans,3.3,oui,,carreaux INSEE
+70545,Venisey,135,Jussey,9.3,Jussey,17.3,86,Saint-Rémy-en-Comté,17.4,,Amance,7.2,,,carreaux INSEE
+70546,Vereux,208,Dampierre-sur-Salon,4.1,Dampierre-sur-Salon,12.1,73,Gray,12.4,,Montureux,2.8,,,carreaux INSEE
+70547,Verlans,166,Héricourt,4.4,Héricourt,6.4,99,Lure,22.7,,Saulnot,9.7,,,carreaux INSEE
+70548,Vernois-sur-Mance,134,Jussey,13.0,Jussey,21.0,86,Combeaufontaine,27.6,,Ormoy,19.4,,,carreaux INSEE
+70549,La Vernotte,78,Fretigney,7.7,Fretigney,15.7,76,Gy,23.3,,Fresne Saint Mames,5.2,,,carreaux INSEE
+70550,Vesoul,15078,Vesoul,2.0,Vesoul,4.0,100,Port-sur-Saône,18.2,,Grands Bois (Les),12.1,,,carreaux INSEE
+70552,Villafans,195,Villersexel,6.8,Villersexel,14.8,90,Lure,15.2,,Aynans (Les),8.1,,,carreaux INSEE
+70553,Villargent,117,Villersexel,4.3,Villersexel,12.3,90,Lure,21.4,,Fallon,4.4,,,carreaux INSEE
+70554,Villars-le-Pautel,175,Jussey,10.1,Jussey,18.1,86,Passavant-la-Rochère,21.1,,Ormoy,6.3,,,carreaux INSEE
+70555,La Villedieu-en-Fontenette,167,Saint-Loup-sur-Semouse,12.6,Luxeuil-les-Bains,17.2,100,Vesoul,18.8,,Conflans sur Lanterne,5.0,oui,,carreaux INSEE
+70558,La Villeneuve-Bellenoye-et-la-Maize,160,Vesoul,12.9,Vesoul,14.9,100,Luxeuil-les-Bains,19.5,,Saulx,5.3,,,carreaux INSEE
+70559,Villeparois,194,Vesoul,5.4,Vesoul,7.4,100,Port-sur-Saône,20.5,,Saulx,12.5,,,carreaux INSEE
+70560,Villers-Bouton,178,Fretigney,8.2,Fretigney,16.2,76,Rioz,16.4,,Oiselay,5.8,,,carreaux INSEE
+70561,Villersexel,1431,Villersexel,1.8,Villersexel,9.8,90,Lure,18.2,,Esprels,4.5,,,carreaux INSEE
+70562,Villers-la-Ville,151,Villersexel,3.1,Villersexel,11.1,90,Lure,19.8,,Esprels,5.6,,,carreaux INSEE
+70563,Villers-le-Sec,519,Vesoul,6.2,Vesoul,8.2,100,Port-sur-Saône,23.0,,Grands Bois (Les),8.0,,,carreaux INSEE
+70564,Villers-lès-Luxeuil,310,Luxeuil-les-Bains,9.5,Luxeuil-les-Bains,11.5,100,Lure,21.8,,Conflans sur Lanterne,10.6,,,carreaux INSEE
+70565,Villers-Pater,46,Montbozon,10.1,Vesoul,17.9,100,Montbozon,18.1,,Loulans Verchamp,5.6,oui,,carreaux INSEE
+70566,Villers-sur-Port,203,Port-sur-Saône,4.5,Port-sur-Saône,12.5,85,Vesoul,14.3,,Fleurey les Faverney,5.2,,,carreaux INSEE
+70567,Villers-sur-Saulnot,124,Héricourt,11.7,Héricourt,13.7,99,Villersexel,23.6,Villers sur Saulnot,Villers sur Saulnot,0.5,,,carreaux INSEE
+70568,Villers-Vaudey,58,Lavoncourt,6.9,Lavoncourt,14.9,52,Combeaufontaine,20.4,,Vauconcourt,6.3,,,carreaux INSEE
+70569,Vilory,68,Vesoul,14.8,Vesoul,16.8,100,Luxeuil-les-Bains,20.2,,Saulx,8.6,,,carreaux INSEE
+70571,Visoncourt,36,Luxeuil-les-Bains,9.7,Luxeuil-les-Bains,11.7,100,Lure,19.3,,Saulx,8.3,,,carreaux INSEE
+70572,Vitrey-sur-Mance,287,Jussey,11.8,Jussey,19.8,86,Combeaufontaine,23.6,,Vauconcourt,20.1,,,carreaux INSEE
+70573,La Voivre,106,Faucogney-et-la-Mer,3.0,Faucogney-et-la-Mer,11.0,86,Luxeuil-les-Bains,15.3,,Raddon Breuchotte,7.5,,,carreaux INSEE
+70574,Volon,59,Lavoncourt,5.3,Lavoncourt,13.3,52,Dampierre-sur-Salon,17.5,,Fouvent,7.1,,,carreaux INSEE
+70575,Voray-sur-l'Ognon,854,Rioz,9.6,Rioz,17.6,90,Vesoul,28.3,Voray sur l'Ognon,Voray sur l'Ognon,0.7,,,carreaux INSEE
+70576,Vougécourt,168,Passavant-la-Rochère,4.6,Passavant-la-Rochère,12.6,79,Jussey,23.8,,Corre,3.8,,,carreaux INSEE
+70577,Vouhenans,379,Lure,5.2,Lure,7.2,100,Ronchamp,19.7,,Aynans (Les),5.6,,,carreaux INSEE
+70578,Vregille,178,Marnay,9.5,Marnay,17.5,96,Gy,24.4,,Pin,3.2,,,carreaux INSEE
+70579,Vyans-le-Val,420,Héricourt,4.0,Héricourt,6.0,99,Lure,25.0,,Chenebier,13.0,,,carreaux INSEE
+70580,Vy-le-Ferroux,163,Scey-sur-Saône,8.4,Scey-sur-Saône,16.4,92,Fretigney,18.9,,Traves,2.8,,,carreaux INSEE
+70581,Vy-lès-Lure,704,Lure,6.5,Lure,8.5,100,Villersexel,19.5,,Aynans (Les),4.1,,,carreaux INSEE
+70582,Vy-lès-Rupt,84,Scey-sur-Saône,8.8,Scey-sur-Saône,16.8,92,Combeaufontaine,19.6,,Vauconcourt,8.0,,,carreaux INSEE
+70583,Vy-lès-Filain,143,Montbozon,7.0,Montbozon,15.0,44,Vesoul,18.0,,Dampierre sur Linotte,4.7,,centre peu disponible à 14 h : prévoir le second,carreaux INSEE

@@ -1,0 +1,271 @@
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+.entete {
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  padding: 8px 16px; background: var(--surface); border-bottom: 1px solid var(--bordure);
+}
+.titre { display: flex; flex-direction: column; }
+.titre span { color: var(--encre-2); font-size: 13px; }
+.bandeau-nature {
+  background: var(--alerte-fond); color: var(--alerte-encre); border-radius: 6px; padding: 4px 10px; font-size: 13px;
+}
+.entete .lien { margin-left: auto; }
+
+.disposition { display: grid; grid-template-columns: 320px 1fr; grid-template-rows: minmax(0, 1fr); height: 100vh; position: relative; }
+.panneau { overflow-y: auto; padding: 12px 16px; background: var(--surface); border-right: 1px solid var(--bordure); }
+.panneau section { margin-bottom: 16px; }
+.panneau label, .etiquette { display: block; font-size: 13px; color: var(--encre-2); margin-bottom: 4px; }
+.panneau select { width: 100%; padding: 6px; border: 1px solid var(--bordure); border-radius: 6px; background: var(--surface); }
+.segments { display: flex; border: 1px solid var(--bordure); border-radius: 6px; overflow: hidden; }
+.segments button { flex: 1; border: 0; background: var(--surface); padding: 6px 4px; cursor: pointer; }
+.segments button[aria-checked="true"] { background: var(--accent); color: var(--accent-encre); }
+.ligne-heure { display: flex; align-items: center; gap: 8px; }
+.ligne-heure output { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.lecture { margin-left: auto; border: 1px solid var(--bordure); background: var(--surface); border-radius: 50%;
+  width: 34px; height: 34px; cursor: pointer; }
+input[type="range"] { width: 100%; accent-color: var(--accent); }
+.synthese p { margin: 0 0 8px; font-size: 14px; }
+.synthese strong { font-size: 18px; }
+.courbe svg { display: block; width: 100%; height: auto; overflow: visible; }
+.courbe-titre { font-size: 13px; font-weight: 600; color: var(--encre); margin-bottom: 2px; }
+.courbe-legende { display: flex; gap: 14px; font-size: 12.5px; color: var(--encre); margin-bottom: 4px; }
+.courbe-legende i { display: inline-block; width: 14px; height: 4px; border-radius: 2px; margin-right: 5px; vertical-align: middle; }
+.courbe-source { font-size: 11.5px; color: var(--encre-2); margin-top: 2px; }
+.legende { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; font-size: 11px; color: var(--encre-2); }
+.legende span { display: block; height: 12px; border-radius: 2px; }
+.legende div { text-align: center; }
+.note { font-size: 12px; color: var(--encre-muette); margin: 6px 0 0; }
+.case { display: flex !important; align-items: center; gap: 6px; color: var(--encre) !important; font-size: 14px !important; }
+
+/* Menu fermé pendant une simulation : la carte prend toute la largeur. */
+.disposition.menu-ferme { grid-template-columns: 1fr; } /* le menu masqué ne prend plus de colonne */
+.disposition.menu-ferme > .panneau { display: none; }
+.consigne { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); z-index: 5; background: var(--accent);
+  color: var(--accent-encre); border-radius: 20px; padding: 8px 14px; font-size: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.25);
+  display: flex; gap: 10px; align-items: center; white-space: nowrap; }
+.consigne .lien { color: var(--accent-encre); }
+.rouvrir-menu { position: absolute; top: 12px; left: 12px; z-index: 4; border: 1px solid var(--bordure); background: var(--surface);
+  color: var(--encre); border-radius: 8px; padding: 6px 10px; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.15); font-size: 13px; }
+.disposition.menu-ferme .maplibregl-ctrl-top-left { top: 44px; }
+.zone-carte { position: relative; min-height: 300px; min-width: 0; height: 100%; overflow: hidden; }
+.carte { position: absolute; inset: 0; }
+
+/* Réglages communs et onglets */
+/* Menu : 1. le mode (4 cases), 2. la situation simulée (cadre), 3. les réglages du mode. */
+.titre-menu { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--encre-2); margin: 2px 0 6px; font-weight: 600; }
+.onglets { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 0 0 14px; }
+.onglets button { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; cursor: pointer;
+  border: 1px solid var(--bordure); border-radius: 8px; background: var(--surface); padding: 8px 10px; color: var(--encre); min-height: 58px; }
+.onglets button strong { font-size: 14px; }
+.onglets button span { font-size: 11.5px; color: var(--encre-2); line-height: 1.25; }
+.onglets button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-encre); }
+.onglets button[aria-selected="true"] span { color: var(--accent-encre); opacity: .9; }
+.communs { display: grid; gap: 6px; border: 1px solid var(--bordure); border-radius: 8px; padding: 6px 10px 10px; margin: 0 0 14px; background: var(--surface-2); }
+.communs legend { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--encre-2); font-weight: 600; padding: 0 4px; }
+.communs label { margin: 0; }
+.onglet > * { margin-bottom: 12px; }
+
+/* Chrono, en haut à droite de la carte */
+.chrono { position: absolute; top: 12px; right: 12px; width: 240px; z-index: 3; background: var(--surface);
+  border: 1px solid var(--bordure); border-radius: 10px; padding: 6px 10px; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
+.chrono-temps { display: flex; align-items: baseline; gap: 8px; }
+.chrono-temps output { font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
+.chrono-temps span { color: var(--encre-2); font-size: 12px; }
+.chrono-boutons { display: flex; align-items: center; gap: 6px; margin: 4px 0 2px; font-size: 12px; }
+.chrono-boutons .lecture { width: 28px; height: 28px; }
+.chrono-boutons select { padding: 4px; border: 1px solid var(--bordure); border-radius: 6px; background: var(--surface); }
+.chrono input[type="range"] { width: 100%; }
+.chrono-info { font-size: 12px; margin-top: 2px; }
+.chrono-info strong { font-size: 14px; }
+.fil { list-style: none; padding: 0; margin: 4px 0 0; font-size: 11.5px; max-height: 110px; overflow-y: auto; display: grid; gap: 2px; }
+.fil:empty { display: none; }
+.fil li { display: grid; grid-template-columns: 36px 1fr; gap: 4px; color: var(--encre-muette); padding: 1px 3px; border-radius: 4px; }
+.fil li.passe { color: var(--encre); }
+.fil li.maintenant { background: var(--alerte-fond); color: var(--alerte-encre); font-weight: 600; }
+.fil li time { font-variant-numeric: tabular-nums; }
+
+/* Légende, en bas à gauche de la carte */
+.legende-carte { position: absolute; left: 12px; bottom: 34px; z-index: 2; width: 330px; background: var(--surface);
+  border: 1px solid var(--bordure); border-radius: 8px; padding: 6px 10px; }
+.legende-carte .note { margin: 4px 0 0; }
+.zone-carte.avec-chronologie .legende-carte { display: none; }
+
+.fiche {
+  position: absolute; right: 12px; top: 12px; width: min(360px, calc(100% - 24px)); max-height: calc(100% - 24px);
+  overflow-y: auto; background: var(--surface); border: 1px solid var(--bordure); border-radius: 10px;
+  padding: 14px 16px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18); z-index: 2;
+}
+.fiche h3 { margin: 0 32px 4px 0; }
+.fiche .sous-titre { color: var(--encre-2); font-size: 13px; margin: 0 0 10px; }
+.fermer { position: absolute; right: 8px; top: 6px; border: 0; background: none; font-size: 22px; cursor: pointer; color: var(--encre-2); }
+.source { font-size: 12px; color: var(--encre-muette); }
+.infobulle {
+  position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--bordure);
+  border-radius: 6px; padding: 4px 8px; font-size: 12px; white-space: nowrap; z-index: 3;
+}
+
+.poignee { display: none; }
+.pied-menu { order: 9; border-top: 1px solid var(--trait); margin-top: 16px; padding-top: 10px; display: grid; gap: 6px; font-size: 13px; }
+.pied-menu a { color: var(--accent); }
+.pied-menu .lien { text-align: left; padding: 0; }
+
+/* Tablette et téléphone : pas de bandeau en haut, la carte prend toute la hauteur. */
+/* Pas de bandeau en haut, quelle que soit la taille d'écran : la carte prend toute la hauteur.
+   Le lien vers la méthodologie est en bas du menu. */
+.entete { display: none !important; }
+.disposition { height: 100vh; }
+
+
+.bloc-scenario details { border: 1px solid var(--bordure); border-radius: 8px; padding: 8px 10px; }
+.bloc-scenario summary { cursor: pointer; font-weight: 600; }
+.bloc-scenario label { margin-top: 8px; }
+.bloc-scenario input[type="text"], .bloc-scenario input[type="number"] { width: 100%; padding: 6px; border: 1px solid var(--bordure); border-radius: 6px; background: var(--surface); }
+.champs { display: grid; gap: 4px; margin: 6px 0; }
+.champs .ligne, .enregistrement .ligne { display: flex; gap: 6px; align-items: center; }
+.bouton-secondaire { border: 1px solid var(--accent); color: var(--accent); background: var(--surface); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+.actions { display: flex; gap: 8px; align-items: center; margin: 10px 0; }
+.modifs { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 4px; }
+.modifs li { display: flex; justify-content: space-between; gap: 6px; background: var(--surface-2); border-radius: 6px; padding: 4px 8px; font-size: 13px; }
+.modifs button { border: 0; background: none; cursor: pointer; color: var(--encre-2); font-size: 16px; }
+.enregistrement { border-top: 1px solid var(--trait); margin-top: 10px; padding-top: 6px; }
+#resultat-scenario table { font-size: 13px; }
+.positif { color: var(--accent); font-weight: 600; }
+.negatif { color: var(--div-1); font-weight: 600; }
+
+.nowrap { white-space: nowrap; }
+.sous-bloc { margin: 12px 0 4px; font-size: 14px; }
+.champs .ligne label { flex: 1; margin: 0; }
+.champs .ligne input { width: 80px; padding: 4px; border: 1px solid var(--bordure); border-radius: 6px; background: var(--surface); }
+.resultats { list-style: none; padding: 0; margin: 4px 0; font-size: 13px; }
+.resultats button { width: 100%; text-align: left; border: 0; background: none; padding: 4px; cursor: pointer; border-radius: 4px; }
+.resultats button:hover { background: var(--surface-2); }
+#fiche-adresse table { font-size: 12px; }
+.departs { padding-left: 0; list-style: none; margin: 8px 0; display: grid; gap: 10px; font-size: 13px; }
+.departs li { background: var(--surface-2); border-radius: 8px; padding: 6px 8px; }
+.departs .tete { display: flex; justify-content: space-between; gap: 6px; font-weight: 600; }
+.departs .tete button { border: 0; background: none; cursor: pointer; color: var(--encre-2); font-size: 16px; }
+.departs table { font-size: 12px; margin: 4px 0; }
+.departs th, .departs td { padding: 2px 4px; }
+.etapes { margin: 4px 0; padding-left: 16px; }
+.carte.placement canvas { cursor: crosshair !important; }
+
+.chronologie { padding: 4px 10px !important; }
+.chronologie { position: absolute; left: 12px; right: 264px; bottom: 28px; max-height: 22%; font-size: 11px; overflow-y: auto; z-index: 2;
+  background: var(--surface); border: 1px solid var(--bordure); border-radius: 10px; padding: 8px 12px; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
+.chronologie .fermer { position: sticky; float: right; top: 0; }
+.gantt-tete { font-size: 11.5px; margin: 0 0 2px; }
+.gantt-legende { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: 10.5px; color: var(--encre-2); margin-bottom: 3px; align-items: center; }
+.gantt-legende span { display: inline-block; width: 14px; height: 8px; border-radius: 2px; margin-right: 3px; }
+.gantt { position: relative; }
+.gantt-repere { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--encre); z-index: 1; pointer-events: none; }
+.gantt-ligne { display: grid; grid-template-columns: 290px 1fr; gap: 1px 8px; padding: 1px 0; border-bottom: 1px solid var(--trait); font-size: 11px; }
+.gantt-nom { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.gantt-nom strong { margin-left: auto; font-variant-numeric: tabular-nums; }
+.pastille { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+.gantt-barre { position: relative; height: 10px; align-self: center; background: var(--surface-2); border-radius: 3px; }
+.gantt-barre span { position: absolute; top: 0; bottom: 0; border-right: 2px solid var(--surface); }
+.gantt-detail { grid-column: 1 / -1; color: var(--encre-2); font-size: 11px; } /* toujours affiché */
+.gantt-nom small { color: var(--encre-muette); font-size: 11px; }
+.chronologie .bascule { position: sticky; top: 0; float: right; margin-right: 8px; }
+.e-attente { background: repeating-linear-gradient(45deg, #c3c2b7 0 3px, transparent 3px 6px); }
+/* Étapes en gris (le trajet seul porte la couleur de l'engin, pour ne jamais confondre étape et engin). */
+.e-appel { background: #52514e; } .e-alerte { background: #0b0b0b; } .e-rassemblement { background: #c3c2b7; }
+.e-habillage { background: #898781; } .e-trajet { background: #6b6a65; }
+.e-retard { background: repeating-linear-gradient(135deg, #d03b3b 0 4px, #f2a3a2 4px 8px); }
+
+@media print {
+  .entete .lien, .panneau section:not(.synthese):not(.bloc-scenario):not(#choix-vue), .maplibregl-ctrl, .fiche { display: none !important; }
+  .bloc-scenario details > *:not(#resultat-scenario):not(summary):not(#modifs) { display: none !important; }
+  .disposition { display: block; height: auto; }
+  .panneau { border: 0; }
+  .carte { height: 640px; break-before: page; }
+}
+
+/* ---------- Téléphone : carte plein écran, réglages dans un panneau repliable en bas ---------- */
+@media (max-width: 760px) {
+  body { overflow: hidden; }
+  .entete { padding: 6px 10px; gap: 8px; flex-wrap: nowrap; height: 44px; }
+  .titre span { display: none; }
+  .titre strong { white-space: nowrap; }
+  .large { display: none; }
+  .bandeau-nature { font-size: 11px; padding: 2px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .entete .lien { font-size: 13px; white-space: nowrap; margin-left: auto; }
+  .disposition { display: block; height: auto; }
+  .zone-carte { position: fixed; top: 0; left: 0; right: 0; bottom: 0; height: auto; }
+  .maplibregl-ctrl-top-left { display: none; } /* on zoome avec les doigts */
+  .rouvrir-menu { display: none !important; }
+  /* Téléphone : chrono sur une ligne, fil des événements sur 2 lignes, déroulé très court. */
+  .chrono { padding: 4px 8px; top: 6px; left: 6px; right: 6px; border-radius: 8px; }
+  .chrono-temps output { font-size: 20px; }
+  .chrono-boutons { font-size: 11px; gap: 4px; }
+  .chrono-boutons select { padding: 2px; }
+  .chrono-boutons .lecture { width: 26px; height: 26px; }
+  .chrono input[type="range"] { height: 14px; margin: 0; }
+  .fil { max-height: 34px; font-size: 11px; margin-top: 2px; }
+  .chrono-info { font-size: 11px; }
+  .chronologie { max-height: 15vh; bottom: 128px !important; padding: 3px 8px !important; }
+  .gantt-tete { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-right: 24px; }
+  .gantt-nom { font-size: 11px; }
+  .consigne { top: 8px; font-size: 13px; }
+
+  .panneau { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; max-height: 52vh; border-right: 0;
+    border-top: 1px solid var(--bordure); border-radius: 14px 14px 0 0; box-shadow: 0 -6px 24px rgba(0,0,0,.18);
+    display: flex; flex-direction: column; padding: 0 12px 64px; overscroll-behavior: contain; }
+  /* 64 px en bas : place du badge « Powered by Netlify » (194 x 64, coin bas droit), qui sinon couvre les onglets. */
+  .panneau.replie { max-height: none; overflow: hidden; }
+  .panneau.replie > :not(.poignee):not(.onglets) { display: none; } /* replié : poignée et onglets seulement */
+  .tirage { display: none; }
+  .poignee { display: flex; flex-direction: column; align-items: center; gap: 2px; order: 0; border: 0; background: none;
+    color: var(--encre-2); font-size: 11px; padding: 4px 0 0; cursor: pointer; position: sticky; top: 0; background: var(--surface); z-index: 2; }
+  .poignee span { width: 40px; height: 4px; border-radius: 2px; background: var(--trait); }
+  .titre-menu { display: none; }
+  .onglets { order: 1; margin: 2px 0 8px; grid-template-columns: repeat(4, 1fr); gap: 4px; position: sticky; top: 26px; background: var(--surface); z-index: 1; }
+  .onglets button { min-height: 0; padding: 6px 4px; align-items: center; text-align: center; }
+  .onglets button strong { font-size: 12px; line-height: 1.15; }
+  .onglets button span { display: none; }
+  .panneau.replie .poignee { font-size: 0; padding: 6px 0 2px; } /* replié : la barre seule, sans texte */
+  .communs { order: 2; }
+  .onglet { order: 3; }
+  .panneau section { margin-bottom: 10px; }
+
+  .chrono { left: 8px; right: 8px; top: 8px; width: auto; padding: 6px 10px; display: grid;
+    grid-template-columns: auto 1fr; gap: 0 10px; align-items: center; }
+  .chrono-temps output { font-size: 26px; }
+  .chrono-temps span { display: none; }
+  .chrono-boutons { margin: 0; justify-content: flex-end; }
+  .chrono input[type="range"], .chrono-info, .fil { grid-column: 1 / -1; }
+  .fil { max-height: 64px; margin-top: 4px; }
+
+  .legende-carte { left: 8px; right: auto; width: min(300px, calc(100% - 16px)); bottom: 128px; padding: 4px 8px; }
+  .legende-carte .note { display: none; }
+  /* Panneau ouvert : la légende passe en haut de la carte pour rester visible. */
+  .disposition:has(.panneau:not(.replie)) .legende-carte { bottom: auto; top: 8px; }
+  .legende { font-size: 10px; }
+
+  .chronologie { left: 8px; right: 8px; bottom: 168px; max-height: 26vh; padding: 6px 8px; }
+  .gantt-ligne { grid-template-columns: 1fr; }
+  .gantt-legende, .chronologie .source, .chronologie .bascule { display: none; }
+  .gantt-repere { display: none; }
+  .gantt-tete { font-size: 12px; }
+
+  .fiche { position: fixed; left: 8px; right: 8px; bottom: 128px; top: auto; width: auto; max-height: 50vh; z-index: 7; }
+  .modale { max-width: calc(100vw - 16px); }
+}
+
+/* Mention « modèle » toujours visible en haut de la carte, sur tous les écrans (audit du 14/10/2026). */
+.pastille-modele { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); z-index: 2; max-width: calc(100% - 560px);
+  background: var(--alerte-fond); color: var(--alerte-encre); border: 1px solid var(--bordure); border-radius: 999px;
+  padding: 4px 10px; font-size: 12px; font-weight: 600; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pastille-modele:hover { text-decoration: underline; }
+.pastille-modele.erreur { background: var(--simule-fond); color: var(--simule-encre); }
+.mention-simulation { margin: 0 0 4px; font-size: 11px; color: var(--alerte-encre); font-weight: 600; }
+@media (max-width: 760px) {
+  .pastille-modele { max-width: calc(100% - 24px); font-size: 11px; }
+}
+
+/* Les trois outils, en tête du menu de la carte. */
+.outils-carte { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 6px; margin: 0 0 12px; }
+.outils-carte a { text-align: center; padding: 8px 6px; border-radius: 8px; border: 1px solid var(--bordure); font-size: 13px;
+  font-weight: 600; color: var(--encre); text-decoration: none; background: var(--surface); }
+.outils-carte a:hover { border-color: var(--accent); }
+.outils-carte a[aria-current="page"] { background: var(--accent); color: var(--accent-encre); border-color: var(--accent); }
